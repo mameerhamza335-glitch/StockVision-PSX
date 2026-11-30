@@ -1,0 +1,48 @@
+[data] loaded cached panel: 55284 rows
+[data] symbols meeting >=750 rows: ['EFERT', 'FFC', 'HBL', 'LUCK', 'MARI', 'MCB', 'OGDC', 'PPL', 'PSO', 'SEARL', 'SYS', 'UBL']
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10T00:00:00.000000', '2019-08-15T00:00:00.000000'), 'validation': ('2019-08-16T00:00:00.000000', '2022-04-26T00:00:00.000000'), 'calibration': ('2022-04-27T00:00:00.000000', '2023-03-20T00:00:00.000000'), 'test': ('2023-03-21T00:00:00.000000', '2026-11-20T00:00:00.000000')}
+[split] train: 30404 rows
+[split] validation: 8421 rows
+[split] calibration: 2807 rows
+[split] test: 11256 rows
+[validation] Persistence (baseline)                 MAE=0.01321 dirAcc=0.527 balAcc=0.500
+[validation] Ridge + Logistic                       MAE=0.01336 dirAcc=0.479 balAcc=0.488
+[validation] Random Forest                          MAE=0.01323 dirAcc=0.510 balAcc=0.517
+[validation] XGBoost                                MAE=0.01326 dirAcc=0.515 balAcc=0.523
+[validation] LightGBM                               MAE=0.01339 dirAcc=0.515 balAcc=0.520
+[validation] ExtraTrees (extra challenger)          MAE=0.01335 dirAcc=0.518 balAcc=0.524
+[validation] HistGradientBoosting (extra challenger) MAE=0.01325 dirAcc=0.492 balAcc=0.506
+[selection] Winner on validation: Random Forest
+[validation] Ensemble (RF+XGB+LGBM+ExtraTrees)      MAE=0.01326 dirAcc=0.522 balAcc=0.529
+[validation] shrinkage x0.25: MAE=0.01319
+[selection] Shrinkage wins on validation: Random Forest x0.25
+[validation] shrinkage x0.5: MAE=0.01320
+[validation] shrinkage x0.75: MAE=0.01319
+[walk-forward] fold 1: Ridge + Logistic MAE=0.01161 skill=-0.009 dir=0.510
+[walk-forward] fold 2: XGBoost MAE=0.01473 skill=-0.000 dir=0.525
+[walk-forward] fold 3: Ridge + Logistic MAE=0.02341 skill=-0.023 dir=0.483
+[walk-forward] fold 4: Ridge + Logistic MAE=0.01539 skill=-0.015 dir=0.522
+[walk-forward] fold 5: Ridge + Logistic MAE=0.01413 skill=-0.014 dir=0.500
+
+================ FINAL TEST (untouched, unseen) ================
+{
+  "n": 11244,
+  "mae_return": 0.01564443793134777,
+  "rmse_return": 0.04967149714850923,
+  "mae_price_pkr": 5.144888093336219,
+  "rmse_price_pkr": 35.614034231287114,
+  "direction_accuracy": 0.4973319103521878,
+  "balanced_accuracy": 0.5107783985267984,
+  "macro_f1": 0.47773605983479217,
+  "majority_baseline_accuracy": 0.5299715403770899,
+  "brier_score": 0.24839896985217705,
+  "direction_accuracy_classifier": 0.5322838847385272,
+  "balanced_accuracy_classifier": 0.5040969964578197,
+  "skill_vs_persistence": -0.000737585408113528,
+  "interval_coverage": 0.852187833511206,
+  "mean_interval_width": 0.05311990845599201
+}
+Winner: Random Forest x0.25
+Gate ablation: {"A_best_model_only": {"coverage": 1.0, "mae_return": 0.01564443793134777}, "C_full_evidence_gate": {"coverage": 1.0, "mae_return": 0.01564443793134777}}
+Walk-forward: {"mean_mae": 0.01585397277125539, "mean_skill_vs_persistence": -0.012096669086780976, "mean_direction_accuracy": 0.5080072274169206, "mean_balanced_accuracy": 0.5156142981766167}

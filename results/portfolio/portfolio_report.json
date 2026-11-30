@@ -1,0 +1,81 @@
+{
+  "symbols": [
+    "EFERT",
+    "FFC",
+    "HBL",
+    "LUCK",
+    "MARI",
+    "MCB",
+    "OGDC",
+    "PPL",
+    "PSO",
+    "SEARL",
+    "SYS",
+    "UBL"
+  ],
+  "sessions": 727,
+  "window": [
+    "2023-12-01",
+    "2026-11-20"
+  ],
+  "rf_annual_pct": 14.34,
+  "equal_weight": {
+    "weights": {
+      "EFERT": 0.0833,
+      "FFC": 0.0833,
+      "HBL": 0.0833,
+      "LUCK": 0.0833,
+      "MARI": 0.0833,
+      "MCB": 0.0833,
+      "OGDC": 0.0833,
+      "PPL": 0.0833,
+      "PSO": 0.0833,
+      "SEARL": 0.0833,
+      "SYS": 0.0833,
+      "UBL": 0.0833
+    },
+    "ann_return_pct": 38.97471614581847,
+    "ann_volatility_pct": 24.934031441550765,
+    "sharpe": 0.9878652088533884
+  },
+  "min_variance": {
+    "weights": {
+      "EFERT": 0.2611,
+      "FFC": 0.137,
+      "LUCK": 0.0356,
+      "MARI": 0.0664,
+      "MCB": 0.3024,
+      "OGDC": 0.038,
+      "SYS": 0.1112,
+      "UBL": 0.0482
+    },
+    "ann_return_pct": 43.33477271231365,
+    "ann_volatility_pct": 22.270224950030915,
+    "sharpe": 1.3018062821147858
+  },
+  "max_sharpe": {
+    "weights": {
+      "FFC": 0.5686,
+      "MARI": 0.0812,
+      "UBL": 0.3501
+    },
+    "ann_return_pct": 65.93077615184663,
+    "ann_volatility_pct": 26.412743946142598,
+    "sharpe": 1.953129984858187
+  },
+  "efficient_frontier": [
+    {
+      "target_ann_return_pct": 31.4,
+      "ann_volatility_pct": 22.99
+    },
+    {
+      "target_ann_return_pct": 40.97,
+      "ann_volatility_pct": 22.3
+    },
+    {
+      "target_ann_return_pct": 50.54,
+      "ann_volatility_pct": 22.52
+    }
+  ],
+  "warning": "Optimised on past data only; in-sample optima are unstable out of sample. Not investment advice."
+}

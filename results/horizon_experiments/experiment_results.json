@@ -1,0 +1,190 @@
+{
+  "stage": "2_multi_horizon",
+  "smoke": false,
+  "cutoffs": {
+    "train": [
+      "2008-03-10T00:00:00.000000000",
+      "2019-08-15T00:00:00.000000000"
+    ],
+    "validation": [
+      "2019-08-16T00:00:00.000000000",
+      "2022-04-26T00:00:00.000000000"
+    ],
+    "calibration": [
+      "2022-04-27T00:00:00.000000000",
+      "2023-03-20T00:00:00.000000000"
+    ],
+    "test": [
+      "2023-03-21T00:00:00.000000000",
+      "2026-11-20T00:00:00.000000000"
+    ]
+  },
+  "horizons": {
+    "1": {
+      "rows_after_purge": {
+        "train": 30370,
+        "validation": 8397,
+        "calibration": 2783,
+        "test": 11244
+      },
+      "validation": {
+        "Random Forest": {
+          "n": 8397,
+          "mae": 0.013231993165973411,
+          "baseline_mae": 0.013213539814333498,
+          "skill_pct": -0.13965486840925578,
+          "regressor_sign_dir_acc": 0.5060140526378468,
+          "classifier_dir_acc": 0.5304275336429677,
+          "classifier_balanced_acc": 0.505276456294883
+        },
+        "Stacking": {
+          "n": 8397,
+          "mae": 0.013211760354934272,
+          "baseline_mae": 0.013213539814333498,
+          "skill_pct": 0.013466939398742994,
+          "regressor_sign_dir_acc": 0.4895796117661069,
+          "classifier_dir_acc": 0.5335238775753245,
+          "classifier_balanced_acc": 0.5107232401420512
+        }
+      },
+      "test": {
+        "Stacking": {
+          "n": 11244,
+          "mae": 0.015646985117771694,
+          "baseline_mae": 0.015632908104773382,
+          "skill_pct": -0.09004730856194687,
+          "regressor_sign_dir_acc": 0.4786552828175027,
+          "classifier_dir_acc": 0.5380647456421203,
+          "classifier_balanced_acc": 0.5127718374518528
+        }
+      },
+      "validation_best_family": "Stacking"
+    },
+    "5": {
+      "rows_after_purge": {
+        "train": 30322,
+        "validation": 8349,
+        "calibration": 2735,
+        "test": 11196
+      },
+      "validation": {
+        "Random Forest": {
+          "n": 8349,
+          "mae": 0.03183185439185615,
+          "baseline_mae": 0.031873915170508645,
+          "skill_pct": 0.1319598751125861,
+          "regressor_sign_dir_acc": 0.5295244939513715,
+          "classifier_dir_acc": 0.5192238591448077,
+          "classifier_balanced_acc": 0.5197262304221908
+        },
+        "Stacking": {
+          "n": 8349,
+          "mae": 0.031796390393552074,
+          "baseline_mae": 0.031873915170508645,
+          "skill_pct": 0.24322326435850528,
+          "regressor_sign_dir_acc": 0.5268894478380645,
+          "classifier_dir_acc": 0.5121571445682117,
+          "classifier_balanced_acc": 0.513470552743826
+        }
+      },
+      "test": {
+        "Stacking": {
+          "n": 11196,
+          "mae": 0.039233712148684034,
+          "baseline_mae": 0.03934308307325027,
+          "skill_pct": 0.2779927652405978,
+          "regressor_sign_dir_acc": 0.5348338692390139,
+          "classifier_dir_acc": 0.5131296891747053,
+          "classifier_balanced_acc": 0.5110821682684554
+        }
+      },
+      "validation_best_family": "Stacking"
+    },
+    "10": {
+      "rows_after_purge": {
+        "train": 30262,
+        "validation": 8289,
+        "calibration": 2675,
+        "test": 11136
+      },
+      "validation": {
+        "Random Forest": {
+          "n": 8289,
+          "mae": 0.0459284318823837,
+          "baseline_mae": 0.04616291989168399,
+          "skill_pct": 0.5079574902334794,
+          "regressor_sign_dir_acc": 0.5560381228133671,
+          "classifier_dir_acc": 0.5465074194715889,
+          "classifier_balanced_acc": 0.5135780291719035
+        },
+        "Stacking": {
+          "n": 8289,
+          "mae": 0.04586373515681514,
+          "baseline_mae": 0.04616291989168399,
+          "skill_pct": 0.6481061760626239,
+          "regressor_sign_dir_acc": 0.558330317287972,
+          "classifier_dir_acc": 0.5325129689950537,
+          "classifier_balanced_acc": 0.5181689185038887
+        }
+      },
+      "test": {
+        "Stacking": {
+          "n": 11136,
+          "mae": 0.057369920799520156,
+          "baseline_mae": 0.0578633590082698,
+          "skill_pct": 0.852764542547757,
+          "regressor_sign_dir_acc": 0.5713900862068966,
+          "classifier_dir_acc": 0.5324173850574713,
+          "classifier_balanced_acc": 0.5141575545202492
+        }
+      },
+      "validation_best_family": "Stacking"
+    },
+    "20": {
+      "rows_after_purge": {
+        "train": 30142,
+        "validation": 8169,
+        "calibration": 2555,
+        "test": 11016
+      },
+      "validation": {
+        "Random Forest": {
+          "n": 8169,
+          "mae": 0.0665186062425151,
+          "baseline_mae": 0.06831863832712984,
+          "skill_pct": 2.634759896700012,
+          "regressor_sign_dir_acc": 0.5812216917615375,
+          "classifier_dir_acc": 0.5763251315950545,
+          "classifier_balanced_acc": 0.5165967055241288
+        },
+        "Stacking": {
+          "n": 8169,
+          "mae": 0.0674255951390517,
+          "baseline_mae": 0.06831863832712984,
+          "skill_pct": 1.3071735765604386,
+          "regressor_sign_dir_acc": 0.5861182519280206,
+          "classifier_dir_acc": 0.5596768270290121,
+          "classifier_balanced_acc": 0.5215671763522317
+        }
+      },
+      "test": {
+        "Random Forest": {
+          "n": 11016,
+          "mae": 0.0893439599580457,
+          "baseline_mae": 0.08771253797692906,
+          "skill_pct": -1.8599644004666072,
+          "regressor_sign_dir_acc": 0.5777051561365287,
+          "classifier_dir_acc": 0.5797022512708787,
+          "classifier_balanced_acc": 0.503326884417042
+        }
+      },
+      "validation_best_family": "Random Forest"
+    }
+  },
+  "notes": [
+    "Selection on validation only; test is diagnosis.",
+    "Horizon purge: rows train/score only in the split containing the horizon end date.",
+    "For h > 1, nearby rows' outcomes overlap (not independent)."
+  ],
+  "runtime_seconds": 7188.5
+}

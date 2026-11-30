@@ -1,0 +1,8 @@
+[data] base rows=52888 enriched rows=52180 (beta/vol warm-up dropped)
+[C_+market+sentiment_proxies] Ridge          valMAE=0.01311 skill=-1.69% | testMAE=0.01613 skill=-2.65% balAcc=51.0%
+[C_+market+sentiment_proxies] RandomForest   valMAE=0.01316 skill=-2.09% | testMAE=0.01590 skill=-1.15% balAcc=53.0%
+[C_+market+sentiment_proxies] XGBoost        valMAE=0.01320 skill=-2.38% | testMAE=0.01600 skill=-1.79% balAcc=53.1%
+[C_+market+sentiment_proxies] LightGBM       valMAE=0.01324 skill=-2.70% | testMAE=0.01601 skill=-1.87% balAcc=54.3%
+[NLP demo] HBL: aggregate=+0.80 scores=[0.8, 0.8]
+[NLP demo] OGDC: aggregate=-0.60 scores=[-0.8, -0.4]
+[done] results/market_sentiment_results.json

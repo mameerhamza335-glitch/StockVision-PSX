@@ -1,0 +1,110 @@
+{
+  "price_sha256": "56c1c84e966d35fed6a50f82403a562996eb489598966a34e352a999c33e1da3",
+  "calendar_sha256": "0b2efd55a44ebab84290988419f2a83feb7836da46cea974c65795f79a37442f",
+  "macro": {
+    "usd_pkr": {
+      "sha256": "f9eb5b35074cff4e2551d86d4177fb9ba5fe4ae6ea7d9f28aa9cc4e2f5f5ad84",
+      "rows": 5173,
+      "prior_date_coverage": 1.0,
+      "nonpositive": 0
+    },
+    "wti_oil": {
+      "sha256": "ce6c4d7fadb29d64d4cdae4c30a96de786b5c213e3fbdd7dbdc049c57afe5ed6",
+      "rows": 5009,
+      "prior_date_coverage": 1.0,
+      "nonpositive": 1
+    },
+    "brent_oil": {
+      "sha256": "c4bcb948f3ea782e4011b3b776e357d976316bd7fc187a511f70e9213a3aff2a",
+      "rows": 4813,
+      "prior_date_coverage": 1.0,
+      "nonpositive": 0
+    },
+    "gold": {
+      "sha256": "f6eed68e2dd40e15193e41610fc24a68e654668e3683e9b6fb285660b2f425b2",
+      "rows": 5009,
+      "prior_date_coverage": 1.0,
+      "nonpositive": 0
+    },
+    "sp500": {
+      "sha256": "6cfc2c4387c884f166c3aa7f7b858d12ead953f6e3153261e24d385e0f7b6943",
+      "rows": 5008,
+      "prior_date_coverage": 1.0,
+      "nonpositive": 0
+    },
+    "vix": {
+      "sha256": "64144ac2b1b8a2165214a316ba3a5ccc1f1c5b5351c86c838beec5feaaeb0327",
+      "rows": 5011,
+      "prior_date_coverage": 1.0,
+      "nonpositive": 0
+    },
+    "dollar_index": {
+      "sha256": "8e5b70a5f9aa90554f9008fde660ce767f374ac673ffb4afc3fe33f8b2d7d7ea",
+      "rows": 5010,
+      "prior_date_coverage": 1.0,
+      "nonpositive": 0
+    }
+  },
+  "base_features": [
+    "r1",
+    "r3",
+    "r5",
+    "r10",
+    "r15",
+    "r20",
+    "r60",
+    "vol5",
+    "vol20",
+    "range",
+    "position",
+    "volume_rel",
+    "market20",
+    "rel20",
+    "id_EFERT",
+    "id_FFC",
+    "id_HBL",
+    "id_LUCK",
+    "id_MARI",
+    "id_MCB",
+    "id_OGDC",
+    "id_PPL",
+    "id_PSO",
+    "id_SEARL",
+    "id_SYS",
+    "id_UBL"
+  ],
+  "macro_features": [
+    "m_usd_pkr_r1",
+    "m_usd_pkr_r5",
+    "m_usd_pkr_r20",
+    "m_usd_pkr_vol20",
+    "m_wti_oil_r1",
+    "m_wti_oil_r5",
+    "m_wti_oil_r20",
+    "m_wti_oil_vol20",
+    "m_wti_nonpositive",
+    "m_brent_oil_r1",
+    "m_brent_oil_r5",
+    "m_brent_oil_r20",
+    "m_brent_oil_vol20",
+    "m_gold_r1",
+    "m_gold_r5",
+    "m_gold_r20",
+    "m_gold_vol20",
+    "m_sp500_r1",
+    "m_sp500_r5",
+    "m_sp500_r20",
+    "m_sp500_vol20",
+    "m_vix_r1",
+    "m_vix_r5",
+    "m_vix_r20",
+    "m_vix_vol20",
+    "m_vix_level",
+    "m_dollar_index_r1",
+    "m_dollar_index_r5",
+    "m_dollar_index_r20",
+    "m_dollar_index_vol20"
+  ],
+  "training": "3 years, quarterly, fixed C=.1, threshold=.5, matured targets only",
+  "notes": "Exploratory replay of already inspected dates. Same origins and training windows for both models. Prior source date is not verified publication timestamp. V8 price-only partial corporate-action adjustment; calendar proxy. No future independent validation; no model promotion."
+}

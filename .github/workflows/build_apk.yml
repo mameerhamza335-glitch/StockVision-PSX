@@ -1,0 +1,59 @@
+name: Build StockVision Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'frontend/**'
+      - 'mobile_app/**'
+      - '.github/workflows/build_apk.yml'
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Prepare mobile web bundle with offline fallback & GitHub repo config
+        run: |
+          rm -rf mobile_app/www mobile_app/android
+          mkdir -p mobile_app/www/results mobile_app/www/results/risk mobile_app/www/results/portfolio mobile_app/www/data/processed
+          cp -r frontend/* mobile_app/www/
+          cp results/dual_horizon_dashboard.json mobile_app/www/results/
+          [ -f results/daily_learning_summary.json ] && cp results/daily_learning_summary.json mobile_app/www/results/ || true
+          [ -f results/dashboard_models.json ] && cp results/dashboard_models.json mobile_app/www/results/ || true
+          [ -f results/risk/risk_report.json ] && cp results/risk/risk_report.json mobile_app/www/results/risk/ || true
+          [ -f results/portfolio/portfolio_report.json ] && cp results/portfolio/portfolio_report.json mobile_app/www/results/portfolio/ || true
+          [ -f data/processed/history.json ] && cp data/processed/history.json mobile_app/www/data/processed/ || true
+          echo "window.GITHUB_REPO = '${{ github.repository }}';" > mobile_app/www/config.js
+
+      - name: Install Capacitor & build Android project
+        working-directory: mobile_app
+        run: |
+          npm install
+          npx cap add android
+          npx cap sync android
+
+      - name: Build Debug APK
+        working-directory: mobile_app/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Upload StockVision-PSX.apk
+        uses: actions/upload-artifact@v4
+        with:
+          name: StockVision-PSX-APK
+          path: mobile_app/android/app/build/outputs/apk/debug/app-debug.apk

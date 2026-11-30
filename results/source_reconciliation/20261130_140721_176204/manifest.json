@@ -1,0 +1,9 @@
+{
+  "original_sha256": "3f939987ce3c51b99436624d5ba162ac0fe9e357df298dc0b818c668c70f7eed",
+  "original_unchanged": true,
+  "sources": [
+    "Yahoo Finance",
+    "psxdata (PSX-backed third-party package)"
+  ],
+  "notes": "No prices repaired. Provider adjustment conventions may differ. Matched dates and comparable returns are diagnostic evidence only. Source history depth may differ. No new forecasts or training."
+}

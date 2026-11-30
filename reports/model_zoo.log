@@ -1,0 +1,15 @@
+[data] FRESH download rows=55284
+[data] {'rows': 55284, 'symbols': ['EFERT', 'FFC', 'HBL', 'LUCK', 'MARI', 'MCB', 'OGDC', 'PPL', 'PSO', 'SEARL', 'SYS', 'UBL'], 'first_date': '2008-01-01', 'last_date': '2026-11-20'}
+[split] train=30404 val=8421 cal=2807 test=11244 | persistence MAE val=0.01321 test=0.01563
+[A] LinearRegression             valMAE=0.01336 testMAE=0.01611 skill=-3.07% balAcc=48.9% (0.6s)
+[A] Ridge                        valMAE=0.01336 testMAE=0.01610 skill=-3.02% balAcc=48.9% (0.3s)
+[A] Lasso                        valMAE=0.01323 testMAE=0.01567 skill=-0.26% balAcc=49.0% (0.1s)
+[A] ElasticNet                   valMAE=0.01328 testMAE=0.01582 skill=-1.20% balAcc=49.3% (0.3s)
+[A] Huber                        valMAE=0.01325 testMAE=0.01588 skill=-1.59% balAcc=50.0% (6.1s)
+[A] SGD                          valMAE=0.01342 testMAE=0.01614 skill=-3.26% balAcc=48.9% (0.2s)
+[A] KNN (k=50)                   valMAE=0.01345 testMAE=0.01594 skill=-1.97% balAcc=52.1% (3.5s)
+[A] SVR (RBF kernel)             valMAE=0.02461 testMAE=0.02721 skill=-74.09% balAcc=50.7% (0.3s)
+[A] DecisionTree                 valMAE=0.01329 testMAE=0.01588 skill=-1.57% balAcc=52.5% (0.9s)
+[A] RandomForest                 valMAE=0.01323 testMAE=0.01577 skill=-0.90% balAcc=52.1% (220.8s)
+[A] ExtraTrees                   valMAE=0.01334 testMAE=0.01579 skill=-1.01% balAcc=52.4% (48.9s)
+[A] AdaBoost                     valMAE=0.01333 testMAE=0.01569 skill=-0.36% balAcc=50.0% (57.3s)

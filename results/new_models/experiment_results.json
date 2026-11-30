@@ -1,0 +1,603 @@
+{
+  "stage": "4_new_models",
+  "smoke": false,
+  "cutoffs": {
+    "train": [
+      "2008-03-10T00:00:00.000000000",
+      "2019-08-15T00:00:00.000000000"
+    ],
+    "validation": [
+      "2019-08-16T00:00:00.000000000",
+      "2022-04-26T00:00:00.000000000"
+    ],
+    "calibration": [
+      "2022-04-27T00:00:00.000000000",
+      "2023-03-20T00:00:00.000000000"
+    ],
+    "test": [
+      "2023-03-21T00:00:00.000000000",
+      "2026-11-20T00:00:00.000000000"
+    ]
+  },
+  "validation": {
+    "baselines": {
+      "Historical Mean": {
+        "n": 8409,
+        "mae": 0.013226128958152129,
+        "rmse": 0.01967190992730522,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -0.12414126905044842,
+        "regressor_sign_dir_acc": 0.4731834938756095,
+        "sign_mcc": 0.0,
+        "pearson_ic": 0.0,
+        "mase": 1.033610508986164,
+        "price_mae": 2.888504086131664,
+        "price_rmse": 7.071912285380666,
+        "spearman_rank_ic": 0.0
+      },
+      "Rolling Mean 60": {
+        "n": 8409,
+        "mae": 0.013515682050383702,
+        "rmse": 0.019883073273680375,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -2.3161095163897416,
+        "regressor_sign_dir_acc": 0.4938756094660483,
+        "sign_mcc": -0.0002847678097758432,
+        "pearson_ic": -0.0042583330830665645,
+        "mase": 1.0562388320568783,
+        "price_mae": 2.9554401927172065,
+        "price_rmse": 7.15275376933053,
+        "spearman_rank_ic": 0.016351168466425006
+      }
+    },
+    "direction_only": {
+      "Logistic Regression": {
+        "balanced_acc": 0.5022315236254444,
+        "acc": 0.5238435010108218,
+        "mcc": 0.007531928986839816
+      }
+    },
+    "trees": {
+      "Random Forest": {
+        "n": 8409,
+        "mae": 0.013229897827963022,
+        "rmse": 0.01946841411221697,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -0.15267228175752656,
+        "regressor_sign_dir_acc": 0.5039838268521822,
+        "sign_mcc": 0.02575188074154069,
+        "pearson_ic": 0.1411970153581204,
+        "mase": 1.033905042893694,
+        "price_mae": 2.8780493328506918,
+        "price_rmse": 6.979316932797649,
+        "spearman_rank_ic": 0.05360900448699663,
+        "classifier_balanced_acc": 0.5045441729349968,
+        "classifier_mcc": 0.02928388035965401
+      },
+      "Stacking": {
+        "n": 8409,
+        "mae": 0.013208097910338406,
+        "rmse": 0.019608430976044495,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": 0.012356959890347241,
+        "regressor_sign_dir_acc": 0.49613509335236056,
+        "sign_mcc": 0.032835217113924405,
+        "pearson_ic": 0.11414894463108873,
+        "mase": 1.0322013982352207,
+        "price_mae": 2.882983895352076,
+        "price_rmse": 7.0451586897883836,
+        "spearman_rank_ic": 0.05678954331732412,
+        "classifier_balanced_acc": 0.5130869627621764,
+        "classifier_mcc": 0.051860078565706215
+      },
+      "CatBoost": {
+        "n": 8409,
+        "mae": 0.013273956348613567,
+        "rmse": 0.019581598756528113,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -0.48620309486830937,
+        "regressor_sign_dir_acc": 0.5183731716018551,
+        "sign_mcc": 0.04418369860062334,
+        "pearson_ic": 0.11196300717440552,
+        "mase": 1.0373481780770024,
+        "price_mae": 2.891577043652831,
+        "price_rmse": 7.01456612536333,
+        "spearman_rank_ic": 0.07034548323273418,
+        "classifier_balanced_acc": 0.5156028234007319,
+        "classifier_mcc": 0.04385463740899119
+      }
+    },
+    "arima": {
+      "ARIMA (per-symbol, AIC order)": {
+        "n": 8409,
+        "mae": 0.013311058541030145,
+        "rmse": 0.019636785133807465,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -0.7670732698577432,
+        "regressor_sign_dir_acc": 0.4975621358068736,
+        "sign_mcc": 0.0069528226820965355,
+        "pearson_ic": 0.07217113813452398,
+        "mase": 1.0402476822410356,
+        "price_mae": 2.9081921387894756,
+        "price_rmse": 7.064286715404642,
+        "spearman_rank_ic": 0.025579216880189572
+      }
+    },
+    "sequence": {
+      "GRU": {
+        "n": 8409,
+        "mae": 0.013625330301788705,
+        "rmse": 0.019851124511692814,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -3.146166220684332,
+        "regressor_sign_dir_acc": 0.49815673682958733,
+        "sign_mcc": 0.012178174967563023,
+        "pearson_ic": 0.036915433219131606,
+        "mase": 1.0648077478222362,
+        "price_mae": 2.9801632635814665,
+        "price_rmse": 7.142612598631939,
+        "spearman_rank_ic": 0.03328037336606071,
+        "classifier_balanced_acc": 0.510482941764807,
+        "classifier_mcc": 0.024163945593399648
+      },
+      "LSTM": {
+        "n": 8409,
+        "mae": 0.013652476280267766,
+        "rmse": 0.020079950087418898,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -3.351666090882466,
+        "regressor_sign_dir_acc": 0.5016054227613271,
+        "sign_mcc": 0.0038992240644465928,
+        "pearson_ic": -0.004571549082146651,
+        "mase": 1.0669291825006253,
+        "price_mae": 2.9608366070034173,
+        "price_rmse": 7.147011916699407,
+        "spearman_rank_ic": 0.02689790299907871,
+        "classifier_balanced_acc": 0.5066056446456765,
+        "classifier_mcc": 0.014951054754013548
+      }
+    }
+  },
+  "test": {
+    "baselines": {
+      "Historical Mean": {
+        "n": 11244,
+        "mae": 0.015661335947623072,
+        "rmse": 0.049683283185070426,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": -0.18184615849570207,
+        "regressor_sign_dir_acc": 0.47002845962291,
+        "sign_mcc": 0.0,
+        "pearson_ic": -1.1831998678612337e-18,
+        "mase": 1.2239198235133222,
+        "price_mae": 5.15302026655916,
+        "price_rmse": 35.624979865355286,
+        "spearman_rank_ic": 0.0
+      },
+      "Rolling Mean 60": {
+        "n": 11244,
+        "mae": 0.016211369026235347,
+        "rmse": 0.05012003254059008,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": -3.700277117891715,
+        "regressor_sign_dir_acc": 0.4894165777303451,
+        "sign_mcc": 0.0004899774336756956,
+        "pearson_ic": -0.05278195160216129,
+        "mase": 1.2669044316433709,
+        "price_mae": 5.320124385666725,
+        "price_rmse": 35.84419775154623,
+        "spearman_rank_ic": -0.0037401304115928257
+      }
+    },
+    "direction_only": {
+      "Logistic Regression": {
+        "balanced_acc": 0.5024058121541032,
+        "acc": 0.5205442902881536,
+        "mcc": 0.006034933144357939
+      }
+    },
+    "trees": {
+      "Random Forest": {
+        "n": 11244,
+        "mae": 0.01575386503973416,
+        "rmse": 0.04956534363777186,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": -0.7737327831144114,
+        "regressor_sign_dir_acc": 0.5143187477765919,
+        "sign_mcc": 0.048670457732086586,
+        "pearson_ic": 0.06863861299565076,
+        "mase": 1.2311508918248117,
+        "price_mae": 5.1647917187330865,
+        "price_rmse": 35.59861064452553,
+        "spearman_rank_ic": 0.05248269032029988,
+        "classifier_balanced_acc": 0.5048149583490973,
+        "classifier_mcc": 0.03162490920682431
+      },
+      "Stacking": {
+        "n": 11244,
+        "mae": 0.015648274319775696,
+        "rmse": 0.049647254936494155,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": -0.09829402756884598,
+        "regressor_sign_dir_acc": 0.4871931696905016,
+        "sign_mcc": 0.02267700100403035,
+        "pearson_ic": 0.05921731498175817,
+        "mase": 1.2228990686234953,
+        "price_mae": 5.146444351105866,
+        "price_rmse": 35.600967168040654,
+        "spearman_rank_ic": 0.056515734557621676,
+        "classifier_balanced_acc": 0.5137393126128513,
+        "classifier_mcc": 0.050982719859414556
+      },
+      "CatBoost": {
+        "n": 11244,
+        "mae": 0.015875454247180676,
+        "rmse": 0.04973504984673389,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": -1.551510063141981,
+        "regressor_sign_dir_acc": 0.5186766275346851,
+        "sign_mcc": 0.04317135415673033,
+        "pearson_ic": 0.03500404268263854,
+        "mase": 1.2406529829501636,
+        "price_mae": 5.192546587505095,
+        "price_rmse": 35.42053347111345,
+        "spearman_rank_ic": 0.05284775132269333,
+        "classifier_balanced_acc": 0.5187433269568478,
+        "classifier_mcc": 0.050085897953864054
+      }
+    },
+    "arima": {
+      "ARIMA (per-symbol, AIC order)": {
+        "n": 11244,
+        "mae": 0.01596792638610229,
+        "rmse": 0.05020270145803524,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": -2.1430323717352096,
+        "regressor_sign_dir_acc": 0.49662041977943794,
+        "sign_mcc": 0.012029805680577323,
+        "pearson_ic": -0.025978614621354687,
+        "mase": 1.2478796004192831,
+        "price_mae": 5.241171113111109,
+        "price_rmse": 35.85990132103783,
+        "spearman_rank_ic": 0.016679169190618556
+      }
+    },
+    "sequence": {
+      "GRU": {
+        "n": 11244,
+        "mae": 0.016020194449583136,
+        "rmse": 0.04999926183631492,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": -2.477378759051896,
+        "regressor_sign_dir_acc": 0.5193881181074351,
+        "sign_mcc": 0.027660229386840398,
+        "pearson_ic": -0.029737633867187523,
+        "mase": 1.25196430425584,
+        "price_mae": 5.248378569204069,
+        "price_rmse": 35.65896303263225,
+        "spearman_rank_ic": 0.02621562151261736,
+        "classifier_balanced_acc": 0.5143703512951876,
+        "classifier_mcc": 0.03093243470560299
+      },
+      "LSTM": {
+        "n": 11244,
+        "mae": 0.01594334226096016,
+        "rmse": 0.04995496884224021,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": -1.9857735624505546,
+        "regressor_sign_dir_acc": 0.5265919601565279,
+        "sign_mcc": 0.044084612185367175,
+        "pearson_ic": -0.032327361107538616,
+        "mase": 1.2459583723576533,
+        "price_mae": 5.228899723602732,
+        "price_rmse": 35.70083779160898,
+        "spearman_rank_ic": 0.026346817698876923,
+        "classifier_balanced_acc": 0.5240921446345042,
+        "classifier_mcc": 0.053372721681211044
+      }
+    }
+  },
+  "notes": [
+    "Selection on validation only; test is diagnosis.",
+    "Final refits freeze configuration: ARIMA orders from train-only AIC; NN architecture/epochs fixed, scaler refit on train+validation.",
+    "Neural candidates are seed-ensembled in the full run; per-seed scores are recorded, seeds are never selected by test.",
+    "Common-subset tables score every model on identical rows; n/coverage reported beside every score.",
+    "HMM regimes are descriptive (smoothed), never forecast inputs."
+  ],
+  "arima_orders": {
+    "EFERT": [
+      0,
+      0,
+      0
+    ],
+    "FFC": [
+      0,
+      0,
+      1
+    ],
+    "HBL": [
+      1,
+      0,
+      1
+    ],
+    "LUCK": [
+      1,
+      0,
+      0
+    ],
+    "MARI": [
+      2,
+      0,
+      2
+    ],
+    "MCB": [
+      1,
+      0,
+      2
+    ],
+    "OGDC": [
+      1,
+      0,
+      2
+    ],
+    "PPL": [
+      0,
+      0,
+      1
+    ],
+    "PSO": [
+      2,
+      0,
+      2
+    ],
+    "SEARL": [
+      1,
+      0,
+      1
+    ],
+    "SYS": [
+      2,
+      0,
+      2
+    ],
+    "UBL": [
+      1,
+      0,
+      1
+    ]
+  },
+  "sequence_per_seed": {
+    "GRU": {
+      "42": {
+        "n": 8409,
+        "mae": 0.01365899070075386,
+        "rmse": 0.019939289116973673,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -3.40098140900007,
+        "regressor_sign_dir_acc": 0.50648115114758,
+        "sign_mcc": 0.021057015947615762,
+        "pearson_ic": 0.05168992117657867,
+        "mase": 1.0674382788126064,
+        "price_mae": 2.9882384374245685,
+        "price_rmse": 7.188614213557012,
+        "spearman_rank_ic": 0.012257827218155493,
+        "classifier_balanced_acc": 0.5111135095821914,
+        "classifier_mcc": 0.025521277164859173
+      },
+      "123": {
+        "n": 8409,
+        "mae": 0.014035751330042525,
+        "rmse": 0.020049106159598616,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -6.253126174174439,
+        "regressor_sign_dir_acc": 0.4869782376025687,
+        "sign_mcc": 0.0076425326457906975,
+        "pearson_ic": 0.031218963908616015,
+        "mase": 1.0968817952819492,
+        "price_mae": 3.0825484116718975,
+        "price_rmse": 7.255195495621842,
+        "spearman_rank_ic": 0.04270720526195883,
+        "classifier_balanced_acc": 0.5093297089630265,
+        "classifier_mcc": 0.020290278662116988
+      },
+      "456": {
+        "n": 8409,
+        "mae": 0.013938387801901824,
+        "rmse": 0.020243653999869597,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -5.516067003130742,
+        "regressor_sign_dir_acc": 0.4987513378523011,
+        "sign_mcc": -0.013428383081280233,
+        "pearson_ic": 0.007067973086445435,
+        "mase": 1.0892729199869469,
+        "price_mae": 3.039524521417912,
+        "price_rmse": 7.277693070490293,
+        "spearman_rank_ic": 0.011252120646224134,
+        "classifier_balanced_acc": 0.5110111664114706,
+        "classifier_mcc": 0.025349537864046975
+      }
+    },
+    "LSTM": {
+      "42": {
+        "n": 8409,
+        "mae": 0.013751889208170723,
+        "rmse": 0.020135940781501223,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -4.104239581494817,
+        "regressor_sign_dir_acc": 0.4950648115114758,
+        "sign_mcc": 0.0017099533428394191,
+        "pearson_ic": 0.01069651895006394,
+        "mase": 1.0746982166099024,
+        "price_mae": 2.9988913762560863,
+        "price_rmse": 7.201354461479488,
+        "spearman_rank_ic": -0.0015743943321039854,
+        "classifier_balanced_acc": 0.5067599820048483,
+        "classifier_mcc": 0.01501946410329586
+      },
+      "123": {
+        "n": 8409,
+        "mae": 0.013988727920527164,
+        "rmse": 0.020412500533583334,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -5.897150626668046,
+        "regressor_sign_dir_acc": 0.493043168034249,
+        "sign_mcc": -0.008087158946194006,
+        "pearson_ic": -0.014212548257341237,
+        "mase": 1.0932069566048714,
+        "price_mae": 3.022750167069908,
+        "price_rmse": 7.231614875709378,
+        "spearman_rank_ic": 0.03314166067468987,
+        "classifier_balanced_acc": 0.5031271965629941,
+        "classifier_mcc": 0.0068906908541674135
+      },
+      "456": {
+        "n": 8409,
+        "mae": 0.013932731200034597,
+        "rmse": 0.02038443744216161,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -5.473245524053305,
+        "regressor_sign_dir_acc": 0.5032703056249257,
+        "sign_mcc": -0.008414797094967669,
+        "pearson_ic": -0.005662369235190414,
+        "mase": 1.0888308614561693,
+        "price_mae": 3.0177310764397736,
+        "price_rmse": 7.271637734190511,
+        "spearman_rank_ic": 0.03363023219233724,
+        "classifier_balanced_acc": 0.5022640873615829,
+        "classifier_mcc": 0.005038882001110302
+      }
+    }
+  },
+  "common_subset_validation": {
+    "n": 8409,
+    "rows_total": 8409,
+    "persistence_mae": 0.013209730231404723,
+    "models": {
+      "Historical Mean": {
+        "mae": 0.013226128958152129,
+        "skill_pct": -0.12414126905044842
+      },
+      "Rolling Mean 60": {
+        "mae": 0.013515682050383702,
+        "skill_pct": -2.3161095163897416
+      },
+      "Random Forest": {
+        "mae": 0.013229897827963022,
+        "skill_pct": -0.15267228175752656
+      },
+      "Stacking": {
+        "mae": 0.013208097910338406,
+        "skill_pct": 0.012356959890347241
+      },
+      "CatBoost": {
+        "mae": 0.013273956348613567,
+        "skill_pct": -0.48620309486830937
+      },
+      "ARIMA": {
+        "mae": 0.013311058541030145,
+        "skill_pct": -0.7670732698577432
+      },
+      "GRU": {
+        "mae": 0.013625330301788705,
+        "skill_pct": -3.146166220684332
+      },
+      "LSTM": {
+        "mae": 0.013652476280267766,
+        "skill_pct": -3.351666090882466
+      }
+    }
+  },
+  "common_subset_test": {
+    "n": 11244,
+    "rows_total": 11244,
+    "persistence_mae": 0.01563290810477338,
+    "models": {
+      "Historical Mean": {
+        "mae": 0.015661335947623072,
+        "skill_pct": -0.18184615849570207
+      },
+      "Rolling Mean 60": {
+        "mae": 0.016211369026235347,
+        "skill_pct": -3.700277117891715
+      },
+      "Random Forest": {
+        "mae": 0.01575386503973416,
+        "skill_pct": -0.7737327831144114
+      },
+      "Stacking": {
+        "mae": 0.015648274319775696,
+        "skill_pct": -0.09829402756884598
+      },
+      "CatBoost": {
+        "mae": 0.015875454247180676,
+        "skill_pct": -1.551510063141981
+      },
+      "ARIMA": {
+        "mae": 0.01596792638610229,
+        "skill_pct": -2.1430323717352096
+      },
+      "GRU": {
+        "mae": 0.016020194449583136,
+        "skill_pct": -2.477378759051896
+      },
+      "LSTM": {
+        "mae": 0.01594334226096016,
+        "skill_pct": -1.9857735624505546
+      }
+    }
+  },
+  "hmm_regimes": {
+    "state_stats_train": {
+      "STRESS": {
+        "train_days": 248,
+        "mkt_ret_mean": -0.004076666455310797,
+        "mkt_ret_std": 0.029227497986896903
+      },
+      "NORMAL": {
+        "train_days": 2,
+        "mkt_ret_mean": 0.6895990349664642,
+        "mkt_ret_std": 0.019998220000297384
+      },
+      "CALM": {
+        "train_days": 2563,
+        "mkt_ret_mean": 0.0007130431098928169,
+        "mkt_ret_std": 0.00952279335970124
+      }
+    },
+    "by_split": {
+      "validation": {
+        "CALM": {
+          "rows": 7690,
+          "share": 0.9144963729337614,
+          "rf_mae": 0.011551337218866942,
+          "persistence_mae": 0.011503858456857408,
+          "rf_skill_pct": -0.41272032499002353
+        },
+        "STRESS": {
+          "rows": 719,
+          "share": 0.08550362706623856,
+          "rf_mae": 0.03118279224235643,
+          "persistence_mae": 0.03145472876585376,
+          "rf_skill_pct": 0.8645330421431896
+        }
+      },
+      "test": {
+        "CALM": {
+          "rows": 9263,
+          "share": 0.8238171469228033,
+          "rf_mae": 0.011583334379721547,
+          "persistence_mae": 0.01147310407471776,
+          "rf_skill_pct": -0.9607714205843498
+        },
+        "STRESS": {
+          "rows": 1981,
+          "share": 0.17618285307719672,
+          "rf_mae": 0.035283609856490455,
+          "persistence_mae": 0.03508382417262053,
+          "rf_skill_pct": -0.5694524145570146
+        }
+      }
+    }
+  },
+  "runtime_seconds": 3768.6
+}

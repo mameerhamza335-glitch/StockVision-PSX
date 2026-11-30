@@ -1,0 +1,104 @@
+{
+  "stage": "5_sentiment",
+  "smoke": false,
+  "scorer": "finbert",
+  "window_end": "2018-08-31",
+  "cutoffs": {
+    "train": [
+      "2008-03-10T00:00:00.000000000",
+      "2014-09-24T00:00:00.000000000"
+    ],
+    "validation": [
+      "2014-09-25T00:00:00.000000000",
+      "2016-03-15T00:00:00.000000000"
+    ],
+    "calibration": [
+      "2016-03-16T00:00:00.000000000",
+      "2016-09-09T00:00:00.000000000"
+    ],
+    "test": [
+      "2016-09-12T00:00:00.000000000",
+      "2018-08-31T00:00:00.000000000"
+    ]
+  },
+  "validation": {
+    "Random Forest": {
+      "base": {
+        "n": 4445,
+        "mae": 0.013296197566611274,
+        "baseline_mae": 0.0130220959048081,
+        "skill_pct": -2.1048966603138597,
+        "classifier_balanced_acc": 0.5092747557555904
+      },
+      "plus_sentiment": {
+        "n": 4445,
+        "mae": 0.013306964192959493,
+        "baseline_mae": 0.0130220959048081,
+        "skill_pct": -2.187576333593211,
+        "classifier_balanced_acc": 0.509382181393633
+      }
+    },
+    "Stacking": {
+      "base": {
+        "n": 4445,
+        "mae": 0.01310400073103661,
+        "baseline_mae": 0.0130220959048081,
+        "skill_pct": -0.6289680772376238,
+        "classifier_balanced_acc": 0.5131752512691836
+      },
+      "plus_sentiment": {
+        "n": 4445,
+        "mae": 0.013110529289540504,
+        "baseline_mae": 0.0130220959048081,
+        "skill_pct": -0.6791025452342891,
+        "classifier_balanced_acc": 0.5172198368116235
+      }
+    }
+  },
+  "test": {
+    "Random Forest": {
+      "base": {
+        "n": 6161,
+        "mae": 0.012432939877756755,
+        "baseline_mae": 0.012283263317644011,
+        "skill_pct": -1.2185406780113928,
+        "classifier_balanced_acc": 0.5075122893441546
+      },
+      "plus_sentiment": {
+        "n": 6161,
+        "mae": 0.012449621256448018,
+        "baseline_mae": 0.012283263317644011,
+        "skill_pct": -1.3543464346730039,
+        "classifier_balanced_acc": 0.5052686179333211
+      }
+    },
+    "Stacking": {
+      "base": {
+        "n": 6161,
+        "mae": 0.012322403261204694,
+        "baseline_mae": 0.012283263317644011,
+        "skill_pct": -0.3186445047095976,
+        "classifier_balanced_acc": 0.515626247267586
+      },
+      "plus_sentiment": {
+        "n": 6161,
+        "mae": 0.012312238704811553,
+        "baseline_mae": 0.012283263317644011,
+        "skill_pct": -0.23589323470678547,
+        "classifier_balanced_acc": 0.507640754579461
+      }
+    }
+  },
+  "notes": [
+    "Evaluation restricted to the CNH-PSX coverage window (rows dated <= 2018-08-31); no sentiment claim outside it.",
+    "Lag-1 causal alignment: a headline dated d first enters the NEXT session's row (news/features.py).",
+    "Arms differ only in features; selection on validation only."
+  ],
+  "validation_feature_coverage": {
+    "news_ticker_1": 0.03689538807649044,
+    "news_sector_1": 0.3228346456692913,
+    "news_market_1": 0.6845894263217098,
+    "has_ticker_news": 0.6553430821147357
+  },
+  "runtime_seconds": 2331.1
+}

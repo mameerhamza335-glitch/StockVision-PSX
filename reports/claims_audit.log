@@ -1,0 +1,25 @@
+[Part1] {'test_rows': 11244, 'naive_forecast_price_R2': 0.9902, 'naive_forecast_MAPE_%': 1.674, 'interpretation': "A forecast with ZERO model and ZERO skill already achieves this R2/MAPE. Claims of '98% R2' (Polynomial Regression repo) or '95% price proximity / MAPE 4.94%' (cement LSTM repo) are therefore consistent with no predictive skill at all."}
+$^KSE: possibly delisted; no timezone found
+[Part2] KSE-100 rows 2010-2023: 0
+[Part2] usable rows after indicators: 0
+Traceback (most recent call last):
+  File "/home/hatch/workspace/stockvision-ai/scripts/run_claims_audit.py", line 113, in <module>
+    run_variant("P_proper_chronological_lagged_scalerTrainOnly", Xp.reset_index(drop=True), yp.reset_index(drop=True),
+  File "/home/hatch/workspace/stockvision-ai/scripts/run_claims_audit.py", line 96, in run_variant
+    scaler = MinMaxScaler().fit(X.iloc[scaler_fit_idx if scaler_fit_idx is not None else tr_idx])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_data.py", line 473, in fit
+    return self.partial_fit(X, y)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_data.py", line 513, in partial_fit
+    X = validate_data(
+        ^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py", line 3041, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py", line 1113, in check_array
+    raise ValueError(
+ValueError: Found array with 0 sample(s) (shape=(0, 24)) while a minimum of 1 is required by MinMaxScaler.

@@ -1,0 +1,65 @@
+[train_rf_42] fitted on train (44079 rows)
+[chunk done] fit_rf_42 in 344.8s (3/32)
+[train_rf_123] fitted on train (44079 rows)
+[chunk done] fit_rf_123 in 341.3s (4/32)
+[train_rf_456] fitted on train (44079 rows)
+[chunk done] fit_rf_456 in 338.8s (5/32)
+[score_rf] Random Forest [seed-ensemble x3] val MAE=0.01595
+[chunk done] score_rf in 0.2s (6/32)
+[train_xgb_42] fitted on train (44079 rows)
+[chunk done] fit_xgb_42 in 5.4s (7/32)
+[train_xgb_123] fitted on train (44079 rows)
+[chunk done] fit_xgb_123 in 4.7s (8/32)
+[train_xgb_456] fitted on train (44079 rows)
+[chunk done] fit_xgb_456 in 5.0s (9/32)
+[score_xgb] XGBoost [seed-ensemble x3] val MAE=0.01602
+[chunk done] score_xgb in 0.1s (10/32)
+[train_lgbm_42] fitted on train (44079 rows)
+[chunk done] fit_lgbm_42 in 10.4s (11/32)
+[train_lgbm_123] fitted on train (44079 rows)
+[chunk done] fit_lgbm_123 in 8.3s (12/32)
+[train_lgbm_456] fitted on train (44079 rows)
+[chunk done] fit_lgbm_456 in 8.0s (13/32)
+[score_lgbm] LightGBM [seed-ensemble x3] val MAE=0.01606
+[chunk done] score_lgbm in 0.1s (14/32)
+[train_stack_42] fitted on train (44079 rows)
+[chunk done] fit_stack_42 in 1119.8s (15/32)
+[train_stack_123] fitted on train (44079 rows)
+[chunk done] fit_stack_123 in 1120.5s (16/32)
+[train_stack_456] fitted on train (44079 rows)
+[chunk done] fit_stack_456 in 1119.5s (17/32)
+[score_stack] Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] val MAE=0.01593
+[chunk done] score_stack in 0.2s (18/32)
+[shrinkage] x0.25: MAE=0.01596
+[shrinkage] x0.5: MAE=0.01595
+[shrinkage] x0.75: MAE=0.01594
+[selection] winner after shrinkage: Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] (val MAE=0.01593); tune_required=False
+[chunk done] shrinkage in 0.0s (19/32)
+[winner_val_frame] recorded for Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]
+[chunk done] winner_val_frame in 0.0s (20/32)
+[dev_winner_42] fitted on dev (47079 rows)
+[chunk done] dev_42 in 1210.7s (21/32)
+[dev_stack_123] fitted on dev (47079 rows) via manual units
+[chunk done] dev_123 in 1256.1s (22/32)
+[dev_stack_456] fitted on dev (47079 rows) via manual units
+[chunk done] dev_456 in 1231.8s (23/32)
+[calibrate] recent_skill_val=0.0024, typical_width=0.05892
+[chunk done] calibrate in 0.1s (24/32)
+[test_eval] MAE=0.01447 skill=-0.0082 dirAcc=0.560
+[chunk done] test_eval in 0.4s (25/32)
+[gate_ablation] coverage=1.000
+[chunk done] gate_ablation in 0.6s (26/32)
+[wf_fold1] XGBoost MAE=0.02001 skill=-0.022
+[chunk done] wf_fold1 in 14.1s (27/32)
+[wf_fold2] XGBoost MAE=0.02237 skill=-0.015
+[chunk done] wf_fold2 in 14.3s (28/32)
+[wf_fold3] XGBoost MAE=0.01047 skill=-0.027
+[chunk done] wf_fold3 in 13.7s (29/32)
+[wf_fold4] XGBoost MAE=0.01117 skill=-0.025
+[chunk done] wf_fold4 in 13.5s (30/32)
+[wf_fold5] XGBoost MAE=0.00940 skill=-0.003
+[chunk done] wf_fold5 in 15.0s (31/32)
+[assemble] winner model saved: /home/hatch/workspace/stockvision-ai/models_saved/recent_split/winner_model.joblib
+[assemble] DONE. Winner: Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]; test MAE=0.01447
+[chunk done] assemble in 40.5s (32/32)
+STATUS: COMPLETE

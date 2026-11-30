@@ -1,0 +1,42 @@
+[train_rf_123] fitted on train (41988 rows)
+[chunk done] fit_rf_123 in 334.5s (4/32)
+[train_rf_456] fitted on train (41988 rows)
+[chunk done] fit_rf_456 in 333.5s (5/32)
+[score_rf] Random Forest [seed-ensemble x3] val MAE=0.01161
+[chunk done] score_rf in 0.2s (6/32)
+[train_xgb_42] fitted on train (41988 rows)
+[chunk done] fit_xgb_42 in 5.7s (7/32)
+[train_xgb_123] fitted on train (41988 rows)
+[chunk done] fit_xgb_123 in 4.4s (8/32)
+[train_xgb_456] fitted on train (41988 rows)
+[chunk done] fit_xgb_456 in 4.3s (9/32)
+[score_xgb] XGBoost [seed-ensemble x3] val MAE=0.01199
+[chunk done] score_xgb in 0.1s (10/32)
+[train_lgbm_42] fitted on train (41988 rows)
+[chunk done] fit_lgbm_42 in 7.2s (11/32)
+[train_lgbm_123] fitted on train (41988 rows)
+[chunk done] fit_lgbm_123 in 6.6s (12/32)
+[train_lgbm_456] fitted on train (41988 rows)
+[chunk done] fit_lgbm_456 in 7.7s (13/32)
+[score_lgbm] LightGBM [seed-ensemble x3] val MAE=0.01237
+[chunk done] score_lgbm in 0.1s (14/32)
+[train_stack_42] fitted on train (41988 rows) via manual units
+[chunk done] fit_stack_42 in 1098.4s (15/32)
+[train_stack_123] fitted on train (41988 rows) via manual units
+[chunk done] fit_stack_123 in 1100.3s (16/32)
+[train_stack_456] fitted on train (41988 rows) via manual units
+[chunk done] fit_stack_456 in 1098.3s (17/32)
+[score_stack] Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] val MAE=0.01154
+[chunk done] score_stack in 0.2s (18/32)
+[shrinkage] x0.25: MAE=0.01151
+[shrinkage] x0.5: MAE=0.01152
+[shrinkage] x0.75: MAE=0.01153
+[selection] winner after shrinkage: Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.25 (val MAE=0.01151); tune_required=False
+[chunk done] shrinkage in 0.0s (19/32)
+[winner_val_frame] recorded for Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.25
+[chunk done] winner_val_frame in 0.1s (20/32)
+[dev_stack_42] fitted on dev (48280 rows) via manual units
+[chunk done] dev_42 in 1281.3s (21/32)
+[dev_stack_123] fitted on dev (48280 rows) via manual units
+[chunk done] dev_123 in 1296.9s (22/32)
+STATUS: another runner is alive (pid 1737); exiting

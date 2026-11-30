@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StockVision PSX — Dual-Horizon Direction &amp; Risk Decision Support</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="syncOverlay" class="sync-overlay">
+  <div class="sync-box">
+    <div class="spinner" aria-hidden="true"></div>
+    <h3 id="syncTitle">Checking PSX Market Close &amp; Updating Models…</h3>
+    <p id="syncSub">Fetching latest bars, grading prior predictions, and updating forecasts.</p>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-mark">SV</div>
+      <div>
+        <h1>StockVision PSX</h1>
+        <p>Dual-Horizon Direction &amp; Evidence-Gated Risk System · 12 PSX Equities</p>
+      </div>
+    </div>
+    <nav class="nav-tabs" aria-label="Dashboard sections">
+      <button class="tab-btn active" data-tab="overview">Overview &amp; Signals</button>
+      <button class="tab-btn" data-tab="stock">Stock Deep-Dive</button>
+      <button class="tab-btn" data-tab="accuracy">Horizon &amp; Accuracy Proof</button>
+      <button class="tab-btn" data-tab="methodology">Risk &amp; Methodology</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="notice-bar">
+    <span><strong>Research &amp; Decision-Support Only:</strong> Forecasts are out-of-sample statistical estimates, not financial advice or guaranteed returns.</span>
+    <span style="display:flex;align-items:center;gap:10px;">
+      <span id="asOfBadge" class="num">Loading data…</span>
+      <button id="syncNowBtn" class="sync-btn" type="button">Sync Now</button>
+    </span>
+  </div>
+
+  <!-- TAB 1: OVERVIEW & LIVE SIGNALS -->
+  <section id="tab-overview" class="tab-panel active">
+    <div class="kpi-grid" id="kpiGrid">
+      <div class="kpi-card">
+        <div class="kpi-label">40-Day Selective Accuracy</div>
+        <div class="kpi-value num" id="kpi40Acc">—</div>
+        <div class="kpi-sub" id="kpi40Sub">Loading…</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">60-Day Trend Accuracy</div>
+        <div class="kpi-value num" id="kpi60Acc">—</div>
+        <div class="kpi-sub" id="kpi60Sub">Loading…</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">1-Day Risk Interval (90% Target)</div>
+        <div class="kpi-value num" id="kpi1Cov">—</div>
+        <div class="kpi-sub" id="kpi1Sub">Loading…</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Evidence Gate (12 PSX Stocks)</div>
+        <div class="kpi-value num" id="kpiGate">—</div>
+        <div class="kpi-sub" id="kpiGateSub">Loading…</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">PSX Blue-Chip Watchlist — Dual-Horizon Signals</h2>
+          <p class="card-sub">Click any company row to inspect its price chart, multi-model consensus, and risk intervals.</p>
+        </div>
+        <div>
+          <a href="/api/v1/forecasts.csv" download>Download CSV</a>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="watchlistTable">
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Last Close</th>
+              <th>40-Day Trend &amp; P(up)</th>
+              <th>60-Day Trend &amp; P(up)</th>
+              <th>Evidence Gate (40d)</th>
+              <th>1-Day 90% Price Range</th>
+              <th>40d Test Acc (Sel.)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="guide-box">
+      <strong>How to read this dashboard:</strong> Short-term daily stock moves (`1-day`) are mostly market noise (~53.9% direction accuracy), so StockVision uses a <strong>Dual-Horizon</strong> design.
+      <strong>40-Day &amp; 60-Day horizons</strong> capture medium-term trend direction (<strong>60.8%–64.9%</strong> accuracy when confident), while the <strong>1-Day Conformal Interval</strong> shows expected short-term price volatility in PKR. When confidence is too low, the <strong>Evidence Gate</strong> intentionally marks the stock as <em>Cautious / Abstain</em> to help avoid overtrading.
+    </div>
+
+    <div class="card" style="margin-top:18px;" id="learningCard">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">Sequential Daily Self-Learning Loop</h2>
+          <p class="card-sub">Fetches each new PSX close sequentially, grades prior predictions, boosts weights on recent misses, and re-trains.</p>
+        </div>
+        <span class="pill pill-navy num" id="learningBadge">Loading…</span>
+      </div>
+      <div id="learningBody" class="card-sub">Loading learning summary…</div>
+    </div>
+  </section>
+
+  <!-- TAB 2: STOCK DEEP-DIVE -->
+  <section id="tab-stock" class="tab-panel">
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title" id="deepDiveTitle">Company Deep-Dive</h2>
+          <p class="card-sub" id="deepDiveSub">Select a PSX symbol below</p>
+        </div>
+        <div>
+          <a id="ohlcCsvLink" href="#" download>Download OHLC CSV</a>
+        </div>
+      </div>
+      <div class="symbol-pills" id="symbolPills"></div>
+      <canvas id="historyChart" width="1100" height="300"></canvas>
+      <p class="card-sub" style="margin-top:8px;">Candlestick chart (last 120 sessions) when FastAPI is running; adjusted-close trend line when opened statically.</p>
+    </div>
+
+    <div class="grid-3" id="horizonCards">
+      <div class="card" id="cardH40">Loading…</div>
+      <div class="card" id="cardH60">Loading…</div>
+      <div class="card" id="cardH1">Loading…</div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">Next-Session Multi-Model Consensus (Short-Term Risk View)</h2>
+          <p class="card-sub">Direction from each model's calibrated classifier; return magnitude from its regressor. Mixed Signals means size and direction disagree.</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="allModelsTable">
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>Pred. Price</th>
+              <th>Pred. Return</th>
+              <th>Direction</th>
+              <th>Certainty</th>
+              <th>Val MAE</th>
+              <th>Val Bal. Acc.</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: HORIZON & ACCURACY PROOF -->
+  <section id="tab-accuracy" class="tab-panel">
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">Why 40–60 Days? Horizon Accuracy Comparison (Unseen Test: 2023–2026)</h2>
+          <p class="card-sub">Comparison of Full-Coverage Accuracy vs Evidence-Gated Selective Accuracy (Top 50% confidence) vs Majority Baseline.</p>
+        </div>
+      </div>
+      <canvas id="horizonChart" width="1100" height="280"></canvas>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">Report-Ready Validation &amp; Test Metrics Across Horizons</h2>
+          <p class="card-sub">All three metrics shown together: Hit Rate (Accuracy), Balanced Accuracy, and Selective Evidence-Gate Accuracy.</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="horizonTable">
+          <thead>
+            <tr>
+              <th>Horizon</th>
+              <th>Test Samples</th>
+              <th>Majority Baseline</th>
+              <th>Full Accuracy</th>
+              <th>Balanced Acc.</th>
+              <th>Top-50% Selective Acc.</th>
+              <th>Top-50% Bal. Acc.</th>
+              <th>Top-30% Selective Acc.</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">Per-Symbol Unseen Test Performance (40-Day vs 60-Day)</h2>
+          <p class="card-sub">Shows which PSX blue-chips respond best to medium-term trend &amp; selective confidence filtering.</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="perSymbolTable">
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Sector</th>
+              <th>40d All Acc</th>
+              <th>40d Selective Acc</th>
+              <th>40d Sel. Bal. Acc</th>
+              <th>60d All Acc</th>
+              <th>60d Selective Acc</th>
+              <th>1d Return MAE</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: RISK & METHODOLOGY -->
+  <section id="tab-methodology" class="tab-panel">
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Problem Statement</h2>
+      </div>
+      <div class="guide-box" id="problemStatement">Loading…</div>
+
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-num">Step 1 · Causal Data</div>
+          <h4>Zero-Leakage Features</h4>
+          <p>25 stationary features combining stock momentum, volatility ratios, KSE-100 index regime, and market breadth.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-num">Step 2 · Walk-Forward</div>
+          <h4>Rolling Regime Adaptation</h4>
+          <p>Quarterly retraining on a 2-year rolling window with 180-day half-life decay to adapt to PSX regime shifts.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-num">Step 3 · Hybrid Model</div>
+          <h4>LightGBM + Ridge/Logistic</h4>
+          <p>Blends regularized gradient boosted trees with L2 linear models to prevent overfitting on noisy market bars.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-num">Step 4 · Reliability</div>
+          <h4>Evidence Gate &amp; Conformal</h4>
+          <p>Suppresses low-confidence signals and outputs 90% conformal price intervals for honest risk sizing.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">Historical Risk &amp; Portfolio Profile (Descriptive)</h2>
+          <p class="card-sub">Realised risk metrics over full PSX history (risk-free benchmark = SBP policy rate).</p>
+        </div>
+      </div>
+      <div id="riskSummary" class="card-sub" style="margin-bottom:10px;">Loading…</div>
+      <div class="table-wrap">
+        <table id="riskTable">
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Ann. Return</th>
+              <th>Ann. Volatility</th>
+              <th>Sharpe</th>
+              <th>VaR 95% (1-day)</th>
+              <th>Max Drawdown</th>
+              <th>Beta vs KSE-100</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div id="portfolioSummary" class="guide-box" style="margin-top:14px;">Loading…</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>StockVision PSX — Muhammad Ameer Hamza (2022-GU-1657), BS IT, Ghazi University D.G. Khan.</span>
+  <span>Data: Yahoo Finance PSX (.KA) &amp; KSE-100 Index · Strictly Causal Walk-Forward Evaluation (2023–2026).</span>
+</footer>
+
+<script src="config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

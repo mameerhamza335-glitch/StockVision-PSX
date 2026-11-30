@@ -1,0 +1,153 @@
+{
+  "source": "Yahoo Finance (PSX .KA tickers, Adj Close)",
+  "period_requested": "max",
+  "dataset_sha256": "2a74f14b1412e4173bdd6f0b01db36122ede6c49c50d144188185b2bca60519d",
+  "symbols_ok": [
+    "HBL",
+    "MCB",
+    "UBL",
+    "OGDC",
+    "PPL",
+    "MARI",
+    "PSO",
+    "FFC",
+    "EFERT",
+    "LUCK",
+    "SYS",
+    "SEARL"
+  ],
+  "audit": [
+    {
+      "symbol": "HBL",
+      "rows": 4906,
+      "first_date": "2008-01-01",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 13,
+      "status": "cleaned",
+      "note": "removed_13_invalid_ohlc_rows"
+    },
+    {
+      "symbol": "MCB",
+      "rows": 4906,
+      "first_date": "2008-01-01",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 18,
+      "status": "cleaned",
+      "note": "removed_18_invalid_ohlc_rows"
+    },
+    {
+      "symbol": "UBL",
+      "rows": 4907,
+      "first_date": "2008-01-01",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 14,
+      "status": "cleaned",
+      "note": "removed_14_invalid_ohlc_rows"
+    },
+    {
+      "symbol": "OGDC",
+      "rows": 4906,
+      "first_date": "2008-01-01",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 8,
+      "status": "cleaned",
+      "note": "removed_8_invalid_ohlc_rows"
+    },
+    {
+      "symbol": "PPL",
+      "rows": 4906,
+      "first_date": "2008-01-01",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 15,
+      "status": "cleaned",
+      "note": "removed_15_invalid_ohlc_rows"
+    },
+    {
+      "symbol": "MARI",
+      "rows": 4906,
+      "first_date": "2008-01-01",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 18,
+      "status": "cleaned",
+      "note": "removed_18_invalid_ohlc_rows"
+    },
+    {
+      "symbol": "PSO",
+      "rows": 4906,
+      "first_date": "2008-01-01",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 15,
+      "status": "cleaned",
+      "note": "removed_15_invalid_ohlc_rows"
+    },
+    {
+      "symbol": "FFC",
+      "rows": 4906,
+      "first_date": "2008-01-01",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 18,
+      "status": "cleaned",
+      "note": "removed_18_invalid_ohlc_rows"
+    },
+    {
+      "symbol": "EFERT",
+      "rows": 3327,
+      "first_date": "2014-01-20",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 2,
+      "status": "cleaned",
+      "note": "removed_2_invalid_ohlc_rows"
+    },
+    {
+      "symbol": "LUCK",
+      "rows": 4907,
+      "first_date": "2008-01-01",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 14,
+      "status": "cleaned",
+      "note": "removed_14_invalid_ohlc_rows"
+    },
+    {
+      "symbol": "SYS",
+      "rows": 3047,
+      "first_date": "2015-02-16",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 4,
+      "status": "cleaned",
+      "note": "removed_4_invalid_ohlc_rows"
+    },
+    {
+      "symbol": "SEARL",
+      "rows": 4906,
+      "first_date": "2008-01-01",
+      "last_date": "2026-11-20",
+      "missing_cells": 0,
+      "duplicate_dates": 0,
+      "invalid_rows": 13,
+      "status": "cleaned",
+      "note": "removed_13_invalid_ohlc_rows"
+    }
+  ]
+}

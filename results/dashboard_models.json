@@ -1,0 +1,1070 @@
+{
+  "winner_model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+  "method": {
+    "direction_owner": "classifier \u2014 calibrated P(up) vs a validation-tuned threshold",
+    "threshold_rule": "fine grid 0.300-0.700 step 0.001 on validation, maximising balanced accuracy; operating point = centre of the widest plateau within 0.002 of the best",
+    "calibration": "isotonic, fitted on the calibration split only (train-fitted model), applied to validation for threshold tuning and to the dev-fitted model for live forecasts",
+    "magnitude_owner": "regressor \u2014 predicted return and price; shrinkage x0.25 applies to the winner configuration only",
+    "mixed_signals": "regressor sign and classifier direction disagree: the forecast is flagged, never silently contradicted",
+    "disclosure": "Thresholds and calibrators use development data only (train/validation/calibration). The test split is not used anywhere in this file."
+  },
+  "models": [
+    {
+      "model": "Persistence (baseline)",
+      "recommended": false,
+      "threshold": {
+        "argmax_threshold": 0.5,
+        "plateau_from": 0.3,
+        "plateau_to": 0.7,
+        "plateau_centre": 0.5,
+        "note": "constant base-rate probability; threshold fixed at 0.5"
+      },
+      "calibration_brier_calibration_split": {
+        "before": null,
+        "after": null
+      },
+      "validation": {
+        "mae_return": 0.013209730231404723,
+        "direction_accuracy_fixed_rule": 0.5268165061243906,
+        "balanced_accuracy_fixed_rule": 0.5,
+        "balanced_accuracy_raw_0.5": 0.5
+      }
+    },
+    {
+      "model": "Random Forest [seed-ensemble x3]",
+      "recommended": false,
+      "threshold": {
+        "argmax_threshold": 0.438,
+        "argmax_balanced_accuracy": 0.5233670903167136,
+        "plateau_from": 0.376,
+        "plateau_to": 0.455,
+        "plateau_centre": 0.415,
+        "centre_balanced_accuracy": 0.5215043481664744
+      },
+      "calibration_brier_calibration_split": {
+        "before": 0.24393229126393104,
+        "after": 0.24189998631156262
+      },
+      "validation": {
+        "mae_return": 0.013229897827963022,
+        "direction_accuracy_fixed_rule": 0.5013675823522417,
+        "balanced_accuracy_fixed_rule": 0.5215043481664744,
+        "balanced_accuracy_raw_0.5": 0.5118268482898649
+      }
+    },
+    {
+      "model": "XGBoost [seed-ensemble x3]",
+      "recommended": false,
+      "threshold": {
+        "argmax_threshold": 0.436,
+        "argmax_balanced_accuracy": 0.5284200574460614,
+        "plateau_from": 0.436,
+        "plateau_to": 0.437,
+        "plateau_centre": 0.436,
+        "centre_balanced_accuracy": 0.5284200574460614
+      },
+      "calibration_brier_calibration_split": {
+        "before": 0.24449401224315978,
+        "after": 0.24225118668660786
+      },
+      "validation": {
+        "mae_return": 0.013260077320224339,
+        "direction_accuracy_fixed_rule": 0.5318111547151861,
+        "balanced_accuracy_fixed_rule": 0.5284200574460614,
+        "balanced_accuracy_raw_0.5": 0.5144042056008491
+      }
+    },
+    {
+      "model": "LightGBM [seed-ensemble x3]",
+      "recommended": false,
+      "threshold": {
+        "argmax_threshold": 0.45,
+        "argmax_balanced_accuracy": 0.5224226852374515,
+        "plateau_from": 0.429,
+        "plateau_to": 0.45,
+        "plateau_centre": 0.439,
+        "centre_balanced_accuracy": 0.5223865757983363
+      },
+      "calibration_brier_calibration_split": {
+        "before": 0.24630035293793764,
+        "after": 0.2432014875845664
+      },
+      "validation": {
+        "mae_return": 0.01338081740110341,
+        "direction_accuracy_fixed_rule": 0.5369247235105244,
+        "balanced_accuracy_fixed_rule": 0.5223865757983363,
+        "balanced_accuracy_raw_0.5": 0.5162042880880833
+      }
+    },
+    {
+      "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+      "recommended": false,
+      "threshold": {
+        "argmax_threshold": 0.458,
+        "argmax_balanced_accuracy": 0.5263664146475543,
+        "plateau_from": 0.432,
+        "plateau_to": 0.458,
+        "plateau_centre": 0.445,
+        "centre_balanced_accuracy": 0.5260406070924271
+      },
+      "calibration_brier_calibration_split": {
+        "before": 0.24418541982655584,
+        "after": 0.242291536999838
+      },
+      "validation": {
+        "mae_return": 0.013208097910338406,
+        "direction_accuracy_fixed_rule": 0.5391842073968367,
+        "balanced_accuracy_fixed_rule": 0.5260406070924271,
+        "balanced_accuracy_raw_0.5": 0.513274714826201
+      }
+    },
+    {
+      "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+      "recommended": true,
+      "threshold": {
+        "argmax_threshold": 0.458,
+        "argmax_balanced_accuracy": 0.5263664146475543,
+        "plateau_from": 0.432,
+        "plateau_to": 0.458,
+        "plateau_centre": 0.445,
+        "centre_balanced_accuracy": 0.5260406070924271
+      },
+      "calibration_brier_calibration_split": {
+        "before": 0.24418541982655584,
+        "after": 0.242291536999838
+      },
+      "validation": {
+        "mae_return": 0.013207642360818728,
+        "direction_accuracy_fixed_rule": 0.5391842073968367,
+        "balanced_accuracy_fixed_rule": 0.5260406070924271,
+        "balanced_accuracy_raw_0.5": 0.513274714826201
+      }
+    }
+  ],
+  "symbols": {
+    "HBL": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 303.47,
+          "last_close_pkr": 303.47,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0001655692076601987,
+          "predicted_price_pkr": 303.52,
+          "last_close_pkr": 303.47,
+          "prob_up_calibrated": 0.43700787401574803,
+          "direction": "UP",
+          "certainty": 0.43700787401574803,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0006288982500943044,
+          "predicted_price_pkr": 303.66,
+          "last_close_pkr": 303.47,
+          "prob_up_calibrated": 0.4373956620693207,
+          "direction": "UP",
+          "certainty": 0.4373956620693207,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0006660415129754836,
+          "predicted_price_pkr": 303.67,
+          "last_close_pkr": 303.47,
+          "prob_up_calibrated": 0.4284931506849315,
+          "direction": "DOWN",
+          "certainty": 0.5715068493150686,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00032874264806174227,
+          "predicted_price_pkr": 303.57,
+          "last_close_pkr": 303.47,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 8.218566201543557e-05,
+          "predicted_price_pkr": 303.49,
+          "last_close_pkr": 303.47,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        }
+      ]
+    },
+    "MCB": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 404.31,
+          "last_close_pkr": 404.31,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.00024318710588652867,
+          "predicted_price_pkr": 404.21,
+          "last_close_pkr": 404.31,
+          "prob_up_calibrated": 0.43700787401574803,
+          "direction": "UP",
+          "certainty": 0.43700787401574803,
+          "regressor_direction": "DOWN",
+          "mixed_signals": true
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.00031634596234653145,
+          "predicted_price_pkr": 404.18,
+          "last_close_pkr": 404.31,
+          "prob_up_calibrated": 0.4357832074165344,
+          "direction": "DOWN",
+          "certainty": 0.5642167925834656,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.00037179870145542413,
+          "predicted_price_pkr": 404.16,
+          "last_close_pkr": 404.31,
+          "prob_up_calibrated": 0.4284931506849315,
+          "direction": "DOWN",
+          "certainty": 0.5715068493150686,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00021807581230364964,
+          "predicted_price_pkr": 404.4,
+          "last_close_pkr": 404.31,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 5.451895307591241e-05,
+          "predicted_price_pkr": 404.33,
+          "last_close_pkr": 404.31,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        }
+      ]
+    },
+    "UBL": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 431.44,
+          "last_close_pkr": 431.44,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0025319462043980976,
+          "predicted_price_pkr": 432.53,
+          "last_close_pkr": 431.44,
+          "prob_up_calibrated": 0.5022026431718062,
+          "direction": "UP",
+          "certainty": 0.5022026431718062,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0029734916364153228,
+          "predicted_price_pkr": 432.72,
+          "last_close_pkr": 431.44,
+          "prob_up_calibrated": 0.5102040767669678,
+          "direction": "UP",
+          "certainty": 0.5102040767669678,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0027169457437974573,
+          "predicted_price_pkr": 432.61,
+          "last_close_pkr": 431.44,
+          "prob_up_calibrated": 0.5012106537530265,
+          "direction": "UP",
+          "certainty": 0.5012106537530265,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0008892949876879515,
+          "predicted_price_pkr": 431.82,
+          "last_close_pkr": 431.44,
+          "prob_up_calibrated": 0.5246913580246914,
+          "direction": "UP",
+          "certainty": 0.5246913580246914,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 0.00022232374692198787,
+          "predicted_price_pkr": 431.54,
+          "last_close_pkr": 431.44,
+          "prob_up_calibrated": 0.5246913580246914,
+          "direction": "UP",
+          "certainty": 0.5246913580246914,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        }
+      ]
+    },
+    "OGDC": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 312.55,
+          "last_close_pkr": 312.55,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.000259881406881028,
+          "predicted_price_pkr": 312.47,
+          "last_close_pkr": 312.55,
+          "prob_up_calibrated": 0.43700787401574803,
+          "direction": "UP",
+          "certainty": 0.43700787401574803,
+          "regressor_direction": "DOWN",
+          "mixed_signals": true
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.000326124660205096,
+          "predicted_price_pkr": 312.45,
+          "last_close_pkr": 312.55,
+          "prob_up_calibrated": 0.4373956620693207,
+          "direction": "UP",
+          "certainty": 0.4373956620693207,
+          "regressor_direction": "DOWN",
+          "mixed_signals": true
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.00019236020395526767,
+          "predicted_price_pkr": 312.49,
+          "last_close_pkr": 312.55,
+          "prob_up_calibrated": 0.4284931506849315,
+          "direction": "DOWN",
+          "certainty": 0.5715068493150686,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0002890379089152586,
+          "predicted_price_pkr": 312.64,
+          "last_close_pkr": 312.55,
+          "prob_up_calibrated": 0.4351851851851852,
+          "direction": "DOWN",
+          "certainty": 0.5648148148148149,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 7.225947722881465e-05,
+          "predicted_price_pkr": 312.57,
+          "last_close_pkr": 312.55,
+          "prob_up_calibrated": 0.4351851851851852,
+          "direction": "DOWN",
+          "certainty": 0.5648148148148149,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        }
+      ]
+    },
+    "PPL": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 223.35,
+          "last_close_pkr": 223.35,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0003136140714515034,
+          "predicted_price_pkr": 223.42,
+          "last_close_pkr": 223.35,
+          "prob_up_calibrated": 0.43700787401574803,
+          "direction": "UP",
+          "certainty": 0.43700787401574803,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.000708460963020722,
+          "predicted_price_pkr": 223.51,
+          "last_close_pkr": 223.35,
+          "prob_up_calibrated": 0.4357832074165344,
+          "direction": "DOWN",
+          "certainty": 0.5642167925834656,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 1.546121787319685e-05,
+          "predicted_price_pkr": 223.35,
+          "last_close_pkr": 223.35,
+          "prob_up_calibrated": 0.4284931506849315,
+          "direction": "DOWN",
+          "certainty": 0.5715068493150686,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00035154948101123886,
+          "predicted_price_pkr": 223.43,
+          "last_close_pkr": 223.35,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 8.788737025280972e-05,
+          "predicted_price_pkr": 223.37,
+          "last_close_pkr": 223.35,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        }
+      ]
+    },
+    "MARI": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 718.51,
+          "last_close_pkr": 718.51,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -9.181520781252675e-05,
+          "predicted_price_pkr": 718.44,
+          "last_close_pkr": 718.51,
+          "prob_up_calibrated": 0.43700787401574803,
+          "direction": "UP",
+          "certainty": 0.43700787401574803,
+          "regressor_direction": "DOWN",
+          "mixed_signals": true
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.0003050634356137986,
+          "predicted_price_pkr": 718.29,
+          "last_close_pkr": 718.51,
+          "prob_up_calibrated": 0.4357832074165344,
+          "direction": "DOWN",
+          "certainty": 0.5642167925834656,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00016180340713104936,
+          "predicted_price_pkr": 718.63,
+          "last_close_pkr": 718.51,
+          "prob_up_calibrated": 0.4284931506849315,
+          "direction": "DOWN",
+          "certainty": 0.5715068493150686,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00023188849449471403,
+          "predicted_price_pkr": 718.68,
+          "last_close_pkr": 718.51,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 5.797212362367851e-05,
+          "predicted_price_pkr": 718.55,
+          "last_close_pkr": 718.51,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        }
+      ]
+    },
+    "PSO": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 358.81,
+          "last_close_pkr": 358.81,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00033504206739733,
+          "predicted_price_pkr": 358.93,
+          "last_close_pkr": 358.81,
+          "prob_up_calibrated": 0.43700787401574803,
+          "direction": "UP",
+          "certainty": 0.43700787401574803,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00021008544232851514,
+          "predicted_price_pkr": 358.89,
+          "last_close_pkr": 358.81,
+          "prob_up_calibrated": 0.4736842215061188,
+          "direction": "UP",
+          "certainty": 0.4736842215061188,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -3.6123155262860036e-05,
+          "predicted_price_pkr": 358.8,
+          "last_close_pkr": 358.81,
+          "prob_up_calibrated": 0.4284931506849315,
+          "direction": "DOWN",
+          "certainty": 0.5715068493150686,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0002957368500499265,
+          "predicted_price_pkr": 358.92,
+          "last_close_pkr": 358.81,
+          "prob_up_calibrated": 0.4581005586592179,
+          "direction": "UP",
+          "certainty": 0.4581005586592179,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 7.393421251248163e-05,
+          "predicted_price_pkr": 358.84,
+          "last_close_pkr": 358.81,
+          "prob_up_calibrated": 0.4581005586592179,
+          "direction": "UP",
+          "certainty": 0.4581005586592179,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        }
+      ]
+    },
+    "FFC": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 571.3,
+          "last_close_pkr": 571.3,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.0002919588265772975,
+          "predicted_price_pkr": 571.13,
+          "last_close_pkr": 571.3,
+          "prob_up_calibrated": 0.43700787401574803,
+          "direction": "UP",
+          "certainty": 0.43700787401574803,
+          "regressor_direction": "DOWN",
+          "mixed_signals": true
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.00022064749403701475,
+          "predicted_price_pkr": 571.17,
+          "last_close_pkr": 571.3,
+          "prob_up_calibrated": 0.4373956620693207,
+          "direction": "UP",
+          "certainty": 0.4373956620693207,
+          "regressor_direction": "DOWN",
+          "mixed_signals": true
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.00034601413197916757,
+          "predicted_price_pkr": 571.1,
+          "last_close_pkr": 571.3,
+          "prob_up_calibrated": 0.5,
+          "direction": "UP",
+          "certainty": 0.5,
+          "regressor_direction": "DOWN",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0003607095015723207,
+          "predicted_price_pkr": 571.51,
+          "last_close_pkr": 571.3,
+          "prob_up_calibrated": 0.4791666666666667,
+          "direction": "UP",
+          "certainty": 0.4791666666666667,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 9.017737539308017e-05,
+          "predicted_price_pkr": 571.35,
+          "last_close_pkr": 571.3,
+          "prob_up_calibrated": 0.4791666666666667,
+          "direction": "UP",
+          "certainty": 0.4791666666666667,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        }
+      ]
+    },
+    "EFERT": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 220.48,
+          "last_close_pkr": 220.48,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00024008857875791752,
+          "predicted_price_pkr": 220.53,
+          "last_close_pkr": 220.48,
+          "prob_up_calibrated": 0.43700787401574803,
+          "direction": "UP",
+          "certainty": 0.43700787401574803,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00024546991335228086,
+          "predicted_price_pkr": 220.53,
+          "last_close_pkr": 220.48,
+          "prob_up_calibrated": 0.4357832074165344,
+          "direction": "DOWN",
+          "certainty": 0.5642167925834656,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.0014577345889548142,
+          "predicted_price_pkr": 220.16,
+          "last_close_pkr": 220.48,
+          "prob_up_calibrated": 0.4284931506849315,
+          "direction": "DOWN",
+          "certainty": 0.5715068493150686,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.000270681533288431,
+          "predicted_price_pkr": 220.54,
+          "last_close_pkr": 220.48,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 6.767038332210775e-05,
+          "predicted_price_pkr": 220.49,
+          "last_close_pkr": 220.48,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        }
+      ]
+    },
+    "LUCK": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 429.0,
+          "last_close_pkr": 429.0,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00022100756221203147,
+          "predicted_price_pkr": 429.09,
+          "last_close_pkr": 429.0,
+          "prob_up_calibrated": 0.43700787401574803,
+          "direction": "UP",
+          "certainty": 0.43700787401574803,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.000896584572425733,
+          "predicted_price_pkr": 429.38,
+          "last_close_pkr": 429.0,
+          "prob_up_calibrated": 0.4373956620693207,
+          "direction": "UP",
+          "certainty": 0.4373956620693207,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0018259302823815347,
+          "predicted_price_pkr": 429.78,
+          "last_close_pkr": 429.0,
+          "prob_up_calibrated": 0.4284931506849315,
+          "direction": "DOWN",
+          "certainty": 0.5715068493150686,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00042020842807673496,
+          "predicted_price_pkr": 429.18,
+          "last_close_pkr": 429.0,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 0.00010505210701918374,
+          "predicted_price_pkr": 429.05,
+          "last_close_pkr": 429.0,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        }
+      ]
+    },
+    "SYS": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 110.69,
+          "last_close_pkr": 110.69,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.0004088956033354487,
+          "predicted_price_pkr": 110.64,
+          "last_close_pkr": 110.69,
+          "prob_up_calibrated": 0.43700787401574803,
+          "direction": "UP",
+          "certainty": 0.43700787401574803,
+          "regressor_direction": "DOWN",
+          "mixed_signals": true
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.0013364788610488176,
+          "predicted_price_pkr": 110.54,
+          "last_close_pkr": 110.69,
+          "prob_up_calibrated": 0.4357832074165344,
+          "direction": "DOWN",
+          "certainty": 0.5642167925834656,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": -0.00037015783573502163,
+          "predicted_price_pkr": 110.65,
+          "last_close_pkr": 110.69,
+          "prob_up_calibrated": 0.4284931506849315,
+          "direction": "DOWN",
+          "certainty": 0.5715068493150686,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.00010938963721160071,
+          "predicted_price_pkr": 110.7,
+          "last_close_pkr": 110.69,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 2.7347409302900178e-05,
+          "predicted_price_pkr": 110.69,
+          "last_close_pkr": 110.69,
+          "prob_up_calibrated": 0.4315027157513579,
+          "direction": "DOWN",
+          "certainty": 0.5684972842486421,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        }
+      ]
+    },
+    "SEARL": {
+      "as_of": "2026-11-20",
+      "models": [
+        {
+          "model": "Persistence (baseline)",
+          "recommended": false,
+          "predicted_return": 0.0,
+          "predicted_price_pkr": 79.69,
+          "last_close_pkr": 79.69,
+          "prob_up_calibrated": 0.42955840272228096,
+          "direction": "DOWN",
+          "certainty": 0.570441597277719,
+          "regressor_direction": "DOWN",
+          "mixed_signals": false
+        },
+        {
+          "model": "Random Forest [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0005214652918887791,
+          "predicted_price_pkr": 79.73,
+          "last_close_pkr": 79.69,
+          "prob_up_calibrated": 0.45588235294117646,
+          "direction": "UP",
+          "certainty": 0.45588235294117646,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "XGBoost [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0015920114237815142,
+          "predicted_price_pkr": 79.82,
+          "last_close_pkr": 79.69,
+          "prob_up_calibrated": 0.4736842215061188,
+          "direction": "UP",
+          "certainty": 0.4736842215061188,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "LightGBM [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.0017205093769965618,
+          "predicted_price_pkr": 79.83,
+          "last_close_pkr": 79.69,
+          "prob_up_calibrated": 0.4381443298969072,
+          "direction": "DOWN",
+          "certainty": 0.5618556701030928,
+          "regressor_direction": "UP",
+          "mixed_signals": true
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]",
+          "recommended": false,
+          "predicted_return": 0.000613065963332885,
+          "predicted_price_pkr": 79.74,
+          "last_close_pkr": 79.69,
+          "prob_up_calibrated": 0.4581005586592179,
+          "direction": "UP",
+          "certainty": 0.4581005586592179,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        },
+        {
+          "model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+          "recommended": true,
+          "predicted_return": 0.00015326649083322125,
+          "predicted_price_pkr": 79.7,
+          "last_close_pkr": 79.69,
+          "prob_up_calibrated": 0.4581005586592179,
+          "direction": "UP",
+          "certainty": 0.4581005586592179,
+          "regressor_direction": "UP",
+          "mixed_signals": false
+        }
+      ]
+    }
+  }
+}

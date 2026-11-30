@@ -1,0 +1,65 @@
+{
+  "experiment": "cycle_final",
+  "seed": 42,
+  "winner": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+  "split_cutoffs": {
+    "train": [
+      "2008-03-10T00:00:00.000000000",
+      "2019-08-15T00:00:00.000000000"
+    ],
+    "validation": [
+      "2019-08-16T00:00:00.000000000",
+      "2022-04-26T00:00:00.000000000"
+    ],
+    "calibration": [
+      "2022-04-27T00:00:00.000000000",
+      "2023-03-20T00:00:00.000000000"
+    ],
+    "test": [
+      "2023-03-21T00:00:00.000000000",
+      "2026-11-20T00:00:00.000000000"
+    ]
+  },
+  "features": [
+    "ret_1",
+    "ret_2",
+    "ret_3",
+    "ret_5",
+    "ret_10",
+    "ret_20",
+    "ma_ratio_5_20",
+    "ma_ratio_10_50",
+    "dist_ma20",
+    "dist_ma50",
+    "rsi_14",
+    "vol_5",
+    "vol_20",
+    "range_pct",
+    "range_ma5",
+    "vol_chg_5",
+    "vol_ma_ratio",
+    "turnover_log",
+    "mom_10",
+    "mom_20",
+    "overnight_gap",
+    "close_pos_in_range",
+    "vol_regime"
+  ],
+  "test_metrics": {
+    "n": 11244,
+    "mae_return": 0.015637304474427613,
+    "rmse_return": 0.04966697355802272,
+    "mae_price_pkr": 5.144573308360027,
+    "rmse_price_pkr": 35.6086986305103,
+    "direction_accuracy": 0.4871931696905016,
+    "balanced_accuracy": 0.5081363775137676,
+    "macro_f1": 0.42912771134580524,
+    "majority_baseline_accuracy": 0.5299715403770899,
+    "brier_score": 0.24843692814480098,
+    "direction_accuracy_classifier": 0.5389541088580576,
+    "balanced_accuracy_classifier": 0.5137393126128513,
+    "skill_vs_persistence": -0.00028122532447394377,
+    "interval_coverage": 0.8511205976520811,
+    "mean_interval_width": 0.052928341850642956
+  }
+}
