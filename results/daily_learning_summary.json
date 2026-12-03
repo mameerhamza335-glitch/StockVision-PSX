@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-02T08:57:10.025973",
-  "latest_market_date": "2026-12-01",
-  "new_sessions_processed": 2,
-  "total_graded_predictions": 84,
-  "overall_hit_rate": 0.6667,
+  "updated_at": "2026-12-03T13:20:15.028499",
+  "latest_market_date": "2026-12-02",
+  "new_sessions_processed": 1,
+  "total_graded_predictions": 96,
+  "overall_hit_rate": 0.6771,
   "by_horizon": {
     "1": {
-      "n": 84,
-      "correct": 56,
-      "accuracy": 0.6667
+      "n": 96,
+      "correct": 65,
+      "accuracy": 0.6771
     }
   },
-  "pending_predictions_count": 204
+  "pending_predictions_count": 228
 }
