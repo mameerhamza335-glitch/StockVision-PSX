@@ -282,6 +282,12 @@ def sync_kse100_panel(dry_run: bool = False) -> pd.Timestamp | None:
 
 
 def run_sequential_update(dry_run: bool = False) -> None:
+    if not dry_run:
+        try:
+            import log_daily_news
+            log_daily_news.main()
+        except Exception as e:
+            print(f"  [WARN] Live news sync skipped: {e}")
     sync_kse100_panel(dry_run=dry_run)
     panel = pd.read_csv(RAW_PANEL, parse_dates=["date"]).sort_values(["symbol", "date"]).reset_index(drop=True)
     last_date = panel["date"].max()

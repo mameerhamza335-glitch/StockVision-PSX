@@ -18,6 +18,27 @@
   </div>
 </div>
 
+<!-- Live PSX News & Announcements Slide-Over Drawer -->
+<div id="newsDrawerBackdrop" class="drawer-backdrop hidden" aria-hidden="true">
+  <aside class="drawer" aria-label="Live PSX News & Announcements">
+    <div class="drawer-header">
+      <div>
+        <h2 style="margin:0;font-size:16px;">PSX News &amp; Announcements</h2>
+        <p class="muted" style="margin:2px 0 0;">Live market disclosures &amp; sentiment summary</p>
+      </div>
+      <button id="closeNewsBtn" class="icon-btn" type="button">✕ Close</button>
+    </div>
+    <div class="btn-group" id="newsFilterTabs" style="margin-bottom:12px;">
+      <button class="seg-btn active" data-nf="ALL">All</button>
+      <button class="seg-btn" data-nf="POSITIVE">Positive</button>
+      <button class="seg-btn" data-nf="NEGATIVE">Negative</button>
+      <button class="seg-btn" data-nf="NEUTRAL">Neutral</button>
+    </div>
+    <div id="newsSummaryBox" style="margin-bottom:14px;"></div>
+    <div id="newsHeadlinesList"></div>
+  </aside>
+</div>
+
 <!-- Last 7 Days Prediction vs Actual Slide-Over Drawer -->
 <div id="historyDrawerBackdrop" class="drawer-backdrop hidden" aria-hidden="true">
   <aside class="drawer" aria-label="Last 7 Days Prediction History">
@@ -54,6 +75,11 @@
     </div>
 
     <div class="top-actions">
+      <button id="openNewsBtn" class="icon-btn" type="button" title="View live PSX news &amp; corporate announcements">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>
+        <span>PSX News</span>
+        <span id="newsCountBadge" class="pill pill-up num">—</span>
+      </button>
       <button id="openHistoryBtn" class="icon-btn" type="button" title="View last 7 days prediction vs actual outcomes">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
         <span>7D History</span>

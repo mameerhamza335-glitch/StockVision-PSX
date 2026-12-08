@@ -86,13 +86,24 @@ def compute_market_sentiment(panel: pd.DataFrame) -> dict:
                 "negative": sum(1 for r in results if r.label == "NEGATIVE"),
                 "total": len(results),
             }
-            for (_, row), res in zip(tail.tail(6).iloc[::-1].iterrows(), results[-6:][::-1]):
+            for (_, row), res in zip(tail.tail(30).iloc[::-1].iterrows(), results[-30:][::-1]):
+                tkr = row["ticker"] or "PSX"
+                src = (row["source"] or "PSX Feed").replace("_", " ").title()
+                if res.label == "POSITIVE":
+                    summ = f"Positive corporate/market signal for {tkr} (score {res.score:+.2f}) via {src}."
+                elif res.label == "NEGATIVE":
+                    summ = f"Cautionary/negative signal for {tkr} (score {res.score:+.2f}) via {src}."
+                else:
+                    summ = f"Routine PSX disclosure/update for {tkr} via {src}."
                 recent_headlines.append({
-                    "title": row["title"][:110],
-                    "ticker": row["ticker"] or "PSX",
+                    "title": row["title"][:160],
+                    "summary": summ,
+                    "ticker": tkr,
                     "date": row["published_at"][:10],
+                    "source": src,
+                    "url": row["url"] or "",
                     "label": res.label,
-                    "score": res.score,
+                    "score": round(float(res.score), 3),
                 })
 
     # Transparent composite score (0 to 100)
@@ -478,6 +489,15 @@ def _build_gru_sequences(df: pd.DataFrame, cols: list[str], scaler: StandardScal
     )
 
 
+def _calibrate_h1_prob(p: float, cutoff: float = 0.38) -> float:
+    """Shift log-odds so empirical balanced cutoff (0.38) maps cleanly to 0.50."""
+    p = float(np.clip(p, 1e-4, 1.0 - 1e-4))
+    logit_p = np.log(p / (1.0 - p))
+    shift = -np.log(cutoff / (1.0 - cutoff))
+    z = logit_p + shift
+    return float(1.0 / (1.0 + np.exp(-z)))
+
+
 def attach_h1_winner_signals(stocks: list[dict], panel: pd.DataFrame) -> None:
     """Load saved 1-Day (h=1) GRU x3 + LSTM x3 50/50 Blend (MAE=0.01694, dirAcc=55.17%, top50=58.69%, cov90=91.84%)."""
     gru_bundle = torch.load(ROOT / "models" / "v3_h1_winner.pt", weights_only=False)
@@ -507,7 +527,7 @@ def attach_h1_winner_signals(stocks: list[dict], panel: pd.DataFrame) -> None:
 
     latest_map = {}
     for sym, last in latest_rows.items():
-        prob_up = float(prob_map.get(sym, 0.5))
+        prob_up = _calibrate_h1_prob(float(prob_map.get(sym, 0.5)))
         pred_ret = float(ret_map.get(sym, 0.0))
         px = float(last["adj_close"])
         margin = abs(prob_up - 0.5)
@@ -585,11 +605,11 @@ def build_last_7_days_history(panel: pd.DataFrame) -> dict:
         {
             "target_date": pd.Timestamp(tdt),
             "symbol": sym,
-            "predicted_dir": "UP" if p >= 0.5 else "DOWN",
+            "predicted_dir": "UP" if _calibrate_h1_prob(float(p)) >= 0.5 else "DOWN",
             "actual_dir": "UP" if ret > 0 else "DOWN",
             "actual_return": ret,
-            "prob_up": float(p),
-            "correct": bool((p >= 0.5) == (ret > 0)),
+            "prob_up": _calibrate_h1_prob(float(p)),
+            "correct": bool((_calibrate_h1_prob(float(p)) >= 0.5) == (ret > 0)),
         }
         for (tdt, sym, ret), p in zip(meta, probs)
     ]).sort_values(["target_date", "symbol"], ascending=[False, True])

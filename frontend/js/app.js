@@ -16,6 +16,7 @@ let SORT_BY = "confidence";
 let ACTIVE_IDX = "KSE-100";
 let HIST_TAB = "stocks";
 let HIST_CONF_FILTER = "all";
+let NEWS_FILTER = "ALL";
 let CHART_STATE = null; // stores geometry for hover crosshair
 
 async function loadJSON(urls) {
@@ -71,6 +72,7 @@ async function loadPlatform() {
   renderTopCards();
   renderWatchlist();
   renderHistoryDrawer();
+  renderNewsDrawer();
   if (!V2.stocks.find(s => s.symbol === ACTIVE_SYM) && V2.stocks.length) {
     ACTIVE_SYM = V2.stocks[0].symbol;
   }
@@ -199,7 +201,12 @@ async function selectStock(sym) {
   document.getElementById("sigNews").innerHTML = `
     <div class="card-label"><span>Market Sentiment</span><span class="pill pill-navy">${sent.score}/100</span></div>
     <div style="margin:8px 0;"><strong>${sent.label}</strong> <span class="muted">(${sent.drivers.breadth_1d_pct}% stocks up)</span></div>
-    <div class="muted" style="font-size:11.5px;">${hl ? `Latest (${hl.ticker}): ${hl.title.slice(0, 62)}…` : "Breadth & trend active."}</div>`;
+    <div class="muted" style="font-size:11.5px;">${hl ? `Latest (${hl.ticker}): ${hl.title.slice(0, 56)}…` : "Breadth & trend active."}</div>
+    <div style="margin-top:6px;"><a href="#" id="openNewsInline" style="font-size:11.5px;font-weight:600;color:var(--navy);text-decoration:none;">View all ${sent.recent_headlines?.length || 0} headlines →</a></div>`;
+  document.getElementById("openNewsInline")?.addEventListener("click", e => {
+    e.preventDefault();
+    document.getElementById("newsDrawerBackdrop")?.classList.remove("hidden");
+  });
 
   await loadAndDrawChart(sym);
 }
@@ -400,6 +407,46 @@ function setupChartHover() {
   });
 }
 
+function renderNewsDrawer() {
+  const sent = V2?.market_sentiment || {};
+  const nc = sent.drivers?.news_counts || { positive: 0, neutral: 0, negative: 0, total: 0 };
+  const headlines = sent.recent_headlines || [];
+
+  const badge = document.getElementById("newsCountBadge");
+  if (badge) badge.textContent = `${nc.positive}+ / ${nc.negative}-`;
+
+  document.querySelectorAll("#newsFilterTabs .seg-btn").forEach(x => x.classList.toggle("active", x.dataset.nf === NEWS_FILTER));
+
+  const sumBox = document.getElementById("newsSummaryBox");
+  if (sumBox) {
+    sumBox.innerHTML = `<div class="sig-box"><strong>Last ${nc.total} PSX Headlines:</strong> <span class="pill pill-up">${nc.positive} Positive</span> <span class="pill pill-gray">${nc.neutral} Neutral</span> <span class="pill pill-down">${nc.negative} Negative</span></div>`;
+  }
+
+  const list = document.getElementById("newsHeadlinesList");
+  if (!list) return;
+  const filtered = NEWS_FILTER === "ALL" ? headlines : headlines.filter(h => h.label === NEWS_FILTER);
+  if (!filtered.length) {
+    list.innerHTML = `<div class="muted">No ${NEWS_FILTER.toLowerCase()} headlines in recent PSX feed.</div>`;
+    return;
+  }
+
+  list.innerHTML = filtered.map(h => {
+    const cls = h.label === "POSITIVE" ? "pill-up" : (h.label === "NEGATIVE" ? "pill-down" : "pill-gray");
+    const titleHtml = h.url
+      ? `<a href="${h.url}" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">${h.title}</a>`
+      : h.title;
+    return `
+      <div class="day-card" style="padding:12px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
+          <div><span class="pill pill-navy">${h.ticker || "PSX"}</span> <span class="muted num" style="font-size:11px;">${h.date || ""} · ${h.source || "PSX"}</span></div>
+          <span class="pill ${cls}">${h.label}</span>
+        </div>
+        <div style="font-weight:600;font-size:13px;line-height:1.35;margin-bottom:4px;">${titleHtml}</div>
+        <div class="muted" style="font-size:11.5px;">${h.summary || ""}</div>
+      </div>`;
+  }).join("");
+}
+
 function renderHistoryDrawer() {
   const h = V2.history_7d || { days: [], summary: {} };
   const badge = document.getElementById("histHitBadge");
@@ -538,6 +585,14 @@ function setupControls() {
       renderIndexCard();
       if (HIST_TAB === "index") renderHistoryDrawer();
     });
+  });
+
+  const newsBackdrop = document.getElementById("newsDrawerBackdrop");
+  document.getElementById("openNewsBtn")?.addEventListener("click", () => { renderNewsDrawer(); newsBackdrop?.classList.remove("hidden"); });
+  document.getElementById("closeNewsBtn")?.addEventListener("click", () => newsBackdrop?.classList.add("hidden"));
+  newsBackdrop?.addEventListener("click", e => { if (e.target === newsBackdrop) newsBackdrop.classList.add("hidden"); });
+  document.querySelectorAll("#newsFilterTabs .seg-btn").forEach(b => {
+    b.addEventListener("click", () => { NEWS_FILTER = b.dataset.nf; renderNewsDrawer(); });
   });
 
   const backdrop = document.getElementById("historyDrawerBackdrop");
