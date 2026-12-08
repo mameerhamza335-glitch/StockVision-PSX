@@ -1,0 +1,8 @@
+{
+  "name": "StockVision PSX",
+  "short_name": "StockVision",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#1b365d"
+}

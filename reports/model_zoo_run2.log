@@ -1,0 +1,42 @@
+[data] {'rows': 55284, 'symbols': ['EFERT', 'FFC', 'HBL', 'LUCK', 'MARI', 'MCB', 'OGDC', 'PPL', 'PSO', 'SEARL', 'SYS', 'UBL'], 'first_date': '2008-01-01', 'last_date': '2026-11-20'}
+[split] train=30404 val=8421 cal=2807 test=11244 | persistence MAE val=0.01321 test=0.01563
+[checkpoint] resuming: 12 regression models already done: ['AdaBoost', 'DecisionTree', 'ElasticNet', 'ExtraTrees', 'Huber', 'KNN (k=50)', 'Lasso', 'LinearRegression', 'RandomForest', 'Ridge', 'SGD', 'SVR (RBF kernel)']
+[A] LinearRegression — skipped (checkpoint)
+[A] Ridge — skipped (checkpoint)
+[A] Lasso — skipped (checkpoint)
+[A] ElasticNet — skipped (checkpoint)
+[A] Huber — skipped (checkpoint)
+[A] SGD — skipped (checkpoint)
+[A] KNN (k=50) — skipped (checkpoint)
+[A] SVR (RBF kernel) — skipped (checkpoint)
+[A] DecisionTree — skipped (checkpoint)
+[A] RandomForest — skipped (checkpoint)
+[A] ExtraTrees — skipped (checkpoint)
+[A] AdaBoost — skipped (checkpoint)
+[A] GradientBoosting             valMAE=0.01328 testMAE=0.01612 skill=-3.13% balAcc=51.0% (82.4s)
+[A] HistGradientBoosting         valMAE=0.01324 testMAE=0.01573 skill=-0.64% balAcc=50.2% (0.6s)
+[A] MLP NeuralNet (64,32)        valMAE=0.01370 testMAE=0.01748 skill=-11.85% balAcc=50.8% (3.2s)
+[A] XGBoost                      valMAE=0.01326 testMAE=0.01613 skill=-3.18% balAcc=51.9% (3.9s)
+[A] LightGBM                     valMAE=0.01337 testMAE=0.01592 skill=-1.82% balAcc=52.7% (2.7s)
+[A] CatBoost                     valMAE=0.01323 testMAE=0.01588 skill=-1.58% balAcc=51.8% (3.3s)
+[A] Voting (RF+XGB+LGBM+ET)      valMAE=0.01325 testMAE=0.01580 skill=-1.07% balAcc=53.1% (173.3s)
+[A] Stacking (Ridge meta)        valMAE=0.01320 testMAE=0.01564 skill=-0.07% balAcc=52.0% (510.4s)
+[B] LogisticRegression       valBal=50.1% testBal=49.8% testAcc=51.5%
+[B] GaussianNB               valBal=51.0% testBal=50.3% testAcc=48.2%
+[B] KNN (k=50)               valBal=51.8% testBal=50.9% testAcc=52.7%
+[B] SVC (RBF, prob)          valBal=50.1% testBal=50.2% testAcc=53.0%
+[B] DecisionTree             valBal=50.5% testBal=50.3% testAcc=53.1%
+[B] RandomForest             valBal=50.6% testBal=50.3% testAcc=53.2%
+[B] ExtraTrees               valBal=51.1% testBal=50.6% testAcc=53.3%
+[B] GradientBoosting         valBal=51.0% testBal=50.7% testAcc=53.2%
+[B] MLP NeuralNet (64,32)    valBal=51.5% testBal=51.9% testAcc=52.4%
+[B] XGBoost                  valBal=51.4% testBal=50.8% testAcc=53.3%
+[B] LightGBM                 valBal=52.3% testBal=51.3% testAcc=53.4%
+[B] CatBoost                 valBal=51.0% testBal=50.6% testAcc=53.2%
+[D] 5-day LogisticRegression   valBal=49.9% testBal=51.0%
+[D] 5-day RandomForest         valBal=51.3% testBal=51.1%
+[D] 5-day XGBoost              valBal=51.5% testBal=50.9%
+[D] 5-day LightGBM             valBal=51.3% testBal=50.2%
+[AI] XAI top: [{'feature': 'ret_1', 'importance_mae_increase': 2.4292616212980704e-05}, {'feature': 'close_pos_in_range', 'importance_mae_increase': 5.381427253087559e-06}, {'feature': 'ret_5', 'importance_mae_increase': 2.912364651170424e-06}] | regimes: {'calm': {'n': 10464, 'mae': 0.01531}, 'normal': {'n': 726, 'mae': 0.0201}, 'volatile': {'n': 54, 'mae': 0.02031}}
+
+[done] results/model_zoo_results.json written

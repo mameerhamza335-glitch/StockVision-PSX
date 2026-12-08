@@ -1,0 +1,165 @@
+[data] loaded cached panel: 55284 rows
+[data] symbols meeting >=750 rows: ['EFERT', 'FFC', 'HBL', 'LUCK', 'MARI', 'MCB', 'OGDC', 'PPL', 'PSO', 'SEARL', 'SYS', 'UBL']
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10T00:00:00.000000', '2019-08-15T00:00:00.000000'), 'validation': ('2019-08-16T00:00:00.000000', '2022-04-26T00:00:00.000000'), 'calibration': ('2022-04-27T00:00:00.000000', '2023-03-20T00:00:00.000000'), 'test': ('2023-03-21T00:00:00.000000', '2026-11-20T00:00:00.000000')}
+[split] train: 30404 rows
+[split] validation: 8421 rows
+[split] calibration: 2807 rows
+[split] test: 11256 rows
+[validation] Persistence (baseline)                 MAE=0.01321 dirAcc=0.527 balAcc=0.500
+[validation] Random Forest [seed-ensemble x3]       MAE=0.01323 dirAcc=0.513 balAcc=0.520
+[validation] XGBoost [seed-ensemble x3]             MAE=0.01326 dirAcc=0.515 balAcc=0.522
+[validation] LightGBM [seed-ensemble x3]            MAE=0.01336 dirAcc=0.518 balAcc=0.524
+[selection] Winner on validation: Random Forest [seed-ensemble x3]
+[validation] Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] MAE=0.01320 dirAcc=0.493 balAcc=0.511
+[selection] Stacking wins on validation: Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]
+[validation] shrinkage x0.25: MAE=0.01320
+[selection] Shrinkage wins on validation: Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.25
+[validation] shrinkage x0.5: MAE=0.01320
+[validation] shrinkage x0.75: MAE=0.01320
+[walk-forward] fold 1: XGBoost MAE=0.01163 skill=-0.010 dir=0.515
+[walk-forward] fold 2: XGBoost MAE=0.01472 skill=0.000 dir=0.524
+[walk-forward] fold 3: LightGBM MAE=0.02406 skill=-0.051 dir=0.511
+[walk-forward] fold 4: XGBoost MAE=0.01604 skill=-0.058 dir=0.512
+[walk-forward] fold 5: XGBoost MAE=0.01432 skill=-0.027 dir=0.501
+Traceback (most recent call last):
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/xgboost/data.py", line 395, in pandas_feature_info
+    new_feature_types.append(_pandas_dtype_mapper[dtype.name])
+                             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'object'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/stockvision-ai/scripts/run_pipeline.py", line 68, in <module>
+    main()
+  File "/home/hatch/workspace/stockvision-ai/scripts/run_pipeline.py", line 59, in main
+    results = TrainPipeline(SETTINGS).run(featured, splits)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/src/stockvision/pipeline/train_pipeline.py", line 253, in run
+    forecasts = self._latest_forecasts(panel, winner, calibrator, gate, recent_skill_val)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/src/stockvision/pipeline/train_pipeline.py", line 302, in _latest_forecasts
+    pred = float(winner.predict_return(last[F].to_frame().T)[0])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/src/stockvision/models/forecasters.py", line 158, in predict_return
+    def predict_return(self, X): return self.factor * self.base.predict_return(X)
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/src/stockvision/models/forecasters.py", line 187, in predict_return
+    return np.mean([m.predict_return(X) for m in self.members], axis=0)
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/src/stockvision/models/forecasters.py", line 44, in predict_return
+    def predict_return(self, X): return np.asarray(self._reg.predict(X), dtype=float)
+                                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/ensemble/_stacking.py", line 1134, in predict
+    y_pred = super().predict(X, **routed_params.final_estimator_["predict"])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/ensemble/_stacking.py", line 373, in predict
+    return self.final_estimator_.predict(self.transform(X), **predict_params)
+                                         ^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 327, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/ensemble/_stacking.py", line 1059, in transform
+    return self._transform(X)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/ensemble/_stacking.py", line 296, in _transform
+    getattr(est, meth)(X)
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/xgboost/core.py", line 569, in inner_f
+    return func(**kwargs)
+           ^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/xgboost/sklearn.py", line 1508, in predict
+    predts = self.get_booster().inplace_predict(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/xgboost/core.py", line 569, in inner_f
+    return func(**kwargs)
+           ^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/xgboost/core.py", line 2685, in inplace_predict
+    data, fns, _ = _transform_pandas_df(data, enable_categorical)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/xgboost/data.py", line 660, in _transform_pandas_df
+    feature_names, feature_types = pandas_feature_info(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/xgboost/data.py", line 397, in pandas_feature_info
+    _invalid_dataframe_dtype(data)
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/xgboost/data.py", line 360, in _invalid_dataframe_dtype
+    raise ValueError(msg)
+ValueError: DataFrame.dtypes for data must be int, float, bool or category. When categorical type is supplied, the experimental DMatrix parameter`enable_categorical` must be set to `True`.  Invalid columns:ret_1: object, ret_2: object, ret_3: object, ret_5: object, ret_10: object, ret_20: object, ma_ratio_5_20: object, ma_ratio_10_50: object, dist_ma20: object, dist_ma50: object, rsi_14: object, vol_5: object, vol_20: object, range_pct: object, range_ma5: object, vol_chg_5: object, vol_ma_ratio: object, turnover_log: object, mom_10: object, mom_20: object, overnight_gap: object, close_pos_in_range: object, vol_regime: object
+===== RELAUNCH =====
+[data] loaded cached panel: 55284 rows
+[data] symbols meeting >=750 rows: ['EFERT', 'FFC', 'HBL', 'LUCK', 'MARI', 'MCB', 'OGDC', 'PPL', 'PSO', 'SEARL', 'SYS', 'UBL']
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10T00:00:00.000000', '2019-08-15T00:00:00.000000'), 'validation': ('2019-08-16T00:00:00.000000', '2022-04-26T00:00:00.000000'), 'calibration': ('2022-04-27T00:00:00.000000', '2023-03-20T00:00:00.000000'), 'test': ('2023-03-21T00:00:00.000000', '2026-11-20T00:00:00.000000')}
+[split] train: 30404 rows
+[split] validation: 8421 rows
+[split] calibration: 2807 rows
+[split] test: 11256 rows
+[validation] Persistence (baseline)                 MAE=0.01321 dirAcc=0.527 balAcc=0.500
+[validation] Random Forest [seed-ensemble x3]       MAE=0.01323 dirAcc=0.513 balAcc=0.520
+[validation] XGBoost [seed-ensemble x3]             MAE=0.01326 dirAcc=0.515 balAcc=0.522
+[validation] LightGBM [seed-ensemble x3]            MAE=0.01336 dirAcc=0.518 balAcc=0.524
+[selection] Winner on validation: Random Forest [seed-ensemble x3]
+[validation] Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] MAE=0.01320 dirAcc=0.493 balAcc=0.511
+[selection] Stacking wins on validation: Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]
+[validation] shrinkage x0.25: MAE=0.01320
+[selection] Shrinkage wins on validation: Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.25
+[validation] shrinkage x0.5: MAE=0.01320
+[validation] shrinkage x0.75: MAE=0.01320
+===== RELAUNCH 2 — 2026-11-25 17:39 PKT: previous relaunch (PID 14907) killed by VM restart ~17:33 PKT, no traceback, no code error =====
+[data] loaded cached panel: 55284 rows
+[data] symbols meeting >=750 rows: ['EFERT', 'FFC', 'HBL', 'LUCK', 'MARI', 'MCB', 'OGDC', 'PPL', 'PSO', 'SEARL', 'SYS', 'UBL']
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10T00:00:00.000000', '2019-08-15T00:00:00.000000'), 'validation': ('2019-08-16T00:00:00.000000', '2022-04-26T00:00:00.000000'), 'calibration': ('2022-04-27T00:00:00.000000', '2023-03-20T00:00:00.000000'), 'test': ('2023-03-21T00:00:00.000000', '2026-11-20T00:00:00.000000')}
+[split] train: 30404 rows
+[split] validation: 8421 rows
+[split] calibration: 2807 rows
+[split] test: 11256 rows
+[validation] Persistence (baseline)                 MAE=0.01321 dirAcc=0.527 balAcc=0.500
+===== RELAUNCH 3 — 2026-11-25 17:42 PKT: RELAUNCH 2 process gone, no traceback, log stalled at Persistence validation since 17:38 PKT; results still lack Cycle 3 keys; relaunching detached (setsid/nohup) so it survives the session =====
+[data] loaded cached panel: 55284 rows
+[data] symbols meeting >=750 rows: ['EFERT', 'FFC', 'HBL', 'LUCK', 'MARI', 'MCB', 'OGDC', 'PPL', 'PSO', 'SEARL', 'SYS', 'UBL']
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10T00:00:00.000000', '2019-08-15T00:00:00.000000'), 'validation': ('2019-08-16T00:00:00.000000', '2022-04-26T00:00:00.000000'), 'calibration': ('2022-04-27T00:00:00.000000', '2023-03-20T00:00:00.000000'), 'test': ('2023-03-21T00:00:00.000000', '2026-11-20T00:00:00.000000')}
+[split] train: 30404 rows
+[split] validation: 8421 rows
+[split] calibration: 2807 rows
+[split] test: 11256 rows
+[validation] Persistence (baseline)                 MAE=0.01321 dirAcc=0.527 balAcc=0.500
+[validation] Random Forest [seed-ensemble x3]       MAE=0.01323 dirAcc=0.513 balAcc=0.520
+[validation] XGBoost [seed-ensemble x3]             MAE=0.01326 dirAcc=0.515 balAcc=0.522
+[validation] LightGBM [seed-ensemble x3]            MAE=0.01336 dirAcc=0.518 balAcc=0.524
+[selection] Winner on validation: Random Forest [seed-ensemble x3]
+[validation] Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] MAE=0.01320 dirAcc=0.493 balAcc=0.511
+[selection] Stacking wins on validation: Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]
+[validation] shrinkage x0.25: MAE=0.01320
+[selection] Shrinkage wins on validation: Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.25
+[validation] shrinkage x0.5: MAE=0.01320
+[validation] shrinkage x0.75: MAE=0.01320
+[walk-forward] fold 1: XGBoost MAE=0.01163 skill=-0.010 dir=0.515
+[walk-forward] fold 2: XGBoost MAE=0.01472 skill=0.000 dir=0.524
+[walk-forward] fold 3: LightGBM MAE=0.02406 skill=-0.051 dir=0.511
+[walk-forward] fold 4: XGBoost MAE=0.01604 skill=-0.058 dir=0.512
+[walk-forward] fold 5: XGBoost MAE=0.01432 skill=-0.027 dir=0.501
+[save] model dump skipped: Can't pickle <function TrainPipeline.run.<locals>.<lambda> at 0x745508acfce0>: it's not found as stockvision.pipeline.train_pipeline.TrainPipeline.run.<locals>.<lambda>
+
+================ FINAL TEST (untouched, unseen) ================
+{
+  "n": 11244,
+  "mae_return": 0.01563682328579149,
+  "rmse_return": 0.04967936559401364,
+  "mae_price_pkr": 5.14525064609133,
+  "rmse_price_pkr": 35.614225764662834,
+  "direction_accuracy": 0.48256848096762717,
+  "balanced_accuracy": 0.5041905559957724,
+  "macro_f1": 0.4191241113390579,
+  "majority_baseline_accuracy": 0.5299715403770899,
+  "brier_score": 0.24874272617969057,
+  "direction_accuracy_classifier": 0.5378868729989328,
+  "balanced_accuracy_classifier": 0.5128394391000122,
+  "skill_vs_persistence": -0.00025044483034575293,
+  "interval_coverage": 0.8510316613304874,
+  "mean_interval_width": 0.0529568543309558
+}
+Winner: Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.25
+Gate ablation: {"A_best_model_only": {"coverage": 1.0, "mae_return": 0.01563682328579149}, "C_full_evidence_gate": {"coverage": 1.0, "mae_return": 0.01563682328579149}}
+Walk-forward: {"mean_mae": 0.01615321043214762, "mean_skill_vs_persistence": -0.029234549904071927, "mean_direction_accuracy": 0.5123978650679358, "mean_balanced_accuracy": 0.5146181762807582}

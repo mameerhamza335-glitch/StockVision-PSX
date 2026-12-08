@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2744"/>
+      <stop offset="100%" stop-color="#1b4372"/>
+    </linearGradient>
+    <linearGradient id="up" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- Candlestick bars -->
+  <line x1="16" y1="26" x2="16" y2="48" stroke="#f87171" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="12.5" y="31" width="7" height="11" rx="1.8" fill="#ef4444"/>
+  <line x1="28" y1="20" x2="28" y2="44" stroke="#34d399" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="24.5" y="25" width="7" height="13" rx="1.8" fill="url(#up)"/>
+  <line x1="40" y1="14" x2="40" y2="38" stroke="#34d399" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="36.5" y="18" width="7" height="14" rx="1.8" fill="url(#up)"/>
+  <!-- Upward trendline arrow -->
+  <path d="M12 46 L26 36 L37 26 L51 15" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44 14.5 L52 14.5 L51 22.5" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

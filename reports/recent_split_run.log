@@ -1,0 +1,573 @@
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[validation] Random Forest [seed-ensemble x3]       MAE=0.01595 dirAcc=0.537 balAcc=0.536
+[validation] XGBoost [seed-ensemble x3]             MAE=0.01602 dirAcc=0.535 balAcc=0.534
+[validation] LightGBM [seed-ensemble x3]            MAE=0.01606 dirAcc=0.536 balAcc=0.535
+[selection] Winner on validation: Random Forest [seed-ensemble x3]
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[validation] Random Forest [seed-ensemble x3]       MAE=0.01595 dirAcc=0.537 balAcc=0.536
+[validation] XGBoost [seed-ensemble x3]             MAE=0.01602 dirAcc=0.535 balAcc=0.534
+[validation] LightGBM [seed-ensemble x3]            MAE=0.01606 dirAcc=0.536 balAcc=0.535
+[selection] Winner on validation: Random Forest [seed-ensemble x3]
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[validation] Random Forest [seed-ensemble x3]       MAE=0.01595 dirAcc=0.537 balAcc=0.536
+[validation] XGBoost [seed-ensemble x3]             MAE=0.01602 dirAcc=0.535 balAcc=0.534
+[validation] LightGBM [seed-ensemble x3]            MAE=0.01606 dirAcc=0.536 balAcc=0.535
+[selection] Winner on validation: Random Forest [seed-ensemble x3]
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[validation] Random Forest [seed-ensemble x3]       MAE=0.01595 dirAcc=0.537 balAcc=0.536
+[validation] XGBoost [seed-ensemble x3]             MAE=0.01602 dirAcc=0.535 balAcc=0.534
+[validation] LightGBM [seed-ensemble x3]            MAE=0.01606 dirAcc=0.536 balAcc=0.535
+[selection] Winner on validation: Random Forest [seed-ensemble x3]
+[validation] Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] MAE=0.01593 dirAcc=0.524 balAcc=0.520
+[selection] Stacking wins on validation: Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]
+[validation] shrinkage x0.25: MAE=0.01596
+[validation] shrinkage x0.5: MAE=0.01595
+[validation] shrinkage x0.75: MAE=0.01594
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500
+[data] loaded cached panel: 55284 rows
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10 00:00:00', '2023-12-29 00:00:00'), 'validation': ('2024-01-01 00:00:00', '2024-12-31 00:00:00'), 'calibration': ('2025-01-01 00:00:00', '2025-12-31 00:00:00'), 'test': ('2026-01-01 00:00:00', '2026-11-20 00:00:00')}
+[split] train: 44079 rows
+[split] validation: 3000 rows
+[split] calibration: 3061 rows
+[split] test: 2748 rows
+[validation] Persistence (baseline)                 MAE=0.01597 dirAcc=0.495 balAcc=0.500

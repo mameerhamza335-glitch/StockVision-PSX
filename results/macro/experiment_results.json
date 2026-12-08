@@ -1,0 +1,1072 @@
+{
+  "stage": "6_macro_A-G",
+  "smoke": false,
+  "sources": {
+    "kse100": "PSXpert kse100_index_history (verified vs SBP year-end levels 2016-2025, exact); own observation calendar; gap-spanning returns never labelled 1-session",
+    "policy_rate": "SBP official DMMD table + SBP circular/MPS for 2026 steps; effective dates",
+    "fundamentals": "PSXpert harmonized file; publication_date-gated; F1 verified-only, F2 incl. estimated (exploratory, champion-ineligible)"
+  },
+  "notes": [
+    "Selection on validation only; test is diagnosis; F1 and F2 are both exploratory and never eligible for champion selection (F1: only 58 verified records; F2: estimated dates not guaranteed point-in-time safe).",
+    "Matched arms share one split; each arm keeps its complete rows inside the same boundaries; F-vs-C is also reported on an identical-row common subset."
+  ],
+  "periods": {
+    "full": {
+      "rows": 52888,
+      "cutoffs": {
+        "train": [
+          "2008-03-10T00:00:00.000000000",
+          "2019-08-15T00:00:00.000000000"
+        ],
+        "validation": [
+          "2019-08-16T00:00:00.000000000",
+          "2022-04-26T00:00:00.000000000"
+        ],
+        "calibration": [
+          "2022-04-27T00:00:00.000000000",
+          "2023-03-20T00:00:00.000000000"
+        ],
+        "test": [
+          "2023-03-21T00:00:00.000000000",
+          "2026-11-20T00:00:00.000000000"
+        ]
+      }
+    },
+    "matched": {
+      "rows": 52564,
+      "cutoffs": {
+        "train": [
+          "2008-03-10T00:00:00.000000000",
+          "2019-07-24T00:00:00.000000000"
+        ],
+        "validation": [
+          "2019-07-25T00:00:00.000000000",
+          "2022-03-29T00:00:00.000000000"
+        ],
+        "calibration": [
+          "2022-03-30T00:00:00.000000000",
+          "2023-02-17T00:00:00.000000000"
+        ],
+        "test": [
+          "2023-02-20T00:00:00.000000000",
+          "2026-10-13T00:00:00.000000000"
+        ]
+      }
+    }
+  },
+  "validation": {
+    "full/A_base/Random Forest": {
+      "n": 8409,
+      "mae": 0.013229897827963022,
+      "baseline_mae": 0.013209730231404723,
+      "rmse": 0.01946841411221697,
+      "skill_pct": -0.15267228175752656,
+      "direction_acc": 0.5300273516470448,
+      "classifier_balanced_acc": 0.5045441729349968,
+      "skill_by_symbol": {
+        "EFERT": -0.634,
+        "FFC": -0.99,
+        "HBL": -0.131,
+        "LUCK": 0.955,
+        "MARI": 0.811,
+        "MCB": -1.097,
+        "OGDC": -1.362,
+        "PPL": -0.365,
+        "PSO": -1.184,
+        "SEARL": -0.846,
+        "SYS": 1.801,
+        "UBL": 0.273
+      },
+      "skill_by_year": {
+        "2019": 1.046,
+        "2020": -0.191,
+        "2021": -0.497,
+        "2022": -0.999
+      }
+    },
+    "full/A_base/Stacking": {
+      "n": 8409,
+      "mae": 0.013208097910338406,
+      "baseline_mae": 0.013209730231404723,
+      "rmse": 0.019608430976044495,
+      "skill_pct": 0.012356959890347241,
+      "direction_acc": 0.5362112022832679,
+      "classifier_balanced_acc": 0.5130869627621764,
+      "skill_by_symbol": {
+        "EFERT": 0.214,
+        "FFC": 0.003,
+        "HBL": 0.046,
+        "LUCK": -0.062,
+        "MARI": 0.122,
+        "MCB": -0.093,
+        "OGDC": -0.335,
+        "PPL": -0.193,
+        "PSO": -0.099,
+        "SEARL": -0.092,
+        "SYS": 0.578,
+        "UBL": 0.026
+      },
+      "skill_by_year": {
+        "2019": 0.557,
+        "2020": 0.003,
+        "2021": -0.203,
+        "2022": -0.215
+      }
+    },
+    "full/B_loo_rate/Random Forest": {
+      "n": 8409,
+      "mae": 0.013394628070797152,
+      "baseline_mae": 0.013209730231404723,
+      "rmse": 0.019658005561971236,
+      "skill_pct": -1.3997094274707633,
+      "direction_acc": 0.5300273516470448,
+      "classifier_balanced_acc": 0.5050175100995804,
+      "skill_by_symbol": {
+        "EFERT": -1.923,
+        "FFC": -1.922,
+        "HBL": -1.553,
+        "LUCK": -0.62,
+        "MARI": -0.195,
+        "MCB": -2.473,
+        "OGDC": -2.237,
+        "PPL": -1.221,
+        "PSO": -2.661,
+        "SEARL": -2.771,
+        "SYS": 1.473,
+        "UBL": -1.678
+      },
+      "skill_by_year": {
+        "2019": 0.504,
+        "2020": -1.249,
+        "2021": -1.414,
+        "2022": -5.51
+      }
+    },
+    "full/B_loo_rate/Stacking": {
+      "n": 8409,
+      "mae": 0.013215495691753579,
+      "baseline_mae": 0.013209730231404723,
+      "rmse": 0.019615493634042906,
+      "skill_pct": -0.043645557084492914,
+      "direction_acc": 0.5319300749197289,
+      "classifier_balanced_acc": 0.5096506092652339,
+      "skill_by_symbol": {
+        "EFERT": 0.232,
+        "FFC": 0.022,
+        "HBL": 0.037,
+        "LUCK": -0.129,
+        "MARI": 0.061,
+        "MCB": -0.329,
+        "OGDC": -0.303,
+        "PPL": 0.084,
+        "PSO": -0.497,
+        "SEARL": -0.282,
+        "SYS": 0.862,
+        "UBL": -0.378
+      },
+      "skill_by_year": {
+        "2019": 0.472,
+        "2020": -0.132,
+        "2021": 0.004,
+        "2022": -0.7
+      }
+    },
+    "matched/C_kse_rate/Random Forest": {
+      "n": 6970,
+      "mae": 0.01338541605083384,
+      "baseline_mae": 0.013104884231328752,
+      "rmse": 0.01963320570732459,
+      "skill_pct": -2.140666140601555,
+      "direction_acc": 0.5269727403156385,
+      "classifier_balanced_acc": 0.5064116525202894,
+      "skill_by_symbol": {
+        "EFERT": -2.791,
+        "FFC": -3.204,
+        "HBL": -3.68,
+        "LUCK": -0.309,
+        "MARI": -1.171,
+        "MCB": -4.574,
+        "OGDC": -3.611,
+        "PPL": -2.945,
+        "PSO": -2.89,
+        "SEARL": -2.45,
+        "SYS": 1.306,
+        "UBL": -1.651
+      },
+      "skill_by_year": {
+        "2019": -0.17,
+        "2020": -3.184,
+        "2021": -1.111,
+        "2022": -4.795
+      }
+    },
+    "matched/C_kse_rate/Stacking": {
+      "n": 6970,
+      "mae": 0.013132446062817596,
+      "baseline_mae": 0.013104884231328752,
+      "rmse": 0.019333691567820735,
+      "skill_pct": -0.21031724509976701,
+      "direction_acc": 0.5187948350071736,
+      "classifier_balanced_acc": 0.5018403481191427,
+      "skill_by_symbol": {
+        "EFERT": -0.078,
+        "FFC": -0.433,
+        "HBL": -0.36,
+        "LUCK": -0.151,
+        "MARI": -0.243,
+        "MCB": -1.134,
+        "OGDC": -0.691,
+        "PPL": -0.473,
+        "PSO": -0.508,
+        "SEARL": -0.282,
+        "SYS": 1.403,
+        "UBL": -0.271
+      },
+      "skill_by_year": {
+        "2019": 0.613,
+        "2020": -0.436,
+        "2021": -0.126,
+        "2022": -1.195
+      }
+    },
+    "matched/C2_kse_rate_nogap/Random Forest": {
+      "n": 6970,
+      "mae": 0.013383651062975897,
+      "baseline_mae": 0.013104884231328752,
+      "rmse": 0.01962764607373998,
+      "skill_pct": -2.1271979723462175,
+      "direction_acc": 0.5258249641319943,
+      "classifier_balanced_acc": 0.5051086898482553,
+      "skill_by_symbol": {
+        "EFERT": -2.757,
+        "FFC": -3.146,
+        "HBL": -3.703,
+        "LUCK": -0.285,
+        "MARI": -1.158,
+        "MCB": -4.527,
+        "OGDC": -3.609,
+        "PPL": -2.912,
+        "PSO": -2.895,
+        "SEARL": -2.427,
+        "SYS": 1.271,
+        "UBL": -1.618
+      },
+      "skill_by_year": {
+        "2019": -0.168,
+        "2020": -3.159,
+        "2021": -1.103,
+        "2022": -4.804
+      }
+    },
+    "matched/C2_kse_rate_nogap/Stacking": {
+      "n": 6970,
+      "mae": 0.013127525488390957,
+      "baseline_mae": 0.013104884231328752,
+      "rmse": 0.01932096952061498,
+      "skill_pct": -0.17276960759469162,
+      "direction_acc": 0.5255380200860832,
+      "classifier_balanced_acc": 0.5084813890829918,
+      "skill_by_symbol": {
+        "EFERT": 0.074,
+        "FFC": -0.394,
+        "HBL": -0.415,
+        "LUCK": -0.03,
+        "MARI": -0.259,
+        "MCB": -1.067,
+        "OGDC": -0.637,
+        "PPL": -0.497,
+        "PSO": -0.484,
+        "SEARL": -0.257,
+        "SYS": 1.438,
+        "UBL": -0.204
+      },
+      "skill_by_year": {
+        "2019": 0.651,
+        "2020": -0.405,
+        "2021": -0.049,
+        "2022": -1.275
+      }
+    },
+    "matched/D_loo_rate/Random Forest": {
+      "n": 8361,
+      "mae": 0.013348290832368144,
+      "baseline_mae": 0.013180357526918117,
+      "rmse": 0.019618876941440117,
+      "skill_pct": -1.2741179828169136,
+      "direction_acc": 0.5368975002990073,
+      "classifier_balanced_acc": 0.5060691068886761,
+      "skill_by_symbol": {
+        "EFERT": -1.971,
+        "FFC": -1.701,
+        "HBL": -1.282,
+        "LUCK": -0.51,
+        "MARI": -0.19,
+        "MCB": -2.281,
+        "OGDC": -1.869,
+        "PPL": -0.939,
+        "PSO": -2.381,
+        "SEARL": -2.913,
+        "SYS": 1.119,
+        "UBL": -1.189
+      },
+      "skill_by_year": {
+        "2019": 0.55,
+        "2020": -1.232,
+        "2021": -1.337,
+        "2022": -6.488
+      }
+    },
+    "matched/D_loo_rate/Stacking": {
+      "n": 8361,
+      "mae": 0.013183158490205344,
+      "baseline_mae": 0.013180357526918117,
+      "rmse": 0.019581151997494325,
+      "skill_pct": -0.02125104179842019,
+      "direction_acc": 0.5386915440736754,
+      "classifier_balanced_acc": 0.5114646412803298,
+      "skill_by_symbol": {
+        "EFERT": 0.317,
+        "FFC": 0.113,
+        "HBL": 0.046,
+        "LUCK": -0.156,
+        "MARI": 0.021,
+        "MCB": -0.365,
+        "OGDC": -0.176,
+        "PPL": 0.127,
+        "PSO": -0.378,
+        "SEARL": -0.289,
+        "SYS": 0.747,
+        "UBL": -0.286
+      },
+      "skill_by_year": {
+        "2019": 0.587,
+        "2020": -0.114,
+        "2021": -0.028,
+        "2022": -1.097
+      }
+    },
+    "matched/E_rate_only/Random Forest": {
+      "n": 8361,
+      "mae": 0.013236983538546979,
+      "baseline_mae": 0.013180357526918117,
+      "rmse": 0.019467936326192824,
+      "skill_pct": -0.4296242458766031,
+      "direction_acc": 0.537256309053941,
+      "classifier_balanced_acc": 0.5059573189705304,
+      "skill_by_symbol": {
+        "EFERT": -1.532,
+        "FFC": -1.795,
+        "HBL": -0.2,
+        "LUCK": 0.762,
+        "MARI": 0.769,
+        "MCB": -1.976,
+        "OGDC": -1.28,
+        "PPL": -0.195,
+        "PSO": -1.396,
+        "SEARL": -1.218,
+        "SYS": 1.662,
+        "UBL": -0.348
+      },
+      "skill_by_year": {
+        "2019": 0.589,
+        "2020": -0.403,
+        "2021": -0.561,
+        "2022": -2.918
+      }
+    },
+    "matched/E_rate_only/Stacking": {
+      "n": 8361,
+      "mae": 0.013179967804542678,
+      "baseline_mae": 0.013180357526918117,
+      "rmse": 0.019594570383579455,
+      "skill_pct": 0.0029568422149628404,
+      "direction_acc": 0.5388111469919866,
+      "classifier_balanced_acc": 0.51077644152101,
+      "skill_by_symbol": {
+        "EFERT": 0.101,
+        "FFC": -0.145,
+        "HBL": 0.034,
+        "LUCK": 0.015,
+        "MARI": 0.077,
+        "MCB": -0.354,
+        "OGDC": -0.352,
+        "PPL": 0.042,
+        "PSO": -0.288,
+        "SEARL": 0.097,
+        "SYS": 0.728,
+        "UBL": -0.223
+      },
+      "skill_by_year": {
+        "2019": 0.372,
+        "2020": -0.021,
+        "2021": -0.058,
+        "2022": -0.604
+      }
+    },
+    "matched/G_base/Random Forest": {
+      "n": 8361,
+      "mae": 0.013206901754015071,
+      "baseline_mae": 0.013180357526918117,
+      "rmse": 0.019448451411352808,
+      "skill_pct": -0.20139231460711837,
+      "direction_acc": 0.5365386915440736,
+      "classifier_balanced_acc": 0.5052525090783859,
+      "skill_by_symbol": {
+        "EFERT": -0.595,
+        "FFC": -1.318,
+        "HBL": -0.094,
+        "LUCK": 0.754,
+        "MARI": 0.768,
+        "MCB": -1.111,
+        "OGDC": -1.446,
+        "PPL": -0.353,
+        "PSO": -1.038,
+        "SEARL": -0.795,
+        "SYS": 1.569,
+        "UBL": 0.243
+      },
+      "skill_by_year": {
+        "2019": 0.589,
+        "2020": -0.192,
+        "2021": -0.479,
+        "2022": -1.237
+      }
+    },
+    "matched/G_base/Stacking": {
+      "n": 8361,
+      "mae": 0.013184799980502758,
+      "baseline_mae": 0.013180357526918117,
+      "rmse": 0.01959367605072765,
+      "skill_pct": -0.03370510682709771,
+      "direction_acc": 0.5414424111948332,
+      "classifier_balanced_acc": 0.5133874222096902,
+      "skill_by_symbol": {
+        "EFERT": 0.227,
+        "FFC": -0.181,
+        "HBL": 0.038,
+        "LUCK": -0.129,
+        "MARI": 0.037,
+        "MCB": -0.103,
+        "OGDC": -0.416,
+        "PPL": -0.211,
+        "PSO": -0.14,
+        "SEARL": -0.061,
+        "SYS": 0.513,
+        "UBL": -0.054
+      },
+      "skill_by_year": {
+        "2019": 0.325,
+        "2020": -0.017,
+        "2021": -0.234,
+        "2022": -0.244
+      }
+    },
+    "matched/F2_kse_rate_fundE/Random Forest": {
+      "n": 4071,
+      "mae": 0.01477386857062506,
+      "baseline_mae": 0.014586391736659949,
+      "rmse": 0.021162006741788926,
+      "skill_pct": -1.285285883923759,
+      "direction_acc": 0.5310734463276836,
+      "classifier_balanced_acc": 0.5060899838042912,
+      "skill_by_symbol": {
+        "EFERT": -2.271,
+        "LUCK": -0.429,
+        "OGDC": -2.411,
+        "PPL": -2.067,
+        "PSO": -2.321,
+        "SEARL": -2.381,
+        "SYS": 1.913
+      },
+      "skill_by_year": {
+        "2019": -0.563,
+        "2020": -1.349,
+        "2021": -1.355,
+        "2022": -2.283
+      }
+    },
+    "matched/F2_kse_rate_fundE/Stacking": {
+      "n": 4071,
+      "mae": 0.014593578251676231,
+      "baseline_mae": 0.014586391736659949,
+      "rmse": 0.02112555405041199,
+      "skill_pct": -0.049268627540155485,
+      "direction_acc": 0.534021125030705,
+      "classifier_balanced_acc": 0.5133807173686503,
+      "skill_by_symbol": {
+        "EFERT": 0.18,
+        "LUCK": -0.017,
+        "OGDC": -0.378,
+        "PPL": -0.441,
+        "PSO": -0.16,
+        "SEARL": -0.107,
+        "SYS": 0.551
+      },
+      "skill_by_year": {
+        "2019": 0.161,
+        "2020": -0.004,
+        "2021": -0.159,
+        "2022": -0.353
+      }
+    }
+  },
+  "test": {
+    "full/A_base/Random Forest": {
+      "n": 11244,
+      "mae": 0.01575386503973416,
+      "baseline_mae": 0.01563290810477338,
+      "rmse": 0.04956534363777186,
+      "skill_pct": -0.7737327831144114,
+      "direction_acc": 0.5333511205976521,
+      "classifier_balanced_acc": 0.5048149583490973,
+      "skill_by_symbol": {
+        "EFERT": 0.063,
+        "FFC": -0.19,
+        "HBL": -0.715,
+        "LUCK": -2.121,
+        "MARI": -0.644,
+        "MCB": 0.115,
+        "OGDC": -0.553,
+        "PPL": -0.518,
+        "PSO": -0.985,
+        "SEARL": -0.326,
+        "SYS": -2.294,
+        "UBL": -0.112
+      },
+      "skill_by_year": {
+        "2023": -0.734,
+        "2024": -0.019,
+        "2025": -1.182,
+        "2026": -1.12
+      }
+    },
+    "full/A_base/Stacking": {
+      "n": 11244,
+      "mae": 0.015648274319775696,
+      "baseline_mae": 0.01563290810477338,
+      "rmse": 0.049647254936494155,
+      "skill_pct": -0.09829402756884598,
+      "direction_acc": 0.5389541088580576,
+      "classifier_balanced_acc": 0.5137393126128513,
+      "skill_by_symbol": {
+        "EFERT": -0.037,
+        "FFC": 0.136,
+        "HBL": -0.257,
+        "LUCK": -0.213,
+        "MARI": 0.038,
+        "MCB": 0.004,
+        "OGDC": -0.135,
+        "PPL": -0.15,
+        "PSO": -0.229,
+        "SEARL": 0.077,
+        "SYS": -0.41,
+        "UBL": 0.102
+      },
+      "skill_by_year": {
+        "2023": -0.173,
+        "2024": 0.191,
+        "2025": -0.031,
+        "2026": -0.494
+      }
+    },
+    "full/B_loo_rate/Random Forest": {
+      "n": 11224,
+      "mae": 0.01595171702717289,
+      "baseline_mae": 0.01562202351236164,
+      "rmse": 0.04960357888284325,
+      "skill_pct": -2.110440523600321,
+      "direction_acc": 0.534479686386315,
+      "classifier_balanced_acc": 0.5057548525667377,
+      "skill_by_symbol": {
+        "EFERT": -1.784,
+        "FFC": -2.168,
+        "HBL": -1.999,
+        "LUCK": -3.574,
+        "MARI": -3.026,
+        "MCB": -1.322,
+        "OGDC": -1.334,
+        "PPL": -1.387,
+        "PSO": -1.311,
+        "SEARL": -1.591,
+        "SYS": -4.173,
+        "UBL": -0.948
+      },
+      "skill_by_year": {
+        "2023": -3.105,
+        "2024": -2.093,
+        "2025": -1.836,
+        "2026": -1.767
+      }
+    },
+    "full/B_loo_rate/Stacking": {
+      "n": 11224,
+      "mae": 0.015734299814627328,
+      "baseline_mae": 0.01562202351236164,
+      "rmse": 0.04963466732181893,
+      "skill_pct": -0.7187052444060482,
+      "direction_acc": 0.538399857448325,
+      "classifier_balanced_acc": 0.5122851279305807,
+      "skill_by_symbol": {
+        "EFERT": -0.68,
+        "FFC": -0.491,
+        "HBL": -1.425,
+        "LUCK": -1.17,
+        "MARI": -0.949,
+        "MCB": -0.431,
+        "OGDC": -0.227,
+        "PPL": -0.32,
+        "PSO": -0.342,
+        "SEARL": -0.356,
+        "SYS": -1.917,
+        "UBL": -0.1
+      },
+      "skill_by_year": {
+        "2023": -1.291,
+        "2024": -1.081,
+        "2025": -0.234,
+        "2026": -0.547
+      }
+    },
+    "matched/C_kse_rate/Random Forest": {
+      "n": 9647,
+      "mae": 0.01572608964333371,
+      "baseline_mae": 0.015545790795747558,
+      "rmse": 0.046386320186580836,
+      "skill_pct": -1.1597920617552049,
+      "direction_acc": 0.5334300818907433,
+      "classifier_balanced_acc": 0.5100460275691437,
+      "skill_by_symbol": {
+        "EFERT": -0.675,
+        "FFC": -1.398,
+        "HBL": -1.323,
+        "LUCK": -2.313,
+        "MARI": -2.338,
+        "MCB": -0.333,
+        "OGDC": -1.38,
+        "PPL": -1.051,
+        "PSO": -1.056,
+        "SEARL": -0.713,
+        "SYS": -2.142,
+        "UBL": 1.008
+      },
+      "skill_by_year": {
+        "2023": -0.473,
+        "2024": -0.444,
+        "2025": -1.295,
+        "2026": -2.49
+      }
+    },
+    "matched/C_kse_rate/Stacking": {
+      "n": 9647,
+      "mae": 0.015566388951736941,
+      "baseline_mae": 0.015545790795747558,
+      "rmse": 0.0463990165408455,
+      "skill_pct": -0.13249989183579114,
+      "direction_acc": 0.5411008603710998,
+      "classifier_balanced_acc": 0.5214197966806893,
+      "skill_by_symbol": {
+        "EFERT": -0.051,
+        "FFC": -0.155,
+        "HBL": -0.117,
+        "LUCK": -0.311,
+        "MARI": -0.35,
+        "MCB": -0.12,
+        "OGDC": -0.228,
+        "PPL": -0.271,
+        "PSO": -0.331,
+        "SEARL": 0.229,
+        "SYS": -0.643,
+        "UBL": 0.69
+      },
+      "skill_by_year": {
+        "2023": 0.113,
+        "2024": 0.337,
+        "2025": -0.454,
+        "2026": -0.487
+      }
+    },
+    "matched/C2_kse_rate_nogap/Random Forest": {
+      "n": 9647,
+      "mae": 0.015724311557217208,
+      "baseline_mae": 0.015545790795747558,
+      "rmse": 0.04638600402801924,
+      "skill_pct": -1.1483543282885478,
+      "direction_acc": 0.5333264227220897,
+      "classifier_balanced_acc": 0.5101242123886637,
+      "skill_by_symbol": {
+        "EFERT": -0.658,
+        "FFC": -1.383,
+        "HBL": -1.305,
+        "LUCK": -2.305,
+        "MARI": -2.349,
+        "MCB": -0.272,
+        "OGDC": -1.367,
+        "PPL": -1.043,
+        "PSO": -1.043,
+        "SEARL": -0.723,
+        "SYS": -2.123,
+        "UBL": 1.022
+      },
+      "skill_by_year": {
+        "2023": -0.462,
+        "2024": -0.444,
+        "2025": -1.281,
+        "2026": -2.466
+      }
+    },
+    "matched/C2_kse_rate_nogap/Stacking": {
+      "n": 9647,
+      "mae": 0.015563021293567505,
+      "baseline_mae": 0.015545790795747558,
+      "rmse": 0.046394020117954446,
+      "skill_pct": -0.11083706223977696,
+      "direction_acc": 0.5384057219861097,
+      "classifier_balanced_acc": 0.5195191450471672,
+      "skill_by_symbol": {
+        "EFERT": -0.043,
+        "FFC": -0.144,
+        "HBL": -0.051,
+        "LUCK": -0.254,
+        "MARI": -0.434,
+        "MCB": -0.059,
+        "OGDC": -0.194,
+        "PPL": -0.266,
+        "PSO": -0.274,
+        "SEARL": 0.247,
+        "SYS": -0.616,
+        "UBL": 0.704
+      },
+      "skill_by_year": {
+        "2023": 0.068,
+        "2024": 0.358,
+        "2025": -0.372,
+        "2026": -0.504
+      }
+    },
+    "matched/D_loo_rate/Random Forest": {
+      "n": 11164,
+      "mae": 0.016015746385450228,
+      "baseline_mae": 0.015684365453237585,
+      "rmse": 0.049771911683397035,
+      "skill_pct": -2.112810576880797,
+      "direction_acc": 0.5350232891436761,
+      "classifier_balanced_acc": 0.5062836935906158,
+      "skill_by_symbol": {
+        "EFERT": -1.942,
+        "FFC": -2.281,
+        "HBL": -2.058,
+        "LUCK": -3.52,
+        "MARI": -2.961,
+        "MCB": -1.277,
+        "OGDC": -1.484,
+        "PPL": -1.303,
+        "PSO": -1.503,
+        "SEARL": -1.555,
+        "SYS": -4.084,
+        "UBL": -0.879
+      },
+      "skill_by_year": {
+        "2023": -3.035,
+        "2024": -1.979,
+        "2025": -1.825,
+        "2026": -1.898
+      }
+    },
+    "matched/D_loo_rate/Stacking": {
+      "n": 11164,
+      "mae": 0.015794613761298433,
+      "baseline_mae": 0.015684365453237585,
+      "rmse": 0.04978117265024968,
+      "skill_pct": -0.7029185107268132,
+      "direction_acc": 0.5403081332855607,
+      "classifier_balanced_acc": 0.5144459820232131,
+      "skill_by_symbol": {
+        "EFERT": -0.777,
+        "FFC": -0.508,
+        "HBL": -1.388,
+        "LUCK": -1.227,
+        "MARI": -0.908,
+        "MCB": -0.393,
+        "OGDC": -0.228,
+        "PPL": -0.302,
+        "PSO": -0.377,
+        "SEARL": -0.208,
+        "SYS": -1.886,
+        "UBL": -0.1
+      },
+      "skill_by_year": {
+        "2023": -1.156,
+        "2024": -1.081,
+        "2025": -0.2,
+        "2026": -0.587
+      }
+    },
+    "matched/E_rate_only/Random Forest": {
+      "n": 11184,
+      "mae": 0.017776430487201976,
+      "baseline_mae": 0.015695196955227936,
+      "rmse": 0.050239543052962264,
+      "skill_pct": -13.26032121744607,
+      "direction_acc": 0.5347818311874106,
+      "classifier_balanced_acc": 0.5058562318228437,
+      "skill_by_symbol": {
+        "EFERT": -19.665,
+        "FFC": -22.053,
+        "HBL": -19.006,
+        "LUCK": -13.902,
+        "MARI": -14.538,
+        "MCB": -16.692,
+        "OGDC": -7.351,
+        "PPL": -6.793,
+        "PSO": -10.057,
+        "SEARL": -6.749,
+        "SYS": -18.466,
+        "UBL": -11.222
+      },
+      "skill_by_year": {
+        "2023": -27.531,
+        "2024": -26.782,
+        "2025": -1.251,
+        "2026": -1.451
+      }
+    },
+    "matched/E_rate_only/Stacking": {
+      "n": 11184,
+      "mae": 0.01585606384873354,
+      "baseline_mae": 0.015695196955227936,
+      "rmse": 0.049768930619030864,
+      "skill_pct": -1.024943452219751,
+      "direction_acc": 0.5341559370529327,
+      "classifier_balanced_acc": 0.5070722226974158,
+      "skill_by_symbol": {
+        "EFERT": -1.367,
+        "FFC": -1.168,
+        "HBL": -2.092,
+        "LUCK": -1.295,
+        "MARI": -1.176,
+        "MCB": -0.999,
+        "OGDC": -0.233,
+        "PPL": -0.35,
+        "PSO": -0.707,
+        "SEARL": -0.488,
+        "SYS": -2.012,
+        "UBL": -0.672
+      },
+      "skill_by_year": {
+        "2023": -1.939,
+        "2024": -1.89,
+        "2025": -0.065,
+        "2026": -0.579
+      }
+    },
+    "matched/G_base/Random Forest": {
+      "n": 11184,
+      "mae": 0.01582092585162989,
+      "baseline_mae": 0.015695196955227936,
+      "rmse": 0.04969164378900193,
+      "skill_pct": -0.8010660634626632,
+      "direction_acc": 0.5332618025751072,
+      "classifier_balanced_acc": 0.504736271056535,
+      "skill_by_symbol": {
+        "EFERT": -0.128,
+        "FFC": -0.25,
+        "HBL": -0.801,
+        "LUCK": -2.077,
+        "MARI": -0.647,
+        "MCB": 0.094,
+        "OGDC": -0.534,
+        "PPL": -0.464,
+        "PSO": -1.134,
+        "SEARL": -0.326,
+        "SYS": -2.284,
+        "UBL": -0.172
+      },
+      "skill_by_year": {
+        "2023": -0.674,
+        "2024": -0.031,
+        "2025": -1.139,
+        "2026": -1.398
+      }
+    },
+    "matched/G_base/Stacking": {
+      "n": 11184,
+      "mae": 0.015710244547515205,
+      "baseline_mae": 0.015695196955227936,
+      "rmse": 0.04978908039098864,
+      "skill_pct": -0.09587386721041646,
+      "direction_acc": 0.5397889842632332,
+      "classifier_balanced_acc": 0.5146781314376802,
+      "skill_by_symbol": {
+        "EFERT": -0.084,
+        "FFC": 0.142,
+        "HBL": -0.284,
+        "LUCK": -0.218,
+        "MARI": 0.042,
+        "MCB": -0.002,
+        "OGDC": -0.124,
+        "PPL": -0.129,
+        "PSO": -0.231,
+        "SEARL": 0.093,
+        "SYS": -0.404,
+        "UBL": 0.127
+      },
+      "skill_by_year": {
+        "2023": -0.159,
+        "2024": 0.196,
+        "2025": -0.011,
+        "2026": -0.563
+      }
+    },
+    "matched/F2_kse_rate_fundE/Random Forest": {
+      "n": 7426,
+      "mae": 0.01488884364719112,
+      "baseline_mae": 0.014698700509695406,
+      "rmse": 0.03557366096854189,
+      "skill_pct": -1.2936050868598503,
+      "direction_acc": 0.5391866415297603,
+      "classifier_balanced_acc": 0.5116323603851717,
+      "skill_by_symbol": {
+        "EFERT": -0.581,
+        "FFC": -3.004,
+        "HBL": -1.419,
+        "LUCK": -1.93,
+        "MARI": -0.677,
+        "MCB": -0.768,
+        "OGDC": -1.523,
+        "PPL": -1.267,
+        "PSO": -1.056,
+        "SEARL": -1.201,
+        "SYS": -2.862,
+        "UBL": 0.226
+      },
+      "skill_by_year": {
+        "2023": -0.43,
+        "2024": -0.681,
+        "2025": -0.531,
+        "2026": -3.088
+      }
+    },
+    "matched/F2_kse_rate_fundE/Stacking": {
+      "n": 7426,
+      "mae": 0.014714854661424581,
+      "baseline_mae": 0.014698700509695406,
+      "rmse": 0.03565015844785228,
+      "skill_pct": -0.1099019040392113,
+      "direction_acc": 0.538378669539456,
+      "classifier_balanced_acc": 0.5143395247157259,
+      "skill_by_symbol": {
+        "EFERT": -0.123,
+        "FFC": -0.642,
+        "HBL": -0.112,
+        "LUCK": -0.045,
+        "MARI": -0.186,
+        "MCB": 0.001,
+        "OGDC": -0.171,
+        "PPL": -0.188,
+        "PSO": -0.066,
+        "SEARL": -0.13,
+        "SYS": -0.462,
+        "UBL": 0.402
+      },
+      "skill_by_year": {
+        "2023": 0.019,
+        "2024": 0.025,
+        "2025": 0.018,
+        "2026": -0.426
+      }
+    }
+  },
+  "f1_coverage": {
+    "verified_records_by_symbol": {
+      "LUCK": 7,
+      "PPL": 7,
+      "PSO": 7,
+      "SEARL": 7,
+      "EFERT": 6,
+      "MARI": 6,
+      "OGDC": 6,
+      "SYS": 6,
+      "UBL": 4,
+      "FFC": 1,
+      "MCB": 1
+    },
+    "verified_records_by_year": {
+      "2021": 98,
+      "2022": 75,
+      "2023": 83,
+      "2024": 75,
+      "2025": 81,
+      "2026": 75
+    },
+    "row_coverage_by_split": {
+      "train": 0.0,
+      "validation": 0.26264800861141013,
+      "calibration": 0.8332734459216673,
+      "test": 0.8496065808297568
+    },
+    "verdict": "58 verified records over 12 symbols / 19 years is thin: F1 is exploratory, like F2; neither is champion-eligible."
+  },
+  "skipped": {
+    "matched/F1_kse_rate_fundV": "train 0 / val 667 complete rows \u2014 insufficient to fit; arm not run"
+  },
+  "matched_common_subset_validation": {
+    "matched": {
+      "rows": 4071,
+      "C_kse_rate": {
+        "n": 4071,
+        "mae": 0.014849794223996153,
+        "baseline_mae": 0.014586391736659949,
+        "rmse": 0.021333346016531845,
+        "skill_pct": -1.8058097718176347,
+        "direction_acc": 0.534021125030705,
+        "classifier_balanced_acc": 0.5090187037909973
+      },
+      "C2_kse_rate_nogap": {
+        "n": 4071,
+        "mae": 0.014848544518966186,
+        "baseline_mae": 0.014586391736659949,
+        "rmse": 0.02132883604361866,
+        "skill_pct": -1.7972421626889945,
+        "direction_acc": 0.5327929255711128,
+        "classifier_balanced_acc": 0.5075338145375745
+      },
+      "D_loo_rate": {
+        "n": 4071,
+        "mae": 0.014782538583349618,
+        "baseline_mae": 0.014586391736659949,
+        "rmse": 0.021163296222565298,
+        "skill_pct": -1.3447249342460221,
+        "direction_acc": 0.5354949643822157,
+        "classifier_balanced_acc": 0.5084207512425349
+      },
+      "E_rate_only": {
+        "n": 4071,
+        "mae": 0.014653743263312036,
+        "baseline_mae": 0.014586391736659949,
+        "rmse": 0.021033263831572373,
+        "skill_pct": -0.46174220374743946,
+        "direction_acc": 0.5350036845983788,
+        "classifier_balanced_acc": 0.5074232351013286
+      },
+      "G_base": {
+        "n": 4071,
+        "mae": 0.014654340539299931,
+        "baseline_mae": 0.014586391736659949,
+        "rmse": 0.021034555528852642,
+        "skill_pct": -0.46583695177475626,
+        "direction_acc": 0.5347580447064604,
+        "classifier_balanced_acc": 0.5071321919629945
+      },
+      "F2_kse_rate_fundE": {
+        "n": 4071,
+        "mae": 0.01477386857062506,
+        "baseline_mae": 0.014586391736659949,
+        "rmse": 0.021162006741788926,
+        "skill_pct": -1.285285883923759,
+        "direction_acc": 0.5310734463276836,
+        "classifier_balanced_acc": 0.5060899838042912
+      }
+    }
+  },
+  "runtime_seconds": 18609.0
+}

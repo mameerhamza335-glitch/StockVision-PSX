@@ -1,0 +1,681 @@
+{
+  "winner_model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+  "leaderboard_validation": [
+    {
+      "model": "Persistence (baseline)",
+      "validation": {
+        "n": 8409,
+        "mae_return": 0.013209730231404723,
+        "rmse_return": 0.019681618859429973,
+        "mae_price_pkr": 2.8820883267443818,
+        "rmse_price_pkr": 7.075248597173784,
+        "direction_accuracy": 0.5268165061243906,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.3450424487888465,
+        "majority_baseline_accuracy": 0.5268165061243906,
+        "brier_score": 0.252383304540009,
+        "skill_vs_persistence": 0.0
+      }
+    },
+    {
+      "model": "Random Forest [seed-ensemble x3]",
+      "validation": {
+        "n": 8409,
+        "mae_return": 0.013229897827963022,
+        "rmse_return": 0.01946841411221697,
+        "mae_price_pkr": 2.8780493328506918,
+        "rmse_price_pkr": 6.979316932797649,
+        "direction_accuracy": 0.5039838268521822,
+        "balanced_accuracy": 0.5122691250963722,
+        "macro_f1": 0.49585154844807633,
+        "majority_baseline_accuracy": 0.5268165061243906,
+        "brier_score": 0.2479957944335398,
+        "skill_vs_persistence": -0.0015267228175752656
+      }
+    },
+    {
+      "model": "XGBoost [seed-ensemble x3]",
+      "validation": {
+        "n": 8409,
+        "mae_return": 0.013260077320224339,
+        "rmse_return": 0.019577479934589248,
+        "mae_price_pkr": 2.8882868819245515,
+        "rmse_price_pkr": 7.024083987543111,
+        "direction_accuracy": 0.5121893209656321,
+        "balanced_accuracy": 0.5175239420047801,
+        "macro_f1": 0.5096679531911162,
+        "majority_baseline_accuracy": 0.5268165061243906,
+        "brier_score": 0.24836935932220067,
+        "skill_vs_persistence": -0.003811363891438324
+      }
+    },
+    {
+      "model": "LightGBM [seed-ensemble x3]",
+      "validation": {
+        "n": 8409,
+        "mae_return": 0.01338081740110341,
+        "rmse_return": 0.019745950444776183,
+        "mae_price_pkr": 2.9056964595896693,
+        "rmse_price_pkr": 7.070491153872089,
+        "direction_accuracy": 0.5087406350338922,
+        "balanced_accuracy": 0.5123830414416091,
+        "macro_f1": 0.5079362007995929,
+        "majority_baseline_accuracy": 0.5268165061243906,
+        "brier_score": 0.24949045956938665,
+        "skill_vs_persistence": -0.012951602091914483
+      }
+    }
+  ],
+  "tuning_log": [
+    {
+      "variant": "stacking",
+      "validation_mae": 0.013208097910338406
+    },
+    {
+      "variant": "shrinkage_0.25",
+      "validation_mae": 0.013207642360818728
+    },
+    {
+      "variant": "shrinkage_0.5",
+      "validation_mae": 0.013206923905194156
+    },
+    {
+      "variant": "shrinkage_0.75",
+      "validation_mae": 0.013206972549247166
+    }
+  ],
+  "test_metrics": {
+    "n": 11244,
+    "mae_return": 0.015637304474427613,
+    "rmse_return": 0.04966697355802272,
+    "mae_price_pkr": 5.144573308360027,
+    "rmse_price_pkr": 35.6086986305103,
+    "direction_accuracy": 0.4871931696905016,
+    "balanced_accuracy": 0.5081363775137676,
+    "macro_f1": 0.42912771134580524,
+    "majority_baseline_accuracy": 0.5299715403770899,
+    "brier_score": 0.24843692814480098,
+    "direction_accuracy_classifier": 0.5389541088580576,
+    "balanced_accuracy_classifier": 0.5137393126128513,
+    "skill_vs_persistence": -0.00028122532447394377,
+    "interval_coverage": 0.8511205976520811,
+    "mean_interval_width": 0.052928341850642956
+  },
+  "persistence_test_mae": 0.01563290810477338,
+  "per_symbol_test": [
+    {
+      "symbol": "EFERT",
+      "n": 937,
+      "mae_return": 0.011364466167049472,
+      "rmse_return": 0.01705944846239642,
+      "direction_accuracy": 0.4781216648879402,
+      "balanced_accuracy": 0.5078100679375195,
+      "macro_f1": 0.3829424479324485,
+      "majority_baseline_accuracy": 0.5346851654215581,
+      "skill_vs_persistence": 6.766719110651298e-05
+    },
+    {
+      "symbol": "FFC",
+      "n": 936,
+      "mae_return": 0.011284660954696558,
+      "rmse_return": 0.018267446624304066,
+      "direction_accuracy": 0.49252136752136755,
+      "balanced_accuracy": 0.5084102020003384,
+      "macro_f1": 0.4116611771804993,
+      "majority_baseline_accuracy": 0.5202991452991452,
+      "skill_vs_persistence": 0.0009084310220047742
+    },
+    {
+      "symbol": "HBL",
+      "n": 937,
+      "mae_return": 0.014002151882715723,
+      "rmse_return": 0.021615151011601757,
+      "direction_accuracy": 0.47491995731056563,
+      "balanced_accuracy": 0.5071369485294117,
+      "macro_f1": 0.42302955665024633,
+      "majority_baseline_accuracy": 0.5464247598719316,
+      "skill_vs_persistence": -0.0009964592398452599
+    },
+    {
+      "symbol": "LUCK",
+      "n": 937,
+      "mae_return": 0.01913513444987202,
+      "rmse_return": 0.09274964955903772,
+      "direction_accuracy": 0.49092849519743864,
+      "balanced_accuracy": 0.5053967833801891,
+      "macro_f1": 0.4301540289647382,
+      "majority_baseline_accuracy": 0.5208110992529349,
+      "skill_vs_persistence": -0.0006971431585434118
+    },
+    {
+      "symbol": "MARI",
+      "n": 937,
+      "mae_return": 0.016003652123929055,
+      "rmse_return": 0.07554936879499467,
+      "direction_accuracy": 0.49306296691568835,
+      "balanced_accuracy": 0.5180475105462066,
+      "macro_f1": 0.42226938478812537,
+      "majority_baseline_accuracy": 0.5325506937033084,
+      "skill_vs_persistence": 0.0003187836800840893
+    },
+    {
+      "symbol": "MCB",
+      "n": 937,
+      "mae_return": 0.011197528090953,
+      "rmse_return": 0.017193284271711594,
+      "direction_accuracy": 0.4951974386339381,
+      "balanced_accuracy": 0.5012166780587833,
+      "macro_f1": 0.3827017601038485,
+      "majority_baseline_accuracy": 0.5069370330843117,
+      "skill_vs_persistence": 0.0003112914107804565
+    },
+    {
+      "symbol": "OGDC",
+      "n": 937,
+      "mae_return": 0.015153762630537868,
+      "rmse_return": 0.02253696144330589,
+      "direction_accuracy": 0.49413020277481323,
+      "balanced_accuracy": 0.50642482318047,
+      "macro_f1": 0.44720452056158516,
+      "majority_baseline_accuracy": 0.5197438633938101,
+      "skill_vs_persistence": -0.0005170093012627497
+    },
+    {
+      "symbol": "PPL",
+      "n": 937,
+      "mae_return": 0.017150691772592735,
+      "rmse_return": 0.024428625194736257,
+      "direction_accuracy": 0.4983991462113127,
+      "balanced_accuracy": 0.5159405569129125,
+      "macro_f1": 0.46885161277872656,
+      "majority_baseline_accuracy": 0.5325506937033084,
+      "skill_vs_persistence": -0.0007084308214932999
+    },
+    {
+      "symbol": "PSO",
+      "n": 937,
+      "mae_return": 0.015815172824350996,
+      "rmse_return": 0.023357035564731406,
+      "direction_accuracy": 0.4813233724653148,
+      "balanced_accuracy": 0.49794780383015674,
+      "macro_f1": 0.44191193772304793,
+      "majority_baseline_accuracy": 0.5282817502668089,
+      "skill_vs_persistence": -0.0008725256224801914
+    },
+    {
+      "symbol": "SEARL",
+      "n": 937,
+      "mae_return": 0.019296150693948244,
+      "rmse_return": 0.02819964101212841,
+      "direction_accuracy": 0.5048025613660619,
+      "balanced_accuracy": 0.5269150616014542,
+      "macro_f1": 0.48190094856761523,
+      "majority_baseline_accuracy": 0.5432230522945571,
+      "skill_vs_persistence": 0.00047384371915115686
+    },
+    {
+      "symbol": "SYS",
+      "n": 937,
+      "mae_return": 0.018757294021200854,
+      "rmse_return": 0.0861481066927602,
+      "direction_accuracy": 0.464247598719317,
+      "balanced_accuracy": 0.512444949237402,
+      "macro_f1": 0.4113025151187472,
+      "majority_baseline_accuracy": 0.5656350053361793,
+      "skill_vs_persistence": -0.0018783388906762344
+    },
+    {
+      "symbol": "UBL",
+      "n": 938,
+      "mae_return": 0.01847930969415626,
+      "rmse_return": 0.06350636791624183,
+      "direction_accuracy": 0.47867803837953093,
+      "balanced_accuracy": 0.4849111174777282,
+      "macro_f1": 0.4024613773239068,
+      "majority_baseline_accuracy": 0.5085287846481876,
+      "skill_vs_persistence": 0.0007930336637431701
+    }
+  ],
+  "gate_ablation": {
+    "A_best_model_only": {
+      "coverage": 1.0,
+      "mae_return": 0.015637304474427613
+    },
+    "C_full_evidence_gate": {
+      "coverage": 1.0,
+      "mae_return": 0.015637304474427613
+    }
+  },
+  "walk_forward": {
+    "folds": [
+      {
+        "fold": 1,
+        "test_dates": "2023-03-21T00:00:00.000000000..2023-12-06T00:00:00.000000000",
+        "n": 2243,
+        "mae_return": 0.011666398485736851,
+        "rmse_return": 0.01843508341220784,
+        "mae_price_pkr": 2.5272639632997547,
+        "rmse_price_pkr": 6.55705838932341,
+        "direction_accuracy": 0.5113687026304057,
+        "balanced_accuracy": 0.5167515076636242,
+        "macro_f1": 0.5098948946554172,
+        "majority_baseline_accuracy": 0.5309852875613018,
+        "brier_score": 0.2486482472940919,
+        "model": "XGBoost",
+        "skill_vs_persistence": -0.013364819595555355
+      },
+      {
+        "fold": 2,
+        "test_dates": "2023-12-07T00:00:00.000000000..2024-09-09T00:00:00.000000000",
+        "n": 2244,
+        "mae_return": 0.014709669120354412,
+        "rmse_return": 0.05071932937258063,
+        "mae_price_pkr": 6.288982749831003,
+        "rmse_price_pkr": 62.7542386913614,
+        "direction_accuracy": 0.5343137254901961,
+        "balanced_accuracy": 0.537045782500328,
+        "macro_f1": 0.5315293429947656,
+        "majority_baseline_accuracy": 0.5147058823529411,
+        "brier_score": 0.24818074777818666,
+        "model": "XGBoost",
+        "skill_vs_persistence": 0.0010812562241944157
+      },
+      {
+        "fold": 3,
+        "test_dates": "2024-09-10T00:00:00.000000000..2025-06-03T00:00:00.000000000",
+        "n": 2233,
+        "mae_return": 0.023643521123415827,
+        "rmse_return": 0.08764032894149208,
+        "mae_price_pkr": 8.330537394640736,
+        "rmse_price_pkr": 46.506947282441736,
+        "direction_accuracy": 0.5387371249440215,
+        "balanced_accuracy": 0.5396628809579977,
+        "macro_f1": 0.5375528800527594,
+        "majority_baseline_accuracy": 0.5078369905956113,
+        "brier_score": 0.2516657544753629,
+        "model": "XGBoost",
+        "skill_vs_persistence": -0.033028093667254455
+      },
+      {
+        "fold": 4,
+        "test_dates": "2025-06-04T00:00:00.000000000..2026-02-24T00:00:00.000000000",
+        "n": 2244,
+        "mae_return": 0.015520099370206037,
+        "rmse_return": 0.03717130926370984,
+        "mae_price_pkr": 4.64262528958709,
+        "rmse_price_pkr": 12.30811828905564,
+        "direction_accuracy": 0.535204991087344,
+        "balanced_accuracy": 0.5378166045486208,
+        "macro_f1": 0.5352004681970185,
+        "majority_baseline_accuracy": 0.5334224598930482,
+        "brier_score": 0.24801253981846422,
+        "model": "XGBoost",
+        "skill_vs_persistence": -0.023632415655242767
+      },
+      {
+        "fold": 5,
+        "test_dates": "2026-02-25T00:00:00.000000000..2026-11-20T00:00:00.000000000",
+        "n": 2280,
+        "mae_return": 0.01433227112282553,
+        "rmse_return": 0.022384731223676582,
+        "mae_price_pkr": 4.441452208873598,
+        "rmse_price_pkr": 7.3546793873296075,
+        "direction_accuracy": 0.49122807017543857,
+        "balanced_accuracy": 0.5029653691157666,
+        "macro_f1": 0.49072020112392783,
+        "majority_baseline_accuracy": 0.562280701754386,
+        "brier_score": 0.24460497995081024,
+        "model": "XGBoost",
+        "skill_vs_persistence": -0.028290881756494857
+      }
+    ],
+    "mean_mae": 0.015974391844507732,
+    "mean_skill_vs_persistence": -0.019446990890070605,
+    "mean_direction_accuracy": 0.5221705228654813,
+    "mean_balanced_accuracy": 0.5268484289572675
+  },
+  "forecasts": [
+    {
+      "symbol": "EFERT",
+      "sector": "Fertilizer",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 220.48,
+      "predicted_return": 0.00014,
+      "predicted_price_pkr": 220.51,
+      "direction": "UP",
+      "prob_up": 0.436,
+      "interval_90_return": [
+        -0.02381,
+        0.02911
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    },
+    {
+      "symbol": "FFC",
+      "sector": "Fertilizer",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 571.3,
+      "predicted_return": 0.00018,
+      "predicted_price_pkr": 571.4,
+      "direction": "UP",
+      "prob_up": 0.481,
+      "interval_90_return": [
+        -0.02377,
+        0.02916
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    },
+    {
+      "symbol": "HBL",
+      "sector": "Banking",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 303.47,
+      "predicted_return": 0.00016,
+      "predicted_price_pkr": 303.52,
+      "direction": "UP",
+      "prob_up": 0.45,
+      "interval_90_return": [
+        -0.02379,
+        0.02914
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    },
+    {
+      "symbol": "LUCK",
+      "sector": "Cement",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 429.0,
+      "predicted_return": 0.00021,
+      "predicted_price_pkr": 429.09,
+      "direction": "UP",
+      "prob_up": 0.447,
+      "interval_90_return": [
+        -0.02374,
+        0.02919
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    },
+    {
+      "symbol": "MARI",
+      "sector": "Oil & Gas Exploration",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 718.51,
+      "predicted_return": 0.00012,
+      "predicted_price_pkr": 718.59,
+      "direction": "UP",
+      "prob_up": 0.435,
+      "interval_90_return": [
+        -0.02383,
+        0.02909
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    },
+    {
+      "symbol": "MCB",
+      "sector": "Banking",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 404.31,
+      "predicted_return": 0.00011,
+      "predicted_price_pkr": 404.35,
+      "direction": "UP",
+      "prob_up": 0.44,
+      "interval_90_return": [
+        -0.02384,
+        0.02909
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    },
+    {
+      "symbol": "OGDC",
+      "sector": "Oil & Gas Exploration",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 312.55,
+      "predicted_return": 0.00014,
+      "predicted_price_pkr": 312.6,
+      "direction": "UP",
+      "prob_up": 0.464,
+      "interval_90_return": [
+        -0.02381,
+        0.02912
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    },
+    {
+      "symbol": "PPL",
+      "sector": "Oil & Gas Exploration",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 223.35,
+      "predicted_return": 0.00018,
+      "predicted_price_pkr": 223.39,
+      "direction": "UP",
+      "prob_up": 0.418,
+      "interval_90_return": [
+        -0.02377,
+        0.02915
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    },
+    {
+      "symbol": "PSO",
+      "sector": "Oil Marketing",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 358.81,
+      "predicted_return": 0.00015,
+      "predicted_price_pkr": 358.86,
+      "direction": "UP",
+      "prob_up": 0.469,
+      "interval_90_return": [
+        -0.0238,
+        0.02913
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    },
+    {
+      "symbol": "SEARL",
+      "sector": "Pharmaceutical",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 79.69,
+      "predicted_return": 0.00031,
+      "predicted_price_pkr": 79.71,
+      "direction": "UP",
+      "prob_up": 0.475,
+      "interval_90_return": [
+        -0.02364,
+        0.02928
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    },
+    {
+      "symbol": "SYS",
+      "sector": "Technology",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 110.69,
+      "predicted_return": 5e-05,
+      "predicted_price_pkr": 110.7,
+      "direction": "UP",
+      "prob_up": 0.448,
+      "interval_90_return": [
+        -0.0239,
+        0.02903
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    },
+    {
+      "symbol": "UBL",
+      "sector": "Banking",
+      "as_of": "2026-11-20",
+      "last_close_pkr": 431.44,
+      "predicted_return": 0.00044,
+      "predicted_price_pkr": 431.63,
+      "direction": "UP",
+      "prob_up": 0.503,
+      "interval_90_return": [
+        -0.02351,
+        0.02942
+      ],
+      "status": "SUPPORTED",
+      "reasons": [
+        "All evidence checks passed"
+      ]
+    }
+  ],
+  "split_cutoffs": {
+    "train": [
+      "2008-03-10T00:00:00.000000000",
+      "2019-08-15T00:00:00.000000000"
+    ],
+    "validation": [
+      "2019-08-16T00:00:00.000000000",
+      "2022-04-26T00:00:00.000000000"
+    ],
+    "calibration": [
+      "2022-04-27T00:00:00.000000000",
+      "2023-03-20T00:00:00.000000000"
+    ],
+    "test": [
+      "2023-03-21T00:00:00.000000000",
+      "2026-11-20T00:00:00.000000000"
+    ]
+  },
+  "runtime_seconds": 2176.9,
+  "seed": 42,
+  "features": [
+    "ret_1",
+    "ret_2",
+    "ret_3",
+    "ret_5",
+    "ret_10",
+    "ret_20",
+    "ma_ratio_5_20",
+    "ma_ratio_10_50",
+    "dist_ma20",
+    "dist_ma50",
+    "rsi_14",
+    "vol_5",
+    "vol_20",
+    "range_pct",
+    "range_ma5",
+    "vol_chg_5",
+    "vol_ma_ratio",
+    "turnover_log",
+    "mom_10",
+    "mom_20",
+    "overnight_gap",
+    "close_pos_in_range",
+    "vol_regime"
+  ],
+  "seed_ensemble": {
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "seed_robustness": {
+      "Random Forest [seed-ensemble x3]": {
+        "seeds": [
+          42,
+          123,
+          456
+        ],
+        "per_seed_validation_mae": [
+          0.0132264177913434,
+          0.013237775195893774,
+          0.013226722534614242
+        ],
+        "mean_validation_mae": 0.013230305173950472,
+        "std_validation_mae": 5.283568111944922e-06
+      },
+      "XGBoost [seed-ensemble x3]": {
+        "seeds": [
+          42,
+          123,
+          456
+        ],
+        "per_seed_validation_mae": [
+          0.013264418811713115,
+          0.013271565700913632,
+          0.013254014891484103
+        ],
+        "mean_validation_mae": 0.013263333134703617,
+        "std_validation_mae": 7.206096901680848e-06
+      },
+      "LightGBM [seed-ensemble x3]": {
+        "seeds": [
+          42,
+          123,
+          456
+        ],
+        "per_seed_validation_mae": [
+          0.013390341048614798,
+          0.013396751503130475,
+          0.013386966746271682
+        ],
+        "mean_validation_mae": 0.013391353099338985,
+        "std_validation_mae": 4.058205818476145e-06
+      },
+      "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3]": {
+        "seeds": [
+          42,
+          123,
+          456
+        ],
+        "per_seed_validation_mae": [
+          0.013207872477036612,
+          0.013209493900679022,
+          0.013207157853215537
+        ],
+        "mean_validation_mae": 0.013208174743643724,
+        "std_validation_mae": 9.773444511343097e-07
+      },
+      "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5": {
+        "seeds": [
+          42,
+          123,
+          456
+        ],
+        "per_seed_validation_mae": [
+          0.013206838476439157,
+          0.01320755181872773,
+          0.013206456550507135
+        ],
+        "mean_validation_mae": 0.013206948948558006,
+        "std_validation_mae": 4.5391349068846523e-07,
+        "ensemble_validation_mae": 0.013206923905194156
+      }
+    }
+  },
+  "predictions_file": "predictions.csv"
+}

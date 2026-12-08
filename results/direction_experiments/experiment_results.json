@@ -1,0 +1,665 @@
+{
+  "stage": "3_direction_intervals_gate",
+  "smoke": false,
+  "cutoffs": {
+    "train": [
+      "2008-03-10T00:00:00.000000000",
+      "2019-08-15T00:00:00.000000000"
+    ],
+    "validation": [
+      "2019-08-16T00:00:00.000000000",
+      "2022-04-26T00:00:00.000000000"
+    ],
+    "calibration": [
+      "2022-04-27T00:00:00.000000000",
+      "2023-03-20T00:00:00.000000000"
+    ],
+    "test": [
+      "2023-03-21T00:00:00.000000000",
+      "2026-11-20T00:00:00.000000000"
+    ]
+  },
+  "notes": [
+    "Selection on validation only; test is diagnosis.",
+    "Three-class numbers are a different task from binary accuracy.",
+    "Gate backtest isolates the skill condition (see section D docstring)."
+  ],
+  "A_binary": {
+    "validation": {
+      "Random Forest": {
+        "threshold_search": {
+          "argmax_threshold": 0.438,
+          "argmax_balanced_accuracy": 0.5233670903167136,
+          "plateau_from": 0.376,
+          "plateau_to": 0.455,
+          "plateau_centre": 0.415,
+          "centre_balanced_accuracy": 0.5215043481664744
+        },
+        "majority_baseline_accuracy": 0.5268165061243906,
+        "at_0.5_raw": {
+          "threshold": 0.5,
+          "accuracy": 0.5300273516470448,
+          "balanced_accuracy": 0.5045441729349968,
+          "macro_f1": 0.3715221914963083,
+          "up_rate": 0.024616482340349626,
+          "brier": 0.2479957944335398
+        },
+        "at_0.5_calibrated": {
+          "threshold": 0.5,
+          "accuracy": 0.5325246759424426,
+          "balanced_accuracy": 0.5118268482898649,
+          "macro_f1": 0.43618439124657454,
+          "up_rate": 0.11344987513378522,
+          "brier": 0.24940585158706247
+        },
+        "at_tuned": {
+          "threshold": 0.415,
+          "accuracy": 0.5013675823522417,
+          "balanced_accuracy": 0.5215043481664744,
+          "macro_f1": 0.4328916848203897,
+          "up_rate": 0.8743013437983114,
+          "brier": 0.24940585158706247
+        },
+        "selective_0.65_validation": {
+          "coverage": 0.08609822808895232,
+          "accuracy": 0.638121546961326,
+          "n": 724
+        }
+      },
+      "Stacking": {
+        "threshold_search": {
+          "argmax_threshold": 0.458,
+          "argmax_balanced_accuracy": 0.5263664146475543,
+          "plateau_from": 0.432,
+          "plateau_to": 0.458,
+          "plateau_centre": 0.445,
+          "centre_balanced_accuracy": 0.5260406070924271
+        },
+        "majority_baseline_accuracy": 0.5268165061243906,
+        "at_0.5_raw": {
+          "threshold": 0.5,
+          "accuracy": 0.5362112022832679,
+          "balanced_accuracy": 0.5130869627621764,
+          "macro_f1": 0.4126408403986959,
+          "up_rate": 0.06814127720299679,
+          "brier": 0.2480034500945242
+        },
+        "at_0.5_calibrated": {
+          "threshold": 0.5,
+          "accuracy": 0.5324057557378998,
+          "balanced_accuracy": 0.513274714826201,
+          "macro_f1": 0.45141638096148257,
+          "up_rate": 0.14258532524675943,
+          "brier": 0.2487708786937707
+        },
+        "at_tuned": {
+          "threshold": 0.445,
+          "accuracy": 0.5391842073968367,
+          "balanced_accuracy": 0.5260406070924271,
+          "macro_f1": 0.5019923972126934,
+          "up_rate": 0.2535378760851469,
+          "brier": 0.2487708786937707
+        },
+        "selective_0.65_validation": {
+          "coverage": 0.08395766440718277,
+          "accuracy": 0.6558073654390935,
+          "n": 706
+        }
+      }
+    },
+    "test": {
+      "Random Forest": {
+        "at_tuned_threshold_from_validation": {
+          "threshold": 0.415,
+          "accuracy": 0.4967093561010317,
+          "balanced_accuracy": 0.5146532367265879,
+          "macro_f1": 0.4576074170697366,
+          "up_rate": 0.7984702952685877,
+          "brier": 0.24968794046396825
+        },
+        "selective_0.65_test": {
+          "coverage": 0.04188900747065102,
+          "accuracy": 0.6284501061571125,
+          "n": 471
+        }
+      },
+      "Stacking": {
+        "at_tuned_threshold_from_validation": {
+          "threshold": 0.445,
+          "accuracy": 0.5455353966559943,
+          "balanced_accuracy": 0.5303280712113031,
+          "macro_f1": 0.5052089226846509,
+          "up_rate": 0.2444859480611882,
+          "brier": 0.24942206735518263
+        },
+        "selective_0.65_test": {
+          "coverage": 0.07248310209889719,
+          "accuracy": 0.6073619631901841,
+          "n": 815
+        }
+      }
+    },
+    "validation_best_family": "Stacking"
+  },
+  "B_three_class": {
+    "validation": {
+      "0.0025": {
+        "accuracy": 0.4301343798311333,
+        "balanced_accuracy": 0.3826335591823387,
+        "macro_f1": 0.34554333362004663,
+        "per_class_recall": {
+          "DOWN": 0.8257016248153619,
+          "SIDEWAYS": 0.15375302663438256,
+          "UP": 0.16844602609727166
+        },
+        "actual_class_shares": {
+          "DOWN": 0.4025448923772149,
+          "SIDEWAYS": 0.196456177904626,
+          "UP": 0.4009989297181591
+        },
+        "predicted_class_shares": {
+          "DOWN": 0.7934356047092401,
+          "SIDEWAYS": 0.06326554881674397,
+          "UP": 0.14329884647401595
+        },
+        "majority_baseline_accuracy": 0.4025448923772149
+      },
+      "0.005": {
+        "accuracy": 0.4000475680818171,
+        "balanced_accuracy": 0.3993537524060526,
+        "macro_f1": 0.374410243327536,
+        "per_class_recall": {
+          "DOWN": 0.407181328545781,
+          "SIDEWAYS": 0.6279646017699115,
+          "UP": 0.16291532690246516
+        },
+        "actual_class_shares": {
+          "DOWN": 0.3311927696515638,
+          "SIDEWAYS": 0.3359495778332739,
+          "UP": 0.3328576525151623
+        },
+        "predicted_class_shares": {
+          "DOWN": 0.3624687834463075,
+          "SIDEWAYS": 0.5090973956475205,
+          "UP": 0.12843382090617195
+        },
+        "majority_baseline_accuracy": 0.3359495778332739
+      },
+      "0.0075": {
+        "accuracy": 0.4812700677845166,
+        "balanced_accuracy": 0.38793335476288476,
+        "macro_f1": 0.34597398184643563,
+        "per_class_recall": {
+          "DOWN": 0.15456570155902005,
+          "SIDEWAYS": 0.8986945169712793,
+          "UP": 0.11053984575835475
+        },
+        "actual_class_shares": {
+          "DOWN": 0.2669758591984778,
+          "SIDEWAYS": 0.45546438339873946,
+          "UP": 0.2775597574027827
+        },
+        "predicted_class_shares": {
+          "DOWN": 0.10334165774765132,
+          "SIDEWAYS": 0.8261386609584969,
+          "UP": 0.07051968129385182
+        },
+        "majority_baseline_accuracy": 0.45546438339873946
+      },
+      "0.01": {
+        "accuracy": 0.5670115352598406,
+        "balanced_accuracy": 0.367109660723323,
+        "macro_f1": 0.3184873176930281,
+        "per_class_recall": {
+          "DOWN": 0.056519306099608285,
+          "SIDEWAYS": 0.9663883536715907,
+          "UP": 0.07842132239876987
+        },
+        "actual_class_shares": {
+          "DOWN": 0.2125104055178975,
+          "SIDEWAYS": 0.5554762754191938,
+          "UP": 0.23201331906290878
+        },
+        "predicted_class_shares": {
+          "DOWN": 0.028540849090260435,
+          "SIDEWAYS": 0.9312641217742894,
+          "UP": 0.04019502913545011
+        },
+        "majority_baseline_accuracy": 0.5554762754191938
+      }
+    },
+    "test": {
+      "0.005": {
+        "accuracy": 0.40866239772323015,
+        "balanced_accuracy": 0.41059395073892596,
+        "macro_f1": 0.393806317533802,
+        "per_class_recall": {
+          "DOWN": 0.45629786110377607,
+          "SIDEWAYS": 0.568423927888555,
+          "UP": 0.20706006322444678
+        },
+        "actual_class_shares": {
+          "DOWN": 0.33680184987548917,
+          "SIDEWAYS": 0.32559587335467804,
+          "UP": 0.3376022767698328
+        },
+        "predicted_class_shares": {
+          "DOWN": 0.39398790466026323,
+          "SIDEWAYS": 0.44361437210956955,
+          "UP": 0.1623977232301672
+        }
+      }
+    },
+    "validation_best_tau": 0.005
+  },
+  "C_intervals": {
+    "forward_fit_train_resid_validation_eval_calibration": {
+      "rolling_last150": {
+        "coverage": 0.8568872987477638,
+        "mean_width": 0.04433060772588188
+      },
+      "rolling_all": {
+        "coverage": 0.924865831842576,
+        "mean_width": 0.06262614136463411
+      },
+      "split_conformal": {
+        "coverage": 0.9252236135957066,
+        "mean_width": 0.06239913447099133
+      }
+    },
+    "final_fit_dev_resid_calibration_eval_test": {
+      "rolling_last150": {
+        "coverage": 0.8517431519032372,
+        "mean_width": 0.052937147478384204
+      },
+      "rolling_all": {
+        "coverage": 0.8588580576307364,
+        "mean_width": 0.05396603587214418
+      },
+      "split_conformal": {
+        "coverage": 0.8577908217716115,
+        "mean_width": 0.05378324126633182
+      }
+    }
+  },
+  "D_gate_backtest": {
+    "winner_model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.5",
+    "history_rows_start": 8409,
+    "months": [
+      {
+        "month": "2023-03",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00021244386989049957,
+        "n": 108,
+        "realised_skill": -0.009225302242083622,
+        "direction_accuracy": 0.6111111111111112
+      },
+      {
+        "month": "2023-04",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00013361797317412716,
+        "n": 239,
+        "realised_skill": -0.007544560133990519,
+        "direction_accuracy": 0.5857740585774058
+      },
+      {
+        "month": "2023-05",
+        "label": "SUPPORTED",
+        "trailing_skill": 2.898741527190829e-05,
+        "n": 276,
+        "realised_skill": -0.0017290263767419933,
+        "direction_accuracy": 0.5688405797101449
+      },
+      {
+        "month": "2023-06",
+        "label": "CAUTIOUS",
+        "trailing_skill": -1.6383782793560897e-05,
+        "n": 264,
+        "realised_skill": -0.005287899972817645,
+        "direction_accuracy": 0.5833333333333334
+      },
+      {
+        "month": "2023-07",
+        "label": "CAUTIOUS",
+        "trailing_skill": -0.00016474062959459523,
+        "n": 252,
+        "realised_skill": -0.0021149417075725374,
+        "direction_accuracy": 0.4880952380952381
+      },
+      {
+        "month": "2023-08",
+        "label": "CAUTIOUS",
+        "trailing_skill": -0.0002123136228131539,
+        "n": 276,
+        "realised_skill": -0.004524146352282266,
+        "direction_accuracy": 0.6014492753623188
+      },
+      {
+        "month": "2023-09",
+        "label": "CAUTIOUS",
+        "trailing_skill": -0.0003472375366735392,
+        "n": 252,
+        "realised_skill": -0.0027172940758626307,
+        "direction_accuracy": 0.5793650793650794
+      },
+      {
+        "month": "2023-10",
+        "label": "CAUTIOUS",
+        "trailing_skill": -0.0003837860964575057,
+        "n": 264,
+        "realised_skill": 0.007385815366497739,
+        "direction_accuracy": 0.4583333333333333
+      },
+      {
+        "month": "2023-11",
+        "label": "CAUTIOUS",
+        "trailing_skill": -0.00020021857525343023,
+        "n": 264,
+        "realised_skill": 0.005188620092477447,
+        "direction_accuracy": 0.4166666666666667
+      },
+      {
+        "month": "2023-12",
+        "label": "CAUTIOUS",
+        "trailing_skill": -4.629265761213475e-05,
+        "n": 252,
+        "realised_skill": 0.0020650374711265185,
+        "direction_accuracy": 0.5079365079365079
+      },
+      {
+        "month": "2024-01",
+        "label": "SUPPORTED",
+        "trailing_skill": 3.646140612623139e-05,
+        "n": 276,
+        "realised_skill": -0.00042051030004008894,
+        "direction_accuracy": 0.5833333333333334
+      },
+      {
+        "month": "2024-02",
+        "label": "SUPPORTED",
+        "trailing_skill": 2.5351087789782234e-05,
+        "n": 240,
+        "realised_skill": 0.0029120015882493355,
+        "direction_accuracy": 0.49166666666666664
+      },
+      {
+        "month": "2024-03",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00011277826460442952,
+        "n": 240,
+        "realised_skill": 0.00039428642117800283,
+        "direction_accuracy": 0.55
+      },
+      {
+        "month": "2024-04",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00011764815360204572,
+        "n": 216,
+        "realised_skill": 0.0039054412471642985,
+        "direction_accuracy": 0.47685185185185186
+      },
+      {
+        "month": "2024-05",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00019083516101192632,
+        "n": 264,
+        "realised_skill": 0.0016633353142970764,
+        "direction_accuracy": 0.5151515151515151
+      },
+      {
+        "month": "2024-06",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.0002179068989481836,
+        "n": 204,
+        "realised_skill": 0.0024867672085019388,
+        "direction_accuracy": 0.5833333333333334
+      },
+      {
+        "month": "2024-07",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00026212023911820204,
+        "n": 276,
+        "realised_skill": -0.00201134653684254,
+        "direction_accuracy": 0.5869565217391305
+      },
+      {
+        "month": "2024-08",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00021681120966277057,
+        "n": 252,
+        "realised_skill": -0.0006618164804905735,
+        "direction_accuracy": 0.5317460317460317
+      },
+      {
+        "month": "2024-09",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00020276795721507757,
+        "n": 252,
+        "realised_skill": 0.00023646091499585076,
+        "direction_accuracy": 0.48412698412698413
+      },
+      {
+        "month": "2024-10",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00020379495442379714,
+        "n": 276,
+        "realised_skill": 0.003222283428941486,
+        "direction_accuracy": 0.4528985507246377
+      },
+      {
+        "month": "2024-11",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.0002868319017669263,
+        "n": 252,
+        "realised_skill": 0.0012412548344330476,
+        "direction_accuracy": 0.4603174603174603
+      },
+      {
+        "month": "2024-12",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00031340735894203053,
+        "n": 252,
+        "realised_skill": 0.00018098547149481004,
+        "direction_accuracy": 0.4880952380952381
+      },
+      {
+        "month": "2025-01",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00030849707491820144,
+        "n": 276,
+        "realised_skill": 0.0011907036841686258,
+        "direction_accuracy": 0.5507246376811594
+      },
+      {
+        "month": "2025-02",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.0003294879897189906,
+        "n": 228,
+        "realised_skill": 0.0010215856296300618,
+        "direction_accuracy": 0.6008771929824561
+      },
+      {
+        "month": "2025-03",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00035071448467893784,
+        "n": 252,
+        "realised_skill": -0.0007061938416517144,
+        "direction_accuracy": 0.4880952380952381
+      },
+      {
+        "month": "2025-04",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00033482499861658965,
+        "n": 240,
+        "realised_skill": 0.0002603953738269382,
+        "direction_accuracy": 0.6041666666666666
+      },
+      {
+        "month": "2025-05",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00033111236186367243,
+        "n": 253,
+        "realised_skill": -0.0056513075411204206,
+        "direction_accuracy": 0.5968379446640316
+      },
+      {
+        "month": "2025-06",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00014571884178993244,
+        "n": 252,
+        "realised_skill": -0.0003409252067390067,
+        "direction_accuracy": 0.5357142857142857
+      },
+      {
+        "month": "2025-07",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00013098424516400087,
+        "n": 276,
+        "realised_skill": 0.004091440793720147,
+        "direction_accuracy": 0.4927536231884058
+      },
+      {
+        "month": "2025-08",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00019985900646690702,
+        "n": 240,
+        "realised_skill": 0.0014568530730902918,
+        "direction_accuracy": 0.5583333333333333
+      },
+      {
+        "month": "2025-09",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.0002167460730262416,
+        "n": 264,
+        "realised_skill": 0.0020691537279196037,
+        "direction_accuracy": 0.45454545454545453
+      },
+      {
+        "month": "2025-10",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.0002402557772563929,
+        "n": 276,
+        "realised_skill": -0.00283181867415494,
+        "direction_accuracy": 0.5797101449275363
+      },
+      {
+        "month": "2025-11",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00018324577427675237,
+        "n": 240,
+        "realised_skill": 0.00342389191653103,
+        "direction_accuracy": 0.49583333333333335
+      },
+      {
+        "month": "2025-12",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.000220245893226112,
+        "n": 264,
+        "realised_skill": 0.0036514153745940137,
+        "direction_accuracy": 0.49242424242424243
+      },
+      {
+        "month": "2026-01",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.0002553665689498663,
+        "n": 264,
+        "realised_skill": 0.0011066565409204587,
+        "direction_accuracy": 0.5378787878787878
+      },
+      {
+        "month": "2026-02",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.00026868301504789915,
+        "n": 228,
+        "realised_skill": -0.004384269580068212,
+        "direction_accuracy": 0.6008771929824561
+      },
+      {
+        "month": "2026-03",
+        "label": "SUPPORTED",
+        "trailing_skill": 0.000173950687250235,
+        "n": 264,
+        "realised_skill": -0.003193280116207342,
+        "direction_accuracy": 0.5492424242424242
+      },
+      {
+        "month": "2026-04",
+        "label": "SUPPORTED",
+        "trailing_skill": 8.533614304473414e-05,
+        "n": 264,
+        "realised_skill": -0.0009958937288327974,
+        "direction_accuracy": 0.5303030303030303
+      },
+      {
+        "month": "2026-05",
+        "label": "SUPPORTED",
+        "trailing_skill": 6.418839778521424e-05,
+        "n": 240,
+        "realised_skill": -0.003608156927837225,
+        "direction_accuracy": 0.6375
+      },
+      {
+        "month": "2026-06",
+        "label": "SUPPORTED",
+        "trailing_skill": 2.128264392842194e-05,
+        "n": 264,
+        "realised_skill": -0.003046894975096359,
+        "direction_accuracy": 0.553030303030303
+      },
+      {
+        "month": "2026-07",
+        "label": "CAUTIOUS",
+        "trailing_skill": -5.137474961225408e-06,
+        "n": 276,
+        "realised_skill": -0.0015241885602650385,
+        "direction_accuracy": 0.5797101449275363
+      },
+      {
+        "month": "2026-08",
+        "label": "CAUTIOUS",
+        "trailing_skill": -2.390016043141152e-05,
+        "n": 252,
+        "realised_skill": -0.00430487270842872,
+        "direction_accuracy": 0.5833333333333334
+      },
+      {
+        "month": "2026-09",
+        "label": "CAUTIOUS",
+        "trailing_skill": -5.986256861234551e-05,
+        "n": 264,
+        "realised_skill": -0.003752039501233817,
+        "direction_accuracy": 0.553030303030303
+      },
+      {
+        "month": "2026-10",
+        "label": "CAUTIOUS",
+        "trailing_skill": -9.090495074803862e-05,
+        "n": 264,
+        "realised_skill": -0.002409063092411401,
+        "direction_accuracy": 0.6136363636363636
+      },
+      {
+        "month": "2026-11",
+        "label": "CAUTIOUS",
+        "trailing_skill": -0.00010968085159523966,
+        "n": 156,
+        "realised_skill": 0.002863031599376731,
+        "direction_accuracy": 0.5
+      }
+    ],
+    "by_label": {
+      "SUPPORTED": {
+        "months": 33,
+        "mean_realised_skill": -0.00035867848843152534,
+        "mean_direction_accuracy": 0.5402742749235755
+      },
+      "CAUTIOUS": {
+        "months": 12,
+        "mean_realised_skill": -0.0007609951201163015,
+        "mean_direction_accuracy": 0.5387407982516678
+      }
+    },
+    "note": "Skill condition only; freshness/history satisfied throughout; volatility/width conditions are not in the filed predictions."
+  },
+  "runtime_seconds": 4206.7
+}

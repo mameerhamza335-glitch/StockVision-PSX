@@ -1,0 +1,41 @@
+[data] base rows=52888 enriched rows=52180 (beta/vol warm-up dropped)
+[A_base] Ridge          valMAE=0.01304 skill=-1.15% | testMAE=0.01618 skill=-2.92% balAcc=48.9%
+[A_base] RandomForest   valMAE=0.01293 skill=-0.34% | testMAE=0.01586 skill=-0.91% balAcc=52.1%
+[A_base] XGBoost        valMAE=0.01299 skill=-0.75% | testMAE=0.01618 skill=-2.96% balAcc=51.9%
+[A_base] LightGBM       valMAE=0.01310 skill=-1.61% | testMAE=0.01605 skill=-2.08% balAcc=52.9%
+[B_+market_trend] Ridge          valMAE=0.01311 skill=-1.68% | testMAE=0.01613 skill=-2.64% balAcc=50.8%
+[B_+market_trend] RandomForest   valMAE=0.01316 skill=-2.12% | testMAE=0.01590 skill=-1.17% balAcc=53.1%
+[B_+market_trend] XGBoost        valMAE=0.01321 skill=-2.46% | testMAE=0.01605 skill=-2.09% balAcc=53.0%
+[B_+market_trend] LightGBM       valMAE=0.01324 skill=-2.73% | testMAE=0.01604 skill=-2.02% balAcc=53.8%
+Traceback (most recent call last):
+  File "/home/hatch/workspace/stockvision-ai/scripts/run_market_sentiment_experiment.py", line 40, in <module>
+    m = Cls(42).fit(tr[feats], tr["target_return"], tr["target_up"])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/src/stockvision/models/forecasters.py", line 30, in fit
+    self._reg = self._make_reg(); self._reg.fit(X, y_ret)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 645, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py", line 1253, in fit
+    X, y = validate_data(
+           ^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py", line 3058, in validate_data
+    X, y = check_X_y(X, y, **check_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py", line 1330, in check_X_y
+    X = check_array(
+        ^^^^^^^^^^^^
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py", line 1090, in check_array
+    _assert_all_finite(
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py", line 137, in _assert_all_finite
+    _assert_all_finite_element_wise(
+  File "/home/hatch/workspace/stockvision-ai/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py", line 186, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input X contains NaN.
+Ridge does not accept missing values encoded as NaN natively. For supervised learning, you might want to consider sklearn.ensemble.HistGradientBoostingClassifier and Regressor which accept missing values encoded as NaNs natively. Alternatively, it is possible to preprocess the data, for instance by using an imputer transformer in a pipeline or drop samples with missing values. See https://scikit-learn.org/stable/modules/impute.html You can find a list of all estimators that handle NaN values at the following page: https://scikit-learn.org/stable/modules/impute.html#estimators-that-handle-nan-values

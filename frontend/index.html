@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StockVision PSX v2 — Market Sentiment, Index &amp; Technical Signals</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="syncOverlay" class="sync-overlay">
+  <div class="sync-box">
+    <div class="spinner" aria-hidden="true"></div>
+    <h3 id="syncTitle" style="margin:0 0 6px;">Syncing PSX Market Data…</h3>
+    <p id="syncSub" class="muted" style="margin:0;">Updating prices, sentiment, candlestick patterns, and forecasts.</p>
+  </div>
+</div>
+
+<!-- Last 7 Days Prediction vs Actual Slide-Over Drawer -->
+<div id="historyDrawerBackdrop" class="drawer-backdrop hidden" aria-hidden="true">
+  <aside class="drawer" aria-label="Last 7 Days Prediction History">
+    <div class="drawer-header">
+      <div>
+        <h2 style="margin:0;font-size:16px;">Prediction vs Actual History</h2>
+        <p class="muted" style="margin:2px 0 0;">Out-of-sample hit rate, predicted vs actual levels</p>
+      </div>
+      <button id="closeHistoryBtn" class="icon-btn" type="button">✕ Close</button>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap;">
+      <div class="btn-group" id="histTabs">
+        <button class="seg-btn active" data-tab="stocks">Stocks 7D</button>
+        <button class="seg-btn" data-tab="index">Index History</button>
+      </div>
+      <div class="btn-group" id="histConfFilter">
+        <button class="seg-btn active" data-conf="all">All Stocks</button>
+        <button class="seg-btn" data-conf="top50">Top 50% High-Conf</button>
+      </div>
+    </div>
+    <div id="historySummaryBox" style="margin-bottom:14px;"></div>
+    <div id="historyDaysList"></div>
+  </aside>
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-mark">SV</div>
+      <div>
+        <h1>StockVision PSX</h1>
+        <p id="topAsOf">KSE-100 · KSE-50 · KSE-30 &amp; Index Intelligence</p>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <button id="openHistoryBtn" class="icon-btn" type="button" title="View last 7 days prediction vs actual outcomes">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span>7D History</span>
+        <span id="histHitBadge" class="pill pill-navy num">—</span>
+      </button>
+      <button id="syncNowBtn" class="icon-btn primary" type="button">↻ Sync</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- TOP 3 PLATFORM CARDS -->
+  <section class="summary-grid">
+    <div class="card">
+      <div class="card-label">
+        <span>PSX Market Sentiment</span>
+        <span id="sentAsOf" class="num">—</span>
+      </div>
+      <div class="big-stat num" id="sentScore">—</div>
+      <div class="muted" id="sentDrivers">Loading live breadth, trend &amp; news sentiment…</div>
+    </div>
+
+    <div class="card">
+      <div class="card-label">
+        <span>Index Outlook</span>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <div class="btn-group" id="idxSwitcher" style="padding:2px;">
+            <button class="seg-btn active" data-idx="KSE-100" style="padding:2px 7px;font-size:11px;">KSE-100</button>
+            <button class="seg-btn" data-idx="KSE-50" style="padding:2px 7px;font-size:11px;">KSE-50</button>
+            <button class="seg-btn" data-idx="KSE-30" style="padding:2px 7px;font-size:11px;">KSE-30</button>
+          </div>
+          <button id="openIdxHistBtn" class="seg-btn" type="button" style="padding:2px 7px;font-size:11px;border:1px solid var(--border);border-radius:6px;" title="View Index Prediction vs Actual History">History</button>
+        </div>
+      </div>
+      <div class="big-stat num" id="idxLevel">—</div>
+      <div class="muted" id="idxForecastLine">Loading 20d &amp; 60d index outlook…</div>
+    </div>
+
+    <div class="card">
+      <div class="card-label">
+        <span>Active Market Coverage</span>
+        <span class="pill pill-navy">Verified</span>
+      </div>
+      <div class="big-stat num" id="uniWinner">—</div>
+      <div class="muted" id="uniCompare">Comparing KSE-30, KSE-50 &amp; KSE-100 accuracy…</div>
+    </div>
+  </section>
+
+  <!-- MAIN WORKSPACE: CHART + WATCHLIST -->
+  <section class="workspace">
+    <div class="card">
+      <div class="chart-toolbar">
+        <div>
+          <h2 id="chartTitle" style="margin:0;font-size:18px;">Select a Stock</h2>
+          <div id="chartSub" class="muted">Hover over any candle for OHLC &amp; candlestick pattern details</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <div class="btn-group" id="tfButtons">
+            <button class="seg-btn" data-tf="30">30D</button>
+            <button class="seg-btn active" data-tf="90">90D</button>
+            <button class="seg-btn" data-tf="180">180D</button>
+            <button class="seg-btn" data-tf="365">1Y</button>
+          </div>
+          <div class="btn-group">
+            <button class="seg-btn active" id="toggleMA">MA 20/50</button>
+            <button class="seg-btn active" id="togglePat">Patterns</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas id="taChart" width="900" height="370"></canvas>
+        <div id="chartTooltip" class="chart-tooltip hidden"></div>
+      </div>
+
+      <div id="patternStrip" class="pattern-strip"></div>
+
+      <div class="signal-grid" id="stockSignals">
+        <div class="sig-box" id="sig1">Loading 1-day signal…</div>
+        <div class="sig-box" id="sig40">Loading 40-day signal…</div>
+        <div class="sig-box" id="sig60">Loading 60-day signal…</div>
+        <div class="sig-box" id="sigNews">Loading sentiment context…</div>
+      </div>
+    </div>
+
+    <!-- WATCHLIST SIDEBAR -->
+    <aside class="card" style="padding:14px;">
+      <div class="watchlist-controls">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong style="font-size:14px;">PSX Stocks (<span id="wlCount">0</span>)</strong>
+          <div class="btn-group" id="uniFilter">
+            <button class="seg-btn active" data-u="ALL">All</button>
+            <button class="seg-btn" data-u="KSE-30">KSE-30</button>
+            <button class="seg-btn" data-u="KSE-50">KSE-50</button>
+          </div>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <input id="stockSearch" class="search-input" type="search" placeholder="Search symbol or sector…" style="flex:1;">
+          <select id="stockSort" class="search-input" style="width:128px;padding:7px 8px;">
+            <option value="confidence">Confidence ↓</option>
+            <option value="name">Name A–Z</option>
+            <option value="change">Day % ↓</option>
+            <option value="price">Price ↓</option>
+          </select>
+        </div>
+      </div>
+      <div class="watchlist-scroll" id="watchlistContainer"></div>
+    </aside>
+  </section>
+</main>
+
+<footer>
+  <span>StockVision PSX · Analytical decision-support only, not financial advice.</span>
+  <span>Data: PSX Market Prices &amp; Corporate Announcements · Independently Verified Out-of-Sample.</span>
+</footer>
+
+<script src="config.js"></script>
+<script src="js/patterns.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

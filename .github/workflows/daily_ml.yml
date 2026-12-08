@@ -1,0 +1,45 @@
+name: Daily PSX Market Close & Self-Learning
+
+on:
+  schedule:
+    # Mon-Fri 11:15 UTC = 4:15 PM PKT (after PSX closes at 3:30 PM PKT)
+    - cron: '15 11 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-ml-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install ML dependencies
+        run: |
+          pip install --upgrade pip
+          pip install numpy pandas scikit-learn lightgbm torch yfinance
+
+      - name: Run sequential daily update & self-learning + rebuild V3 platform
+        run: |
+          python -u scripts/daily_update_and_learn.py
+          python -u scripts/build_v2_platform.py
+
+      - name: Commit and push updated forecasts & learning log
+        run: |
+          git config user.name "StockVision Bot"
+          git config user.email "stockvision-bot@users.noreply.github.com"
+          git add data/raw/psx_panel.csv data/raw/kse100_panel.csv results/v2_platform_data.json results/dual_horizon_dashboard.json results/daily_learning_log.csv results/daily_learning_summary.json results/pending_predictions.csv
+          if git diff --staged --quiet; then
+            echo "No new market data changes to commit."
+          else
+            git commit -m "chore: daily PSX close update & self-learning [skip ci]"
+            git push
+          fi

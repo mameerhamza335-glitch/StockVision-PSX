@@ -1,0 +1,13 @@
+{
+  "name": "stockvision-psx-mobile",
+  "version": "1.0.0",
+  "description": "StockVision PSX Dual-Horizon Decision Support Android App",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

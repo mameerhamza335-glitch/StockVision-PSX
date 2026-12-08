@@ -1,0 +1,8 @@
+[Part1] {'test_rows': 11244, 'naive_forecast_price_R2': 0.9902, 'naive_forecast_MAPE_%': 1.674, 'interpretation': "A forecast with ZERO model and ZERO skill already achieves this R2/MAPE. Claims of '98% R2' (Polynomial Regression repo) or '95% price proximity / MAPE 4.94%' (cement LSTM repo) are therefore consistent with no predictive skill at all."}
+[Part2] HBL rows 2010-2023 (KSE-100 substitute, disclosed): 3571
+[Part2] usable rows after indicators: 3533
+[Part2] P_proper_chronological_lagged_scalerTrainOnly: {'SVM_RBF': {'acc_%': 42.43, 'bal_acc_%': 48.6}, 'RandomForest': {'acc_%': 44.84, 'bal_acc_%': 50.74}, 'ANN_MLP': {'acc_%': 42.86, 'bal_acc_%': 50.0}}
+[Part2] L1_scalerFitOnFullData: {'SVM_RBF': {'acc_%': 47.81, 'bal_acc_%': 47.4}, 'RandomForest': {'acc_%': 44.84, 'bal_acc_%': 50.74}, 'ANN_MLP': {'acc_%': 42.86, 'bal_acc_%': 50.0}}
+[Part2] L2_randomShuffledSplit: {'SVM_RBF': {'acc_%': 52.62, 'bal_acc_%': 50.16}, 'RandomForest': {'acc_%': 52.05, 'bal_acc_%': 51.18}, 'ANN_MLP': {'acc_%': 52.19, 'bal_acc_%': 49.73}}
+[Part2] L3_sameDay_noLag: {'SVM_RBF': {'acc_%': 78.5, 'bal_acc_%': 81.06}, 'RandomForest': {'acc_%': 100.0, 'bal_acc_%': 100.0}, 'ANN_MLP': {'acc_%': 81.61, 'bal_acc_%': 78.7}}
+[done] results/claims_audit_results.json

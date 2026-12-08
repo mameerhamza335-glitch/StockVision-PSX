@@ -1,0 +1,310 @@
+[A rf/d6] val MAE=0.013230 kw={'max_depth': 6}
+[chunk 3] a_rf_d6 done in 158s
+[A rf/d15] val MAE=0.013244 kw={'max_depth': 15}
+[chunk 4] a_rf_d15 done in 297s
+[A rf/dnone] val MAE=0.013337 kw={'max_depth': None}
+[chunk 5] a_rf_dnone done in 501s
+[A rf/leaf5] val MAE=0.013237 kw={'min_samples_leaf': 5}
+[chunk 6] a_rf_leaf5 done in 224s
+[A rf/leaf20] val MAE=0.013227 kw={'min_samples_leaf': 20}
+[chunk 7] a_rf_leaf20 done in 222s
+[A rf/leaf40] val MAE=0.013230 kw={'min_samples_leaf': 40}
+[chunk 8] a_rf_leaf40 done in 219s
+[A rf/mf05] val MAE=0.013226 kw={'max_features': 0.5}
+[chunk 9] a_rf_mf05 done in 127s
+[A rf/n800] val MAE=0.013234 kw={'n_estimators': 800}
+[chunk 10] a_rf_n800 done in 411s
+[A xgb/base] val MAE=0.013263 kw={}
+[chunk 11] a_xgb_base done in 5s
+[A xgb/d2] val MAE=0.013282 kw={'max_depth': 2}
+[chunk 12] a_xgb_d2 done in 4s
+[A xgb/d4] val MAE=0.013306 kw={'max_depth': 4}
+[chunk 13] a_xgb_d4 done in 4s
+[A xgb/d5] val MAE=0.013341 kw={'max_depth': 5}
+[chunk 14] a_xgb_d5 done in 5s
+[A xgb/lr05] val MAE=0.013301 kw={'learning_rate': 0.05}
+[chunk 15] a_xgb_lr05 done in 4s
+[A xgb/lr02n800] val MAE=0.013263 kw={'learning_rate': 0.02, 'n_estimators': 800}
+[chunk 16] a_xgb_lr02n800 done in 6s
+[A xgb/lam1] val MAE=0.013272 kw={'reg_lambda': 1.0}
+[chunk 17] a_xgb_lam1 done in 4s
+[A xgb/lam10] val MAE=0.013271 kw={'reg_lambda': 10.0}
+[chunk 18] a_xgb_lam10 done in 4s
+[A xgb/lam20] val MAE=0.013266 kw={'reg_lambda': 20.0}
+[chunk 19] a_xgb_lam20 done in 4s
+[A xgb/sub1] val MAE=0.013267 kw={'subsample': 1.0}
+[chunk 20] a_xgb_sub1 done in 4s
+[A xgb/col1] val MAE=0.013253 kw={'colsample_bytree': 1.0}
+[chunk 21] a_xgb_col1 done in 4s
+[A xgb/mcw5] val MAE=0.013268 kw={'min_child_weight': 5.0}
+[chunk 22] a_xgb_mcw5 done in 4s
+[A lgbm/base] val MAE=0.013370 kw={}
+[chunk 23] a_lgbm_base done in 6s
+[A lgbm/leaves15] val MAE=0.013304 kw={'num_leaves': 15}
+[chunk 24] a_lgbm_leaves15 done in 6s
+[A lgbm/leaves63] val MAE=0.013445 kw={'num_leaves': 63}
+[chunk 25] a_lgbm_leaves63 done in 8s
+[A lgbm/lr05] val MAE=0.013481 kw={'learning_rate': 0.05}
+[chunk 26] a_lgbm_lr05 done in 6s
+[A lgbm/lr02n800] val MAE=0.013372 kw={'learning_rate': 0.02, 'n_estimators': 800}
+[chunk 27] a_lgbm_lr02n800 done in 8s
+[A lgbm/lam1] val MAE=0.013367 kw={'reg_lambda': 1.0}
+[chunk 28] a_lgbm_lam1 done in 6s
+[A lgbm/lam10] val MAE=0.013348 kw={'reg_lambda': 10.0}
+[chunk 29] a_lgbm_lam10 done in 6s
+[A lgbm/lam20] val MAE=0.013375 kw={'reg_lambda': 20.0}
+[chunk 30] a_lgbm_lam20 done in 7s
+[A lgbm/mcs40] val MAE=0.013385 kw={'min_child_samples': 40}
+[chunk 31] a_lgbm_mcs40 done in 7s
+[B rf/best seed=42] fitted (cfg=mf05)
+[chunk 32] b_rf_best_42 done in 127s
+[B rf/best seed=123] fitted (cfg=mf05)
+[chunk 33] b_rf_best_123 done in 129s
+[B rf/best seed=456] fitted (cfg=mf05)
+[chunk 34] b_rf_best_456 done in 127s
+[B rf/best] seed-ensemble val MAE=0.013224 (cfg=mf05)
+[chunk 35] score_b_rf_best done in 0s
+[B rf/base seed=42] fitted (cfg=base)
+[chunk 36] b_rf_base_42 done in 221s
+[B rf/base seed=123] fitted (cfg=base)
+[chunk 37] b_rf_base_123 done in 220s
+[B rf/base seed=456] fitted (cfg=base)
+[chunk 38] b_rf_base_456 done in 220s
+[B rf/base] seed-ensemble val MAE=0.013230 (cfg=base)
+[chunk 39] score_b_rf_base done in 0s
+[B xgb/best seed=42] fitted (cfg=col1)
+[chunk 40] b_xgb_best_42 done in 4s
+[B xgb/best seed=123] fitted (cfg=col1)
+[chunk 41] b_xgb_best_123 done in 4s
+[B xgb/best seed=456] fitted (cfg=col1)
+[chunk 42] b_xgb_best_456 done in 4s
+[B xgb/best] seed-ensemble val MAE=0.013256 (cfg=col1)
+[chunk 43] score_b_xgb_best done in 0s
+[B xgb/base seed=42] fitted (cfg=base)
+[chunk 44] b_xgb_base_42 done in 4s
+[B xgb/base seed=123] fitted (cfg=base)
+[chunk 45] b_xgb_base_123 done in 4s
+[B xgb/base seed=456] fitted (cfg=base)
+[chunk 46] b_xgb_base_456 done in 4s
+[B xgb/base] seed-ensemble val MAE=0.013262 (cfg=base)
+[chunk 47] score_b_xgb_base done in 0s
+[B lgbm/best seed=42] fitted (cfg=leaves15)
+[chunk 48] b_lgbm_best_42 done in 6s
+[B lgbm/best seed=123] fitted (cfg=leaves15)
+[chunk 49] b_lgbm_best_123 done in 5s
+[B lgbm/best seed=456] fitted (cfg=leaves15)
+[chunk 50] b_lgbm_best_456 done in 5s
+[B lgbm/best] seed-ensemble val MAE=0.013299 (cfg=leaves15)
+[chunk 51] score_b_lgbm_best done in 0s
+[B lgbm/base seed=42] fitted (cfg=base)
+[chunk 52] b_lgbm_base_42 done in 6s
+[B lgbm/base seed=123] fitted (cfg=base)
+[chunk 53] b_lgbm_base_123 done in 6s
+[B lgbm/base seed=456] fitted (cfg=base)
+[chunk 54] b_lgbm_base_456 done in 6s
+[B lgbm/base] seed-ensemble val MAE=0.013364 (cfg=base)
+[chunk 55] score_b_lgbm_base done in 0s
+[chunk 56] c_a1_oof_rf_f0 done in 115s
+[chunk 57] c_a1_oof_rf_f1 done in 114s
+[chunk 58] c_a1_oof_rf_f2 done in 115s
+[chunk 59] c_a1_oof_xgb_f0 done in 2s
+[chunk 60] c_a1_oof_xgb_f1 done in 2s
+[chunk 61] c_a1_oof_xgb_f2 done in 1s
+[chunk 62] c_a1_oof_lgbm_f0 done in 2s
+[chunk 63] c_a1_oof_lgbm_f1 done in 2s
+[chunk 64] c_a1_oof_lgbm_f2 done in 3s
+[chunk 65] c_a1_oof_et_f0 done in 29s
+[chunk 66] c_a1_oof_et_f1 done in 26s
+[chunk 67] c_a1_oof_et_f2 done in 27s
+[chunk 68] c_a1_meta done in 0s
+[chunk 69] c_a1_reg_rf done in 181s
+[chunk 70] c_a1_reg_xgb done in 2s
+[chunk 71] c_a1_reg_lgbm done in 3s
+[chunk 72] c_a1_reg_et done in 42s
+[chunk 73] c_a1_clf_rf done in 38s
+[chunk 74] c_a1_clf_xgb done in 2s
+[chunk 75] c_a1_clf_lgbm done in 4s
+[chunk 76] c_a1_clf_et done in 10s
+[C a1] single-seed val MAE=0.013226 alpha=1.0
+[chunk 77] score_c_a1 done in 0s
+[chunk 78] c_a50_oof_rf_f0 done in 117s
+[chunk 79] c_a50_oof_rf_f1 done in 121s
+[chunk 80] c_a50_oof_rf_f2 done in 122s
+[chunk 81] c_a50_oof_xgb_f0 done in 2s
+[chunk 82] c_a50_oof_xgb_f1 done in 2s
+[chunk 83] c_a50_oof_xgb_f2 done in 2s
+[chunk 84] c_a50_oof_lgbm_f0 done in 3s
+[chunk 85] c_a50_oof_lgbm_f1 done in 3s
+[chunk 86] c_a50_oof_lgbm_f2 done in 4s
+[chunk 87] c_a50_oof_et_f0 done in 29s
+[chunk 88] c_a50_oof_et_f1 done in 28s
+[chunk 89] c_a50_oof_et_f2 done in 29s
+[chunk 90] c_a50_meta done in 0s
+[chunk 91] c_a50_reg_rf done in 184s
+[chunk 92] c_a50_reg_xgb done in 2s
+[chunk 93] c_a50_reg_lgbm done in 3s
+[chunk 94] c_a50_reg_et done in 44s
+[chunk 95] c_a50_clf_rf done in 39s
+[chunk 96] c_a50_clf_xgb done in 3s
+[chunk 97] c_a50_clf_lgbm done in 4s
+[chunk 98] c_a50_clf_et done in 10s
+[C a50] single-seed val MAE=0.013215 alpha=50.0
+[chunk 99] score_c_a50 done in 0s
+[chunk 100] c_tuned_a10_oof_rf_f0 done in 60s
+[chunk 101] c_tuned_a10_oof_rf_f1 done in 57s
+[chunk 102] c_tuned_a10_oof_rf_f2 done in 59s
+[chunk 103] c_tuned_a10_oof_xgb_f0 done in 2s
+[chunk 104] c_tuned_a10_oof_xgb_f1 done in 2s
+[chunk 105] c_tuned_a10_oof_xgb_f2 done in 2s
+[chunk 106] c_tuned_a10_oof_lgbm_f0 done in 2s
+[chunk 107] c_tuned_a10_oof_lgbm_f1 done in 2s
+[chunk 108] c_tuned_a10_oof_lgbm_f2 done in 2s
+[chunk 109] c_tuned_a10_oof_et_f0 done in 28s
+[chunk 110] c_tuned_a10_oof_et_f1 done in 28s
+[chunk 111] c_tuned_a10_oof_et_f2 done in 29s
+[chunk 112] c_tuned_a10_meta done in 0s
+[chunk 113] c_tuned_a10_reg_rf done in 91s
+[chunk 114] c_tuned_a10_reg_xgb done in 2s
+[chunk 115] c_tuned_a10_reg_lgbm done in 2s
+[chunk 116] c_tuned_a10_reg_et done in 42s
+[chunk 117] c_tuned_a10_clf_rf done in 102s
+[chunk 118] c_tuned_a10_clf_xgb done in 3s
+[chunk 119] c_tuned_a10_clf_lgbm done in 3s
+[chunk 120] c_tuned_a10_clf_et done in 10s
+[C tuned_a10] single-seed val MAE=0.013203 alpha=10.0
+[chunk 121] score_c_tuned_a10 done in 0s
+[chunk 122] d_123_oof_rf_f0 done in 60s
+[chunk 123] d_123_oof_rf_f1 done in 58s
+[chunk 124] d_123_oof_rf_f2 done in 59s
+[chunk 125] d_123_oof_xgb_f0 done in 2s
+[chunk 126] d_123_oof_xgb_f1 done in 1s
+[chunk 127] d_123_oof_xgb_f2 done in 2s
+[chunk 128] d_123_oof_lgbm_f0 done in 2s
+[chunk 129] d_123_oof_lgbm_f1 done in 2s
+[chunk 130] d_123_oof_lgbm_f2 done in 2s
+[chunk 131] d_123_oof_et_f0 done in 28s
+[chunk 132] d_123_oof_et_f1 done in 26s
+[chunk 133] d_123_oof_et_f2 done in 29s
+[chunk 134] d_123_meta done in 0s
+[chunk 135] d_123_reg_rf done in 90s
+[chunk 136] d_123_reg_xgb done in 2s
+[chunk 137] d_123_reg_lgbm done in 2s
+[chunk 138] d_123_reg_et done in 43s
+[chunk 139] d_123_clf_rf done in 103s
+[chunk 140] d_123_clf_xgb done in 2s
+[chunk 141] d_123_clf_lgbm done in 3s
+[chunk 142] d_123_clf_et done in 10s
+[D seed=123] fitted (variant=tuned_a10)
+[chunk 143] score_d_123 done in 0s
+[chunk 144] d_456_oof_rf_f0 done in 59s
+[chunk 145] d_456_oof_rf_f1 done in 57s
+[chunk 146] d_456_oof_rf_f2 done in 59s
+[chunk 147] d_456_oof_xgb_f0 done in 2s
+[chunk 148] d_456_oof_xgb_f1 done in 2s
+[chunk 149] d_456_oof_xgb_f2 done in 2s
+[chunk 150] d_456_oof_lgbm_f0 done in 2s
+[chunk 151] d_456_oof_lgbm_f1 done in 2s
+[chunk 152] d_456_oof_lgbm_f2 done in 2s
+[chunk 153] d_456_oof_et_f0 done in 28s
+[chunk 154] d_456_oof_et_f1 done in 27s
+[chunk 155] d_456_oof_et_f2 done in 28s
+[chunk 156] d_456_meta done in 0s
+[chunk 157] d_456_reg_rf done in 92s
+[chunk 158] d_456_reg_xgb done in 2s
+[chunk 159] d_456_reg_lgbm done in 2s
+[chunk 160] d_456_reg_et done in 43s
+[chunk 161] d_456_clf_rf done in 101s
+[chunk 162] d_456_clf_xgb done in 2s
+[chunk 163] d_456_clf_lgbm done in 2s
+[chunk 164] d_456_clf_et done in 10s
+[D seed=456] fitted (variant=tuned_a10)
+[chunk 165] score_d_456 done in 0s
+[D] stacking seed-ensemble val MAE=0.013204 (variant=tuned_a10)
+[chunk 166] score_d done in 0s
+[select] PROMOTED stacking: raw=0.013204 factor=0.5 final=0.013203 < incumbent 0.013203
+[chunk 167] select done in 0s
+[chunk 168] e_42_oof_rf_f0 done in 80s
+[chunk 169] e_42_oof_rf_f1 done in 77s
+[chunk 170] e_42_oof_rf_f2 done in 77s
+[chunk 171] e_42_oof_xgb_f0 done in 2s
+[chunk 172] e_42_oof_xgb_f1 done in 2s
+[chunk 173] e_42_oof_xgb_f2 done in 2s
+[chunk 174] e_42_oof_lgbm_f0 done in 2s
+[chunk 175] e_42_oof_lgbm_f1 done in 2s
+[chunk 176] e_42_oof_lgbm_f2 done in 2s
+[chunk 177] e_42_oof_et_f0 done in 37s
+[chunk 178] e_42_oof_et_f1 done in 37s
+[chunk 179] e_42_oof_et_f2 done in 36s
+[chunk 180] e_42_meta done in 0s
+[chunk 181] e_42_reg_rf done in 120s
+[chunk 182] e_42_reg_xgb done in 2s
+[chunk 183] e_42_reg_lgbm done in 2s
+[chunk 184] e_42_reg_et done in 56s
+[chunk 185] e_42_clf_rf done in 135s
+[chunk 186] e_42_clf_xgb done in 3s
+[chunk 187] e_42_clf_lgbm done in 3s
+[chunk 188] e_42_clf_et done in 13s
+[chunk 189] e_123_oof_rf_f0 done in 79s
+[chunk 190] e_123_oof_rf_f1 done in 80s
+[chunk 191] e_123_oof_rf_f2 done in 75s
+[chunk 192] e_123_oof_xgb_f0 done in 3s
+[chunk 193] e_123_oof_xgb_f1 done in 2s
+[chunk 194] e_123_oof_xgb_f2 done in 2s
+[chunk 195] e_123_oof_lgbm_f0 done in 2s
+[chunk 196] e_123_oof_lgbm_f1 done in 2s
+[chunk 197] e_123_oof_lgbm_f2 done in 2s
+[chunk 198] e_123_oof_et_f0 done in 38s
+[chunk 199] e_123_oof_et_f1 done in 37s
+[chunk 200] e_123_oof_et_f2 done in 37s
+[chunk 201] e_123_meta done in 0s
+[chunk 202] e_123_reg_rf done in 122s
+[chunk 203] e_123_reg_xgb done in 3s
+[chunk 204] e_123_reg_lgbm done in 2s
+[chunk 205] e_123_reg_et done in 58s
+[chunk 206] e_123_clf_rf done in 137s
+[chunk 207] e_123_clf_xgb done in 3s
+[chunk 208] e_123_clf_lgbm done in 3s
+[chunk 209] e_123_clf_et done in 13s
+[chunk 210] e_456_oof_rf_f0 done in 81s
+[chunk 211] e_456_oof_rf_f1 done in 80s
+[chunk 212] e_456_oof_rf_f2 done in 77s
+[chunk 213] e_456_oof_xgb_f0 done in 2s
+[chunk 214] e_456_oof_xgb_f1 done in 2s
+[chunk 215] e_456_oof_xgb_f2 done in 2s
+[chunk 216] e_456_oof_lgbm_f0 done in 2s
+[chunk 217] e_456_oof_lgbm_f1 done in 3s
+[chunk 218] e_456_oof_lgbm_f2 done in 2s
+[chunk 219] e_456_oof_et_f0 done in 37s
+[chunk 220] e_456_oof_et_f1 done in 37s
+[chunk 221] e_456_oof_et_f2 done in 36s
+[chunk 222] e_456_meta done in 1s
+[chunk 223] e_456_reg_rf done in 121s
+[chunk 224] e_456_reg_xgb done in 3s
+[chunk 225] e_456_reg_lgbm done in 2s
+[chunk 226] e_456_reg_et done in 59s
+[chunk 227] e_456_clf_rf done in 137s
+[chunk 228] e_456_clf_xgb done in 3s
+[chunk 229] e_456_clf_lgbm done in 3s
+[chunk 230] e_456_clf_et done in 13s
+[E build] dev ensemble arrays saved (factor=0.5)
+[chunk 231] build_e done in 31s
+[calibrate] 2807 calibration residuals saved
+[chunk 232] calibrate done in 0s
+[test] MAE=0.015642 skill=-0.0006 dirClf=0.540 cov=0.851
+[chunk 233] test_eval done in 1s
+[gate] coverage=1.000
+[chunk 234] gate_ablation done in 7s
+[wf fold 1] XGBoost MAE=0.011632 skill=-0.0104
+[chunk 235] wf_fold0 done in 14s
+[wf fold 2] XGBoost MAE=0.014722 skill=0.0003
+[chunk 236] wf_fold1 done in 13s
+[wf fold 3] LightGBM MAE=0.024059 skill=-0.0512
+[chunk 237] wf_fold2 done in 14s
+[wf fold 4] XGBoost MAE=0.016035 skill=-0.0576
+[chunk 238] wf_fold3 done in 13s
+[wf fold 5] XGBoost MAE=0.014318 skill=-0.0273
+[chunk 239] wf_fold4 done in 14s
+[assemble] promoted winner saved: Stacking (tuned variant tuned_a10) [seed-ensemble x3] x0.5
+STATUS: COMPLETE
+[chunk 240] assemble done in 16s
+[runner] plan complete

@@ -1,0 +1,158 @@
+{
+  "stage": "1_target_experiments",
+  "smoke": false,
+  "cutoffs": {
+    "train": [
+      "2008-03-10T00:00:00.000000000",
+      "2019-08-15T00:00:00.000000000"
+    ],
+    "validation": [
+      "2019-08-16T00:00:00.000000000",
+      "2022-04-26T00:00:00.000000000"
+    ],
+    "calibration": [
+      "2022-04-27T00:00:00.000000000",
+      "2023-03-20T00:00:00.000000000"
+    ],
+    "test": [
+      "2023-03-21T00:00:00.000000000",
+      "2026-11-20T00:00:00.000000000"
+    ]
+  },
+  "rows": {
+    "train": 30382,
+    "validation": 8409,
+    "calibration": 2795,
+    "test": 11256
+  },
+  "validation": {
+    "A_log_return": {
+      "Random Forest": {
+        "n": 8409,
+        "implied_mae": 0.013229897827963022,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -0.15267228175752656,
+        "native_mae": 0.013229897827963022,
+        "regressor_sign_dir_acc": 0.5039838268521822
+      },
+      "Stacking": {
+        "n": 8409,
+        "implied_mae": 0.013208097910338406,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": 0.012356959890347241,
+        "native_mae": 0.013208097910338406,
+        "regressor_sign_dir_acc": 0.49613509335236056
+      }
+    },
+    "B_price": {
+      "Random Forest": {
+        "n": 8409,
+        "implied_mae": 0.01873658444965306,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -41.83926636979179,
+        "native_mae": 9.529571406879537,
+        "regressor_sign_dir_acc": 0.4955404923296468
+      },
+      "Stacking": {
+        "n": 8409,
+        "implied_mae": 0.030772375569169723,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -132.9523391477873,
+        "native_mae": 9.170296111348389,
+        "regressor_sign_dir_acc": 0.47294565346652395
+      }
+    },
+    "C_vol_normalized": {
+      "Random Forest": {
+        "n": 8409,
+        "implied_mae": 0.013261988147109324,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -0.3956016874618884,
+        "native_mae": 0.8040721877461839,
+        "regressor_sign_dir_acc": 0.5151623260792009
+      },
+      "Stacking": {
+        "n": 8409,
+        "implied_mae": 0.013234922104050579,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -0.19070694256848597,
+        "native_mae": 0.8023853289436356,
+        "regressor_sign_dir_acc": 0.5213461767154239
+      }
+    },
+    "D_market_relative": {
+      "Random Forest": {
+        "n": 8409,
+        "implied_mae": 0.013223616275700626,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": -0.10511981738197118,
+        "native_mae": 0.009975997745125254,
+        "regressor_sign_dir_acc": 0.48531335473897014
+      },
+      "Stacking": {
+        "n": 8409,
+        "implied_mae": 0.013201558018249763,
+        "baseline_mae": 0.013209730231404723,
+        "skill_pct": 0.06186510255546951,
+        "native_mae": 0.009940577186030461,
+        "regressor_sign_dir_acc": 0.5347841598287549
+      }
+    }
+  },
+  "test": {
+    "A_log_return": {
+      "Stacking": {
+        "n": 11244,
+        "implied_mae": 0.015648274319775696,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": -0.09829402756884598,
+        "native_mae": 0.015648274319775696,
+        "regressor_sign_dir_acc": 0.4871931696905016
+      }
+    },
+    "B_price": {
+      "Random Forest": {
+        "n": 11244,
+        "implied_mae": 0.02280270246762379,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": -45.86347156138644,
+        "native_mae": 17.111390967147695,
+        "regressor_sign_dir_acc": 0.5046246887228745
+      }
+    },
+    "C_vol_normalized": {
+      "Stacking": {
+        "n": 11244,
+        "implied_mae": 0.015999465972550978,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": -2.3447836149287804,
+        "native_mae": 0.8245949319101815,
+        "regressor_sign_dir_acc": 0.5257915332621843
+      }
+    },
+    "D_market_relative": {
+      "Stacking": {
+        "n": 11244,
+        "implied_mae": 0.015627315970012143,
+        "baseline_mae": 0.01563290810477338,
+        "skill_pct": 0.03577155781737673,
+        "native_mae": 0.01320690947898557,
+        "regressor_sign_dir_acc": 0.52997154037709
+      }
+    }
+  },
+  "notes": [
+    "Selection on validation only; test is diagnosis.",
+    "Variant D implied return uses the market-flat assumption.",
+    "Variant B inputs add today's adj_close (level) to the 23 ratio features.",
+    "Common baseline: persistence implied return = 0 for all variants."
+  ],
+  "validation_best_family": {
+    "A_log_return": "Stacking",
+    "B_price": "Random Forest",
+    "C_vol_normalized": "Stacking",
+    "D_market_relative": "Stacking"
+  },
+  "validation_winner": "D_market_relative",
+  "runtime_seconds": 6960.5
+}

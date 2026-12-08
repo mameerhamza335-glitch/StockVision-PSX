@@ -1,0 +1,20 @@
+{
+  "n": 78738,
+  "mae_return": 0.016999774197262247,
+  "rmse_return": 0.03782725144458635,
+  "mae_price_pkr": 6.678174327584219,
+  "rmse_price_pkr": 43.03289573765428,
+  "direction_accuracy": 0.5513475069216897,
+  "balanced_accuracy": 0.5158309162903,
+  "macro_f1": 0.44561575182564095,
+  "majority_baseline_accuracy": 0.5455688485864513,
+  "brier_score": 0.24795534597457236,
+  "direction_accuracy_classifier": 0.5513475069216897,
+  "balanced_accuracy_classifier": 0.5158309162903,
+  "skill_vs_persistence": -0.004531006318460484,
+  "interval_coverage": 0.9174604384160125,
+  "mean_interval_width": 0.08827897016979201,
+  "h1_top50_selective_acc": 0.5877975056516549,
+  "h1_top50_selective_ba": 0.5159265401358968,
+  "runtime_seconds": 3340.7
+}

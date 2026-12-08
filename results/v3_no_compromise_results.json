@@ -1,0 +1,1107 @@
+{
+  "version": "v3_no_compromise_94_stocks",
+  "runtime_seconds": 17020.2,
+  "best_regressor": "PyTorch GRU [seed-ensemble x3]",
+  "best_classifier": "PyTorch GRU [seed-ensemble x3]",
+  "leaderboard_validation": [
+    {
+      "model": "Persistence (baseline)",
+      "validation": {
+        "n": 59242,
+        "mae_return": 0.015109927766466366,
+        "rmse_return": 0.023718466160251184,
+        "skill_vs_persistence": 0.0
+      }
+    },
+    {
+      "model": "ARIMA / AR(5) baseline",
+      "validation": {
+        "n": 59242,
+        "mae_return": 0.0153980586408141,
+        "rmse_return": 0.023971309018466787,
+        "mae_price_pkr": 3.753350190247604,
+        "rmse_price_pkr": 29.984409116368717,
+        "direction_accuracy": 0.45432294655818506,
+        "balanced_accuracy": 0.49019065893373376,
+        "macro_f1": 0.4447793337887944,
+        "majority_baseline_accuracy": 0.5840113433037373,
+        "direction_accuracy_classifier": 0.45432294655818506,
+        "balanced_accuracy_classifier": 0.49019065893373376,
+        "skill_vs_persistence": -0.019068977615312344
+      }
+    },
+    {
+      "model": "PyTorch LSTM [seed-ensemble x3]",
+      "validation": {
+        "n": 57475,
+        "mae_return": 0.014600396089322816,
+        "rmse_return": 0.02255514833008783,
+        "mae_price_pkr": 3.6632961126881116,
+        "rmse_price_pkr": 30.296587663615227,
+        "direction_accuracy": 0.5355197912135711,
+        "balanced_accuracy": 0.489858437633952,
+        "macro_f1": 0.4688775518158561,
+        "majority_baseline_accuracy": 0.5839408438451501,
+        "brier_score": 0.23780549915024318,
+        "direction_accuracy_classifier": 0.5820269682470639,
+        "balanced_accuracy_classifier": 0.5192205494894162,
+        "skill_vs_persistence": 0.033721648774149626,
+        "fit_seconds": 1225.4
+      }
+    },
+    {
+      "model": "PyTorch GRU [seed-ensemble x3]",
+      "validation": {
+        "n": 57475,
+        "mae_return": 0.01454955035072459,
+        "rmse_return": 0.0224600007375944,
+        "mae_price_pkr": 3.6753798223183907,
+        "rmse_price_pkr": 30.126210205651844,
+        "direction_accuracy": 0.5410004349717268,
+        "balanced_accuracy": 0.5206043398390416,
+        "macro_f1": 0.5200579848975422,
+        "majority_baseline_accuracy": 0.5839408438451501,
+        "brier_score": 0.23683899285871118,
+        "direction_accuracy_classifier": 0.5825837320574163,
+        "balanced_accuracy_classifier": 0.5211880884287221,
+        "skill_vs_persistence": 0.037086703815052524,
+        "fit_seconds": 1675.9
+      }
+    },
+    {
+      "model": "Random Forest [seed-ensemble x3]",
+      "validation": {
+        "n": 59242,
+        "mae_return": 0.015295290587766526,
+        "rmse_return": 0.02376947555632706,
+        "mae_price_pkr": 3.7288181704306913,
+        "rmse_price_pkr": 30.347146465794015,
+        "direction_accuracy": 0.42777083825664225,
+        "balanced_accuracy": 0.5064040076829669,
+        "macro_f1": 0.32945916587132457,
+        "majority_baseline_accuracy": 0.5840113433037373,
+        "brier_score": 0.23408486917618354,
+        "direction_accuracy_classifier": 0.5876405253029945,
+        "balanced_accuracy_classifier": 0.5090260487092132,
+        "skill_vs_persistence": -0.012267617963835464,
+        "fit_seconds": 2654.0
+      }
+    },
+    {
+      "model": "ExtraTrees [seed-ensemble x3]",
+      "validation": {
+        "n": 59242,
+        "mae_return": 0.015196345130369503,
+        "rmse_return": 0.023725805442884242,
+        "mae_price_pkr": 3.627722685153315,
+        "rmse_price_pkr": 29.896977836255108,
+        "direction_accuracy": 0.41992167718848117,
+        "balanced_accuracy": 0.5022815252804772,
+        "macro_f1": 0.30558282599313463,
+        "majority_baseline_accuracy": 0.5840113433037373,
+        "brier_score": 0.23605739058536157,
+        "direction_accuracy_classifier": 0.5861888525032916,
+        "balanced_accuracy_classifier": 0.5039423169856908,
+        "skill_vs_persistence": -0.005719244012200031,
+        "fit_seconds": 261.5
+      }
+    },
+    {
+      "model": "XGBoost [seed-ensemble x3]",
+      "validation": {
+        "n": 59242,
+        "mae_return": 0.015340203375887105,
+        "rmse_return": 0.023826716864039508,
+        "mae_price_pkr": 3.735001302343112,
+        "rmse_price_pkr": 30.072014397232852,
+        "direction_accuracy": 0.4843185577799534,
+        "balanced_accuracy": 0.5078918656867739,
+        "macro_f1": 0.48275611279032943,
+        "majority_baseline_accuracy": 0.5840113433037373,
+        "brier_score": 0.23488085644144743,
+        "direction_accuracy_classifier": 0.5836568650619492,
+        "balanced_accuracy_classifier": 0.5083064015463664,
+        "skill_vs_persistence": -0.015240020533505927,
+        "fit_seconds": 31.4
+      }
+    },
+    {
+      "model": "LightGBM [seed-ensemble x3]",
+      "validation": {
+        "n": 59242,
+        "mae_return": 0.01585487674958952,
+        "rmse_return": 0.025018455045148606,
+        "mae_price_pkr": 3.8338830268326567,
+        "rmse_price_pkr": 30.12996868946065,
+        "direction_accuracy": 0.5048951757199285,
+        "balanced_accuracy": 0.5166184174653541,
+        "macro_f1": 0.5047515123442595,
+        "majority_baseline_accuracy": 0.5840113433037373,
+        "brier_score": 0.23503580564537238,
+        "direction_accuracy_classifier": 0.5835724654805712,
+        "balanced_accuracy_classifier": 0.5150228202725489,
+        "skill_vs_persistence": -0.04930195528640624,
+        "fit_seconds": 25.8
+      }
+    },
+    {
+      "model": "CatBoost [seed-ensemble x3]",
+      "validation": {
+        "n": 59242,
+        "mae_return": 0.01540085118787581,
+        "rmse_return": 0.023814595793639426,
+        "mae_price_pkr": 3.8131344600514527,
+        "rmse_price_pkr": 29.990046989422165,
+        "direction_accuracy": 0.5142804091691705,
+        "balanced_accuracy": 0.5237312845527866,
+        "macro_f1": 0.5137902446902267,
+        "majority_baseline_accuracy": 0.5840113433037373,
+        "brier_score": 0.23469883063069427,
+        "direction_accuracy_classifier": 0.5865433307450795,
+        "balanced_accuracy_classifier": 0.5178990409652305,
+        "skill_vs_persistence": -0.019253792996621222,
+        "fit_seconds": 174.8
+      }
+    },
+    {
+      "model": "Stacking (RF+ET+XGB+LGBM) [seed-ensemble x3]",
+      "validation": {
+        "n": 59242,
+        "mae_return": 0.015389921603785118,
+        "rmse_return": 0.024013210147120465,
+        "mae_price_pkr": 3.713183791446241,
+        "rmse_price_pkr": 30.04724667423427,
+        "direction_accuracy": 0.4776341109348098,
+        "balanced_accuracy": 0.5060390629070479,
+        "macro_f1": 0.47391959275145745,
+        "majority_baseline_accuracy": 0.5840113433037373,
+        "brier_score": 0.234440577483069,
+        "direction_accuracy_classifier": 0.5853617366057864,
+        "balanced_accuracy_classifier": 0.5066547896394622,
+        "skill_vs_persistence": -0.018530455052217176,
+        "fit_seconds": 7450.0
+      }
+    }
+  ],
+  "test_metrics": {
+    "n": 78738,
+    "mae_return": 0.017016312464088124,
+    "rmse_return": 0.03775623266247695,
+    "mae_price_pkr": 6.6948832879586995,
+    "rmse_price_pkr": 42.87256793403522,
+    "direction_accuracy": 0.5492392491554269,
+    "balanced_accuracy": 0.5145500352837233,
+    "macro_f1": 0.4484267819410729,
+    "majority_baseline_accuracy": 0.5455688485864513,
+    "brier_score": 0.24755408684821917,
+    "direction_accuracy_classifier": 0.5492392491554269,
+    "balanced_accuracy_classifier": 0.5145500352837233,
+    "skill_vs_persistence": -0.005508266464659295,
+    "interval_coverage": 0.9188447763468719,
+    "mean_interval_width": 0.08939073264904261,
+    "h1_top50_selective_acc": 0.5820823490563641,
+    "h1_top50_selective_ba": 0.5114969491509919
+  },
+  "per_symbol_test": [
+    {
+      "symbol": "ABL",
+      "direction_accuracy": 0.5219454329774614,
+      "balanced_accuracy": 0.5205082742316784,
+      "macro_f1": 0.42776219712473784,
+      "majority_baseline_accuracy": 0.501779359430605,
+      "brier_score": 0.2535160815136289,
+      "direction_accuracy_classifier": 0.5219454329774614
+    },
+    {
+      "symbol": "ABOT",
+      "direction_accuracy": 0.5397390272835113,
+      "balanced_accuracy": 0.4953853174376818,
+      "macro_f1": 0.427694568868981,
+      "majority_baseline_accuracy": 0.5575326215895611,
+      "brier_score": 0.2500440668483773,
+      "direction_accuracy_classifier": 0.5397390272835113
+    },
+    {
+      "symbol": "AGP",
+      "direction_accuracy": 0.527876631079478,
+      "balanced_accuracy": 0.4938807916973856,
+      "macro_f1": 0.41746996319188834,
+      "majority_baseline_accuracy": 0.5432977461447213,
+      "brier_score": 0.24950493875445068,
+      "direction_accuracy_classifier": 0.527876631079478
+    },
+    {
+      "symbol": "AICL",
+      "direction_accuracy": 0.5492289442467378,
+      "balanced_accuracy": 0.5076729545428672,
+      "macro_f1": 0.4365369731935552,
+      "majority_baseline_accuracy": 0.5527876631079478,
+      "brier_score": 0.250321372295248,
+      "direction_accuracy_classifier": 0.5492289442467378
+    },
+    {
+      "symbol": "AIRLINK",
+      "direction_accuracy": 0.5469678953626635,
+      "balanced_accuracy": 0.5153258016660961,
+      "macro_f1": 0.4680087331169424,
+      "majority_baseline_accuracy": 0.5469678953626635,
+      "brier_score": 0.2525481336654124,
+      "direction_accuracy_classifier": 0.5469678953626635
+    },
+    {
+      "symbol": "AKBL",
+      "direction_accuracy": 0.49110320284697506,
+      "balanced_accuracy": 0.4832141449405935,
+      "macro_f1": 0.3936217838549308,
+      "majority_baseline_accuracy": 0.5100830367734283,
+      "brier_score": 0.2580737091604503,
+      "direction_accuracy_classifier": 0.49110320284697506
+    },
+    {
+      "symbol": "APL",
+      "direction_accuracy": 0.5361803084223014,
+      "balanced_accuracy": 0.5118461329929629,
+      "macro_f1": 0.41945523235845816,
+      "majority_baseline_accuracy": 0.5290628706998814,
+      "brier_score": 0.2490135991913554,
+      "direction_accuracy_classifier": 0.5361803084223014
+    },
+    {
+      "symbol": "ATLH",
+      "direction_accuracy": 0.5231316725978647,
+      "balanced_accuracy": 0.5008972911963883,
+      "macro_f1": 0.3941193718176097,
+      "majority_baseline_accuracy": 0.5255041518386714,
+      "brier_score": 0.2514613251269112,
+      "direction_accuracy_classifier": 0.5231316725978647
+    },
+    {
+      "symbol": "ATRL",
+      "direction_accuracy": 0.5504151838671412,
+      "balanced_accuracy": 0.5203063375492997,
+      "macro_f1": 0.4593346453828099,
+      "majority_baseline_accuracy": 0.5409252669039146,
+      "brier_score": 0.2490544807253703,
+      "direction_accuracy_classifier": 0.5504151838671412
+    },
+    {
+      "symbol": "BAFL",
+      "direction_accuracy": 0.5361803084223014,
+      "balanced_accuracy": 0.5001078920171265,
+      "macro_f1": 0.4298862065923726,
+      "majority_baseline_accuracy": 0.5468564650059312,
+      "brier_score": 0.25096790123407925,
+      "direction_accuracy_classifier": 0.5361803084223014
+    },
+    {
+      "symbol": "BAHL",
+      "direction_accuracy": 0.5112692763938316,
+      "balanced_accuracy": 0.49229866510195097,
+      "macro_f1": 0.41017715947069533,
+      "majority_baseline_accuracy": 0.5243179122182681,
+      "brier_score": 0.25116297745440574,
+      "direction_accuracy_classifier": 0.5112692763938316
+    },
+    {
+      "symbol": "BNWM",
+      "direction_accuracy": 0.6279620853080569,
+      "balanced_accuracy": 0.5382006817844969,
+      "macro_f1": 0.49422497041871827,
+      "majority_baseline_accuracy": 0.6149289099526066,
+      "brier_score": 0.23193462288467817,
+      "direction_accuracy_classifier": 0.6279620853080569
+    },
+    {
+      "symbol": "BOP",
+      "direction_accuracy": 0.5539739027283511,
+      "balanced_accuracy": 0.5329517344207114,
+      "macro_f1": 0.47267621379897784,
+      "majority_baseline_accuracy": 0.5290628706998814,
+      "brier_score": 0.24846424219556165,
+      "direction_accuracy_classifier": 0.5539739027283511
+    },
+    {
+      "symbol": "BWCL",
+      "direction_accuracy": 0.48991696322657174,
+      "balanced_accuracy": 0.4884076325565687,
+      "macro_f1": 0.37691657155429653,
+      "majority_baseline_accuracy": 0.501779359430605,
+      "brier_score": 0.25561601271444084,
+      "direction_accuracy_classifier": 0.48991696322657174
+    },
+    {
+      "symbol": "CHCC",
+      "direction_accuracy": 0.531435349940688,
+      "balanced_accuracy": 0.5079153065028069,
+      "macro_f1": 0.42259573117759364,
+      "majority_baseline_accuracy": 0.5290628706998814,
+      "brier_score": 0.25271653947870537,
+      "direction_accuracy_classifier": 0.531435349940688
+    },
+    {
+      "symbol": "CNERGY",
+      "direction_accuracy": 0.5671819262782402,
+      "balanced_accuracy": 0.507445082014722,
+      "macro_f1": 0.4493776530685661,
+      "majority_baseline_accuracy": 0.5778834720570749,
+      "brier_score": 0.24637987379525605,
+      "direction_accuracy_classifier": 0.5671819262782402
+    },
+    {
+      "symbol": "COLG",
+      "direction_accuracy": 0.5788849347568209,
+      "balanced_accuracy": 0.5198515504098126,
+      "macro_f1": 0.4307835107627404,
+      "majority_baseline_accuracy": 0.5670225385527876,
+      "brier_score": 0.24262753322575803,
+      "direction_accuracy_classifier": 0.5788849347568209
+    },
+    {
+      "symbol": "CPHL",
+      "direction_accuracy": 0.5481569560047562,
+      "balanced_accuracy": 0.5191493357920978,
+      "macro_f1": 0.4592554991539763,
+      "majority_baseline_accuracy": 0.539833531510107,
+      "brier_score": 0.2526703543621431,
+      "direction_accuracy_classifier": 0.5481569560047562
+    },
+    {
+      "symbol": "DCR",
+      "direction_accuracy": 0.4875444839857651,
+      "balanced_accuracy": 0.5004028032855228,
+      "macro_f1": 0.37858166678042454,
+      "majority_baseline_accuracy": 0.5148279952550415,
+      "brier_score": 0.2553649248976718,
+      "direction_accuracy_classifier": 0.4875444839857651
+    },
+    {
+      "symbol": "DGKC",
+      "direction_accuracy": 0.5243179122182681,
+      "balanced_accuracy": 0.4974868398709459,
+      "macro_f1": 0.4357420300354035,
+      "majority_baseline_accuracy": 0.5373665480427046,
+      "brier_score": 0.2533942363630369,
+      "direction_accuracy_classifier": 0.5243179122182681
+    },
+    {
+      "symbol": "EFERT",
+      "direction_accuracy": 0.5100830367734283,
+      "balanced_accuracy": 0.4894415091783513,
+      "macro_f1": 0.4094445716611963,
+      "majority_baseline_accuracy": 0.5266903914590748,
+      "brier_score": 0.25310404707047374,
+      "direction_accuracy_classifier": 0.5100830367734283
+    },
+    {
+      "symbol": "FABL",
+      "direction_accuracy": 0.5456702253855279,
+      "balanced_accuracy": 0.5120104039167687,
+      "macro_f1": 0.42827216786931693,
+      "majority_baseline_accuracy": 0.5409252669039146,
+      "brier_score": 0.24785097231432032,
+      "direction_accuracy_classifier": 0.5456702253855279
+    },
+    {
+      "symbol": "FATIMA",
+      "direction_accuracy": 0.534994068801898,
+      "balanced_accuracy": 0.5159640491531352,
+      "macro_f1": 0.4374719124075663,
+      "majority_baseline_accuracy": 0.5243179122182681,
+      "brier_score": 0.25160278294658567,
+      "direction_accuracy_classifier": 0.534994068801898
+    },
+    {
+      "symbol": "FCCL",
+      "direction_accuracy": 0.5456702253855279,
+      "balanced_accuracy": 0.5139823059037033,
+      "macro_f1": 0.4536284147272195,
+      "majority_baseline_accuracy": 0.5432977461447213,
+      "brier_score": 0.2483396567859176,
+      "direction_accuracy_classifier": 0.5456702253855279
+    },
+    {
+      "symbol": "FFC",
+      "direction_accuracy": 0.5243179122182681,
+      "balanced_accuracy": 0.5110885733603786,
+      "macro_f1": 0.4167700416663072,
+      "majority_baseline_accuracy": 0.5160142348754448,
+      "brier_score": 0.25093173241551703,
+      "direction_accuracy_classifier": 0.5243179122182681
+    },
+    {
+      "symbol": "FFL",
+      "direction_accuracy": 0.5693950177935944,
+      "balanced_accuracy": 0.5194885856249857,
+      "macro_f1": 0.4581274071450706,
+      "majority_baseline_accuracy": 0.564650059311981,
+      "brier_score": 0.24333347001023112,
+      "direction_accuracy_classifier": 0.5693950177935944
+    },
+    {
+      "symbol": "FHAM",
+      "direction_accuracy": 0.541371158392435,
+      "balanced_accuracy": 0.5158566756239726,
+      "macro_f1": 0.4269733534439417,
+      "majority_baseline_accuracy": 0.5307328605200945,
+      "brier_score": 0.24963244737073542,
+      "direction_accuracy_classifier": 0.541371158392435
+    },
+    {
+      "symbol": "GADT",
+      "direction_accuracy": 0.6037959667852907,
+      "balanced_accuracy": 0.5269068045598777,
+      "macro_f1": 0.4833724770642202,
+      "majority_baseline_accuracy": 0.6026097271648874,
+      "brier_score": 0.23820762887011293,
+      "direction_accuracy_classifier": 0.6037959667852907
+    },
+    {
+      "symbol": "GHGL",
+      "direction_accuracy": 0.5622775800711743,
+      "balanced_accuracy": 0.5317797809813936,
+      "macro_f1": 0.45922552044852016,
+      "majority_baseline_accuracy": 0.538552787663108,
+      "brier_score": 0.2429553550957688,
+      "direction_accuracy_classifier": 0.5622775800711743
+    },
+    {
+      "symbol": "GHNI",
+      "direction_accuracy": 0.5326215895610913,
+      "balanced_accuracy": 0.5214164976335361,
+      "macro_f1": 0.46007919787765295,
+      "majority_baseline_accuracy": 0.5160142348754448,
+      "brier_score": 0.25640075730477163,
+      "direction_accuracy_classifier": 0.5326215895610913
+    },
+    {
+      "symbol": "GLAXO",
+      "direction_accuracy": 0.561091340450771,
+      "balanced_accuracy": 0.5186168090031128,
+      "macro_f1": 0.458451975831655,
+      "majority_baseline_accuracy": 0.5563463819691578,
+      "brier_score": 0.24984585987850452,
+      "direction_accuracy_classifier": 0.561091340450771
+    },
+    {
+      "symbol": "HALEON",
+      "direction_accuracy": 0.5636147443519619,
+      "balanced_accuracy": 0.5277400388172165,
+      "macro_f1": 0.46834956807827127,
+      "majority_baseline_accuracy": 0.5481569560047562,
+      "brier_score": 0.24610972130942985,
+      "direction_accuracy_classifier": 0.5636147443519619
+    },
+    {
+      "symbol": "HBL",
+      "direction_accuracy": 0.5516014234875445,
+      "balanced_accuracy": 0.5218052565990711,
+      "macro_f1": 0.4575622012501532,
+      "majority_baseline_accuracy": 0.5397390272835112,
+      "brier_score": 0.25146458814283373,
+      "direction_accuracy_classifier": 0.5516014234875445
+    },
+    {
+      "symbol": "HCAR",
+      "direction_accuracy": 0.5587188612099644,
+      "balanced_accuracy": 0.5249770019647705,
+      "macro_f1": 0.469940367530729,
+      "majority_baseline_accuracy": 0.5468564650059312,
+      "brier_score": 0.24763853088629192,
+      "direction_accuracy_classifier": 0.5587188612099644
+    },
+    {
+      "symbol": "HGFA",
+      "direction_accuracy": 0.5448851774530271,
+      "balanced_accuracy": 0.5377397976979421,
+      "macro_f1": 0.46304866510345966,
+      "majority_baseline_accuracy": 0.5093945720250521,
+      "brier_score": 0.25132202196014647,
+      "direction_accuracy_classifier": 0.5448851774530271
+    },
+    {
+      "symbol": "HINOON",
+      "direction_accuracy": 0.5480427046263345,
+      "balanced_accuracy": 0.516887417218543,
+      "macro_f1": 0.4297105965450565,
+      "majority_baseline_accuracy": 0.5373665480427046,
+      "brier_score": 0.2486167767712928,
+      "direction_accuracy_classifier": 0.5480427046263345
+    },
+    {
+      "symbol": "HMB",
+      "direction_accuracy": 0.534994068801898,
+      "balanced_accuracy": 0.5100332087065548,
+      "macro_f1": 0.41082584510055625,
+      "majority_baseline_accuracy": 0.5290628706998814,
+      "brier_score": 0.25140525945507686,
+      "direction_accuracy_classifier": 0.534994068801898
+    },
+    {
+      "symbol": "IBFL",
+      "direction_accuracy": 0.7100591715976331,
+      "balanced_accuracy": 0.5281963486639885,
+      "macro_f1": 0.5124016383210742,
+      "majority_baseline_accuracy": 0.7325443786982249,
+      "brier_score": 0.20520937653019528,
+      "direction_accuracy_classifier": 0.7100591715976331
+    },
+    {
+      "symbol": "ILP",
+      "direction_accuracy": 0.5397390272835113,
+      "balanced_accuracy": 0.5112227217648324,
+      "macro_f1": 0.4471421037686098,
+      "majority_baseline_accuracy": 0.538552787663108,
+      "brier_score": 0.24988669987956696,
+      "direction_accuracy_classifier": 0.5397390272835113
+    },
+    {
+      "symbol": "IMAGE",
+      "direction_accuracy": 0.558858501783591,
+      "balanced_accuracy": 0.5150455927051671,
+      "macro_f1": 0.45716920239741815,
+      "majority_baseline_accuracy": 0.558858501783591,
+      "brier_score": 0.24438527971711435,
+      "direction_accuracy_classifier": 0.558858501783591
+    },
+    {
+      "symbol": "INDU",
+      "direction_accuracy": 0.5041518386714117,
+      "balanced_accuracy": 0.49827733741668173,
+      "macro_f1": 0.37347268253132865,
+      "majority_baseline_accuracy": 0.5065243179122183,
+      "brier_score": 0.2548826697102603,
+      "direction_accuracy_classifier": 0.5041518386714117
+    },
+    {
+      "symbol": "INIL",
+      "direction_accuracy": 0.5527876631079478,
+      "balanced_accuracy": 0.516448789360009,
+      "macro_f1": 0.4570424015047844,
+      "majority_baseline_accuracy": 0.5492289442467378,
+      "brier_score": 0.24927265867730067,
+      "direction_accuracy_classifier": 0.5527876631079478
+    },
+    {
+      "symbol": "ISL",
+      "direction_accuracy": 0.5800711743772242,
+      "balanced_accuracy": 0.5316527477059491,
+      "macro_f1": 0.4805426745206166,
+      "majority_baseline_accuracy": 0.5658362989323844,
+      "brier_score": 0.24574516750995348,
+      "direction_accuracy_classifier": 0.5800711743772242
+    },
+    {
+      "symbol": "JDWS",
+      "direction_accuracy": 0.6059171597633136,
+      "balanced_accuracy": 0.5355725085436156,
+      "macro_f1": 0.45931690445309126,
+      "majority_baseline_accuracy": 0.5810650887573965,
+      "brier_score": 0.23226989736329084,
+      "direction_accuracy_classifier": 0.6059171597633136
+    },
+    {
+      "symbol": "JVDC",
+      "direction_accuracy": 0.5144508670520231,
+      "balanced_accuracy": 0.5045680611861078,
+      "macro_f1": 0.4257261410788382,
+      "majority_baseline_accuracy": 0.5130057803468209,
+      "brier_score": 0.2534485948919008,
+      "direction_accuracy_classifier": 0.5144508670520231
+    },
+    {
+      "symbol": "KAPCO",
+      "direction_accuracy": 0.5480427046263345,
+      "balanced_accuracy": 0.5119910811546841,
+      "macro_f1": 0.4327884022753241,
+      "majority_baseline_accuracy": 0.5444839857651246,
+      "brier_score": 0.24639918724380688,
+      "direction_accuracy_classifier": 0.5480427046263345
+    },
+    {
+      "symbol": "KEL",
+      "direction_accuracy": 0.5634638196915777,
+      "balanced_accuracy": 0.5101710533893913,
+      "macro_f1": 0.46409618573797673,
+      "majority_baseline_accuracy": 0.575326215895611,
+      "brier_score": 0.24194228680523724,
+      "direction_accuracy_classifier": 0.5634638196915777
+    },
+    {
+      "symbol": "KOHC",
+      "direction_accuracy": 0.5521327014218009,
+      "balanced_accuracy": 0.5207312039534318,
+      "macro_f1": 0.4552049180327869,
+      "majority_baseline_accuracy": 0.5414691943127963,
+      "brier_score": 0.2464095675744191,
+      "direction_accuracy_classifier": 0.5521327014218009
+    },
+    {
+      "symbol": "KTML",
+      "direction_accuracy": 0.5668639053254438,
+      "balanced_accuracy": 0.530437667286667,
+      "macro_f1": 0.48947149479022223,
+      "majority_baseline_accuracy": 0.5550295857988166,
+      "brier_score": 0.24724918236444993,
+      "direction_accuracy_classifier": 0.5668639053254438
+    },
+    {
+      "symbol": "LCI",
+      "direction_accuracy": 0.5410225921521997,
+      "balanced_accuracy": 0.4970281083063943,
+      "macro_f1": 0.43159756268384925,
+      "majority_baseline_accuracy": 0.5576694411414982,
+      "brier_score": 0.2510945252255154,
+      "direction_accuracy_classifier": 0.5410225921521997
+    },
+    {
+      "symbol": "LOTCHEM",
+      "direction_accuracy": 0.5658362989323843,
+      "balanced_accuracy": 0.5228854389721627,
+      "macro_f1": 0.45290800766011774,
+      "majority_baseline_accuracy": 0.5539739027283511,
+      "brier_score": 0.24313873682839915,
+      "direction_accuracy_classifier": 0.5658362989323843
+    },
+    {
+      "symbol": "LUCK",
+      "direction_accuracy": 0.5255041518386714,
+      "balanced_accuracy": 0.5093072054692523,
+      "macro_f1": 0.44850054953681895,
+      "majority_baseline_accuracy": 0.5231316725978647,
+      "brier_score": 0.255304801474791,
+      "direction_accuracy_classifier": 0.5255041518386714
+    },
+    {
+      "symbol": "MARI",
+      "direction_accuracy": 0.5456702253855279,
+      "balanced_accuracy": 0.5258924337871707,
+      "macro_f1": 0.4598621838786255,
+      "majority_baseline_accuracy": 0.5266903914590748,
+      "brier_score": 0.24899311497073898,
+      "direction_accuracy_classifier": 0.5456702253855279
+    },
+    {
+      "symbol": "MCB",
+      "direction_accuracy": 0.5136417556346382,
+      "balanced_accuracy": 0.509355895565238,
+      "macro_f1": 0.41715008431703204,
+      "majority_baseline_accuracy": 0.5053380782918149,
+      "brier_score": 0.252291862581788,
+      "direction_accuracy_classifier": 0.5136417556346382
+    },
+    {
+      "symbol": "MEBL",
+      "direction_accuracy": 0.5124555160142349,
+      "balanced_accuracy": 0.5093582887700534,
+      "macro_f1": 0.43156884459210043,
+      "majority_baseline_accuracy": 0.5041518386714117,
+      "brier_score": 0.2514393829934577,
+      "direction_accuracy_classifier": 0.5124555160142349
+    },
+    {
+      "symbol": "MLCF",
+      "direction_accuracy": 0.5326215895610913,
+      "balanced_accuracy": 0.5021144884978629,
+      "macro_f1": 0.4411845859804027,
+      "majority_baseline_accuracy": 0.5421115065243178,
+      "brier_score": 0.24938453987130815,
+      "direction_accuracy_classifier": 0.5326215895610913
+    },
+    {
+      "symbol": "MTL",
+      "direction_accuracy": 0.538552787663108,
+      "balanced_accuracy": 0.5141839963833634,
+      "macro_f1": 0.4397599315261569,
+      "majority_baseline_accuracy": 0.5314353499406881,
+      "brier_score": 0.24753151332808987,
+      "direction_accuracy_classifier": 0.538552787663108
+    },
+    {
+      "symbol": "MUREB",
+      "direction_accuracy": 0.5136417556346382,
+      "balanced_accuracy": 0.4805527558520095,
+      "macro_f1": 0.3785868392664509,
+      "majority_baseline_accuracy": 0.538552787663108,
+      "brier_score": 0.25137515848820385,
+      "direction_accuracy_classifier": 0.5136417556346382
+    },
+    {
+      "symbol": "NATF",
+      "direction_accuracy": 0.5516014234875445,
+      "balanced_accuracy": 0.5166012856997086,
+      "macro_f1": 0.4318677792041078,
+      "majority_baseline_accuracy": 0.5421115065243178,
+      "brier_score": 0.24877861886915112,
+      "direction_accuracy_classifier": 0.5516014234875445
+    },
+    {
+      "symbol": "NBP",
+      "direction_accuracy": 0.5338078291814946,
+      "balanced_accuracy": 0.5093469041560644,
+      "macro_f1": 0.4469990468925526,
+      "majority_baseline_accuracy": 0.5338078291814947,
+      "brier_score": 0.24829206564265335,
+      "direction_accuracy_classifier": 0.5338078291814946
+    },
+    {
+      "symbol": "NCPL",
+      "direction_accuracy": 0.5421115065243179,
+      "balanced_accuracy": 0.5193808312128922,
+      "macro_f1": 0.46889403930273554,
+      "majority_baseline_accuracy": 0.5338078291814947,
+      "brier_score": 0.24847848931645197,
+      "direction_accuracy_classifier": 0.5421115065243179
+    },
+    {
+      "symbol": "NESTLE",
+      "direction_accuracy": 0.6011834319526628,
+      "balanced_accuracy": 0.5081216671344373,
+      "macro_f1": 0.4203150795637986,
+      "majority_baseline_accuracy": 0.6023668639053255,
+      "brier_score": 0.23067587137060275,
+      "direction_accuracy_classifier": 0.6011834319526628
+    },
+    {
+      "symbol": "NML",
+      "direction_accuracy": 0.5302491103202847,
+      "balanced_accuracy": 0.510341030997685,
+      "macro_f1": 0.44824006981541226,
+      "majority_baseline_accuracy": 0.527876631079478,
+      "brier_score": 0.2529698250629571,
+      "direction_accuracy_classifier": 0.5302491103202847
+    },
+    {
+      "symbol": "NPL",
+      "direction_accuracy": 0.5575326215895611,
+      "balanced_accuracy": 0.5305997552019583,
+      "macro_f1": 0.48625527527844814,
+      "majority_baseline_accuracy": 0.5409252669039146,
+      "brier_score": 0.24648622109414497,
+      "direction_accuracy_classifier": 0.5575326215895611
+    },
+    {
+      "symbol": "OGDC",
+      "direction_accuracy": 0.5172004744958482,
+      "balanced_accuracy": 0.5056138947415861,
+      "macro_f1": 0.4220824174435938,
+      "majority_baseline_accuracy": 0.5148279952550415,
+      "brier_score": 0.25275577424532436,
+      "direction_accuracy_classifier": 0.5172004744958482
+    },
+    {
+      "symbol": "PAEL",
+      "direction_accuracy": 0.534994068801898,
+      "balanced_accuracy": 0.49855777436422594,
+      "macro_f1": 0.4440212124475073,
+      "majority_baseline_accuracy": 0.5516014234875445,
+      "brier_score": 0.24842672868401822,
+      "direction_accuracy_classifier": 0.534994068801898
+    },
+    {
+      "symbol": "PAKT",
+      "direction_accuracy": 0.5360946745562131,
+      "balanced_accuracy": 0.5058397531197909,
+      "macro_f1": 0.4145634499823259,
+      "majority_baseline_accuracy": 0.536094674556213,
+      "brier_score": 0.24989612866938726,
+      "direction_accuracy_classifier": 0.5360946745562131
+    },
+    {
+      "symbol": "PGLC",
+      "direction_accuracy": 0.6220379146919431,
+      "balanced_accuracy": 0.5732291882198772,
+      "macro_f1": 0.5462143799794712,
+      "majority_baseline_accuracy": 0.5758293838862559,
+      "brier_score": 0.23040741488427177,
+      "direction_accuracy_classifier": 0.6220379146919431
+    },
+    {
+      "symbol": "PIBTL",
+      "direction_accuracy": 0.5468564650059312,
+      "balanced_accuracy": 0.5075686819445078,
+      "macro_f1": 0.45050508497713465,
+      "majority_baseline_accuracy": 0.5539739027283511,
+      "brier_score": 0.25324758509761347,
+      "direction_accuracy_classifier": 0.5468564650059312
+    },
+    {
+      "symbol": "PIOC",
+      "direction_accuracy": 0.5243179122182681,
+      "balanced_accuracy": 0.50926291450485,
+      "macro_f1": 0.4510372938606819,
+      "majority_baseline_accuracy": 0.5219454329774614,
+      "brier_score": 0.25251355744898046,
+      "direction_accuracy_classifier": 0.5243179122182681
+    },
+    {
+      "symbol": "PKGS",
+      "direction_accuracy": 0.5195729537366548,
+      "balanced_accuracy": 0.5036276002029426,
+      "macro_f1": 0.4124161645575502,
+      "majority_baseline_accuracy": 0.5195729537366548,
+      "brier_score": 0.2531316682783208,
+      "direction_accuracy_classifier": 0.5195729537366548
+    },
+    {
+      "symbol": "POL",
+      "direction_accuracy": 0.49110320284697506,
+      "balanced_accuracy": 0.4867514439152903,
+      "macro_f1": 0.3865659109991604,
+      "majority_baseline_accuracy": 0.5053380782918149,
+      "brier_score": 0.25500447822069283,
+      "direction_accuracy_classifier": 0.49110320284697506
+    },
+    {
+      "symbol": "POWER",
+      "direction_accuracy": 0.5527876631079478,
+      "balanced_accuracy": 0.5034883720930232,
+      "macro_f1": 0.4294083323608356,
+      "majority_baseline_accuracy": 0.5610913404507711,
+      "brier_score": 0.24870740373014572,
+      "direction_accuracy_classifier": 0.5527876631079478
+    },
+    {
+      "symbol": "PPL",
+      "direction_accuracy": 0.5290628706998813,
+      "balanced_accuracy": 0.5102536747273589,
+      "macro_f1": 0.44977961328337573,
+      "majority_baseline_accuracy": 0.5266903914590748,
+      "brier_score": 0.25116698332826426,
+      "direction_accuracy_classifier": 0.5290628706998813
+    },
+    {
+      "symbol": "PSEL",
+      "direction_accuracy": 0.6205673758865248,
+      "balanced_accuracy": 0.521503580948519,
+      "macro_f1": 0.47542839261258163,
+      "majority_baseline_accuracy": 0.6252955082742317,
+      "brier_score": 0.23021269988361764,
+      "direction_accuracy_classifier": 0.6205673758865248
+    },
+    {
+      "symbol": "PSO",
+      "direction_accuracy": 0.5361803084223014,
+      "balanced_accuracy": 0.5223067816675122,
+      "macro_f1": 0.46035236160204845,
+      "majority_baseline_accuracy": 0.5195729537366548,
+      "brier_score": 0.2533733767689117,
+      "direction_accuracy_classifier": 0.5361803084223014
+    },
+    {
+      "symbol": "PSX",
+      "direction_accuracy": 0.5539739027283511,
+      "balanced_accuracy": 0.5321372061482821,
+      "macro_f1": 0.4783347158036102,
+      "majority_baseline_accuracy": 0.5314353499406881,
+      "brier_score": 0.24984833457331243,
+      "direction_accuracy_classifier": 0.5539739027283511
+    },
+    {
+      "symbol": "PTC",
+      "direction_accuracy": 0.5705812574139977,
+      "balanced_accuracy": 0.5241832801853679,
+      "macro_f1": 0.48297980482515585,
+      "majority_baseline_accuracy": 0.568208778173191,
+      "brier_score": 0.24701687173486858,
+      "direction_accuracy_classifier": 0.5705812574139977
+    },
+    {
+      "symbol": "SAZEW",
+      "direction_accuracy": 0.5836298932384342,
+      "balanced_accuracy": 0.5527150015338992,
+      "macro_f1": 0.5155592811312507,
+      "majority_baseline_accuracy": 0.5480427046263345,
+      "brier_score": 0.24614109026208578,
+      "direction_accuracy_classifier": 0.5836298932384342
+    },
+    {
+      "symbol": "SCBPL",
+      "direction_accuracy": 0.5397390272835113,
+      "balanced_accuracy": 0.5240571621850161,
+      "macro_f1": 0.4405224554585511,
+      "majority_baseline_accuracy": 0.5195729537366548,
+      "brier_score": 0.24934374233614207,
+      "direction_accuracy_classifier": 0.5397390272835113
+    },
+    {
+      "symbol": "SEARL",
+      "direction_accuracy": 0.5195729537366548,
+      "balanced_accuracy": 0.4967666444326365,
+      "macro_f1": 0.4375046337103457,
+      "majority_baseline_accuracy": 0.5326215895610913,
+      "brier_score": 0.2541523938434153,
+      "direction_accuracy_classifier": 0.5195729537366548
+    },
+    {
+      "symbol": "SHFA",
+      "direction_accuracy": 0.5722748815165877,
+      "balanced_accuracy": 0.5275993256788774,
+      "macro_f1": 0.4698335638904114,
+      "majority_baseline_accuracy": 0.5592417061611374,
+      "brier_score": 0.24530954078856665,
+      "direction_accuracy_classifier": 0.5722748815165877
+    },
+    {
+      "symbol": "SNGP",
+      "direction_accuracy": 0.5527876631079478,
+      "balanced_accuracy": 0.5154292541389316,
+      "macro_f1": 0.4596420294857255,
+      "majority_baseline_accuracy": 0.5516014234875445,
+      "brier_score": 0.2492840379717073,
+      "direction_accuracy_classifier": 0.5527876631079478
+    },
+    {
+      "symbol": "SRVI",
+      "direction_accuracy": 0.5326215895610913,
+      "balanced_accuracy": 0.5089573781626762,
+      "macro_f1": 0.46536326877511075,
+      "majority_baseline_accuracy": 0.5373665480427046,
+      "brier_score": 0.2544945327363832,
+      "direction_accuracy_classifier": 0.5326215895610913
+    },
+    {
+      "symbol": "SSGC",
+      "direction_accuracy": 0.5765124555160143,
+      "balanced_accuracy": 0.5237040511430755,
+      "macro_f1": 0.4942416506875904,
+      "majority_baseline_accuracy": 0.5836298932384342,
+      "brier_score": 0.2410436103851463,
+      "direction_accuracy_classifier": 0.5765124555160143
+    },
+    {
+      "symbol": "SSOM",
+      "direction_accuracy": 0.6484560570071259,
+      "balanced_accuracy": 0.5678277697145622,
+      "macro_f1": 0.5549174238527916,
+      "majority_baseline_accuracy": 0.6294536817102138,
+      "brier_score": 0.2168957460455608,
+      "direction_accuracy_classifier": 0.6484560570071259
+    },
+    {
+      "symbol": "SYS",
+      "direction_accuracy": 0.5516014234875445,
+      "balanced_accuracy": 0.5110739669233223,
+      "macro_f1": 0.44953358208955224,
+      "majority_baseline_accuracy": 0.5539739027283511,
+      "brier_score": 0.2508741795312329,
+      "direction_accuracy_classifier": 0.5516014234875445
+    },
+    {
+      "symbol": "TGL",
+      "direction_accuracy": 0.5373665480427047,
+      "balanced_accuracy": 0.5067208564631245,
+      "macro_f1": 0.4348778207120364,
+      "majority_baseline_accuracy": 0.5397390272835112,
+      "brier_score": 0.25113251800033604,
+      "direction_accuracy_classifier": 0.5373665480427047
+    },
+    {
+      "symbol": "THALL",
+      "direction_accuracy": 0.5824436536180309,
+      "balanced_accuracy": 0.537334771590987,
+      "macro_f1": 0.47805530148455644,
+      "majority_baseline_accuracy": 0.5587188612099644,
+      "brier_score": 0.24207481699898847,
+      "direction_accuracy_classifier": 0.5824436536180309
+    },
+    {
+      "symbol": "THCCL",
+      "direction_accuracy": 0.5693950177935944,
+      "balanced_accuracy": 0.5549486803519061,
+      "macro_f1": 0.5079014867048863,
+      "majority_baseline_accuracy": 0.5219454329774614,
+      "brier_score": 0.24646544636288106,
+      "direction_accuracy_classifier": 0.5693950177935944
+    },
+    {
+      "symbol": "TRG",
+      "direction_accuracy": 0.5516014234875445,
+      "balanced_accuracy": 0.5031874203144922,
+      "macro_f1": 0.4588518599027253,
+      "majority_baseline_accuracy": 0.5705812574139977,
+      "brier_score": 0.25230167371021633,
+      "direction_accuracy_classifier": 0.5516014234875445
+    },
+    {
+      "symbol": "UBL",
+      "direction_accuracy": 0.504739336492891,
+      "balanced_accuracy": 0.49682870513418315,
+      "macro_f1": 0.42037157521867996,
+      "majority_baseline_accuracy": 0.5106635071090048,
+      "brier_score": 0.255360354082407,
+      "direction_accuracy_classifier": 0.504739336492891
+    },
+    {
+      "symbol": "UPFL",
+      "direction_accuracy": 0.58274231678487,
+      "balanced_accuracy": 0.5058534058534059,
+      "macro_f1": 0.41292847720915055,
+      "majority_baseline_accuracy": 0.5851063829787234,
+      "brier_score": 0.22446536207483886,
+      "direction_accuracy_classifier": 0.58274231678487
+    },
+    {
+      "symbol": "YOUW",
+      "direction_accuracy": 0.5800711743772242,
+      "balanced_accuracy": 0.5134651841685954,
+      "macro_f1": 0.4649710990949642,
+      "majority_baseline_accuracy": 0.5895610913404508,
+      "brier_score": 0.24110941443040357,
+      "direction_accuracy_classifier": 0.5800711743772242
+    }
+  ],
+  "gate_ablation": {
+    "A_best_model_only": {
+      "coverage": 1.0,
+      "mae_return": 0.017016312464088124
+    },
+    "C_full_evidence_gate": {
+      "coverage": 1.0,
+      "mae_return": 0.017016312464088124
+    }
+  },
+  "walk_forward": {
+    "folds": [
+      {
+        "fold": 1,
+        "model": "LightGBM",
+        "n": 15943,
+        "mae_return": 0.01643363702692065,
+        "rmse_return": 0.024988606260943957,
+        "direction_accuracy_classifier": 0.5553534466537038
+      },
+      {
+        "fold": 2,
+        "model": "LightGBM",
+        "n": 15545,
+        "mae_return": 0.016003030315612666,
+        "rmse_return": 0.03045497827938696,
+        "direction_accuracy_classifier": 0.5426182052106787
+      },
+      {
+        "fold": 3,
+        "model": "LightGBM",
+        "n": 16248,
+        "mae_return": 0.020511690739723205,
+        "rmse_return": 0.05315319227552359,
+        "direction_accuracy_classifier": 0.5543451501723289
+      },
+      {
+        "fold": 4,
+        "model": "XGBoost",
+        "n": 16257,
+        "mae_return": 0.017639646993368608,
+        "rmse_return": 0.03907438641563677,
+        "direction_accuracy_classifier": 0.5518853416989604
+      },
+      {
+        "fold": 5,
+        "model": "XGBoost",
+        "n": 16531,
+        "mae_return": 0.014650421178068385,
+        "rmse_return": 0.03136988818295303,
+        "direction_accuracy_classifier": 0.5738914766196842
+      }
+    ]
+  }
+}

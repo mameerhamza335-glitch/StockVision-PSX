@@ -1,0 +1,85 @@
+{
+  "source": "Yahoo Finance via yfinance",
+  "retrieved_utc": "2026-11-30T08:17:00.156543+00:00",
+  "pretest_end_exclusive": "2023-03-21",
+  "notes": "No price repair. Futures are vendor continuous/front-month series; roll effects and nonpositive oil prices need handling. Prior source date coverage is not a verified timestamp audit. No model fitted.",
+  "series": [
+    {
+      "name": "usd_pkr",
+      "ticker": "PKR=X",
+      "status": "ok",
+      "rows": 5173,
+      "first_date": "2007-01-01",
+      "last_date": "2026-11-27",
+      "pretest_prior_date_coverage_pct": 100.0,
+      "nonpositive_closes": 0,
+      "long_gaps_over_7_days": 0
+    },
+    {
+      "name": "wti_oil",
+      "ticker": "CL=F",
+      "status": "ok",
+      "rows": 5009,
+      "first_date": "2007-01-02",
+      "last_date": "2026-11-27",
+      "pretest_prior_date_coverage_pct": 100.0,
+      "nonpositive_closes": 1,
+      "long_gaps_over_7_days": 0
+    },
+    {
+      "name": "brent_oil",
+      "ticker": "BZ=F",
+      "status": "ok",
+      "rows": 4813,
+      "first_date": "2007-07-30",
+      "last_date": "2026-11-27",
+      "pretest_prior_date_coverage_pct": 99.8,
+      "nonpositive_closes": 0,
+      "long_gaps_over_7_days": 1
+    },
+    {
+      "name": "gold",
+      "ticker": "GC=F",
+      "status": "ok",
+      "rows": 5009,
+      "first_date": "2007-01-02",
+      "last_date": "2026-11-27",
+      "pretest_prior_date_coverage_pct": 100.0,
+      "nonpositive_closes": 0,
+      "long_gaps_over_7_days": 0
+    },
+    {
+      "name": "sp500",
+      "ticker": "^GSPC",
+      "status": "ok",
+      "rows": 5008,
+      "first_date": "2007-01-03",
+      "last_date": "2026-11-27",
+      "pretest_prior_date_coverage_pct": 100.0,
+      "nonpositive_closes": 0,
+      "long_gaps_over_7_days": 0
+    },
+    {
+      "name": "vix",
+      "ticker": "^VIX",
+      "status": "ok",
+      "rows": 5011,
+      "first_date": "2007-01-03",
+      "last_date": "2026-11-27",
+      "pretest_prior_date_coverage_pct": 100.0,
+      "nonpositive_closes": 0,
+      "long_gaps_over_7_days": 0
+    },
+    {
+      "name": "dollar_index",
+      "ticker": "DX-Y.NYB",
+      "status": "ok",
+      "rows": 5010,
+      "first_date": "2007-01-02",
+      "last_date": "2026-11-27",
+      "pretest_prior_date_coverage_pct": 100.0,
+      "nonpositive_closes": 0,
+      "long_gaps_over_7_days": 0
+    }
+  ]
+}

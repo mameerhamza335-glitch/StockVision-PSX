@@ -1,0 +1,12 @@
+{
+  "source_archive_sha256": "406c3138631f563a02ab906ec8a3950dbb3c7e61e86b41b17c8e3b33ee22eb34",
+  "rows": 29646,
+  "symbols": 12,
+  "sessions": 2472,
+  "invalid_bars": 25,
+  "missing_symbol_sessions": 18,
+  "raw_jumps": 6,
+  "adjusted_events": 6,
+  "remaining_large_jumps": 0,
+  "notes": "PSX-backed third-party snapshot; observed date union is a proxy calendar. Six specified share-count events only; smaller actions, rights, cash dividends and data revisions not reconciled. Split_close is forward-scaled research price, NOT current PKR quote or total-return adjusted close. Original data unchanged."
+}

@@ -1,0 +1,7 @@
+[data] train=30404 validation=8421
+[baseline_23feat] val MAE x0.25 = 0.013192 (raw 0.013231) bal-acc clf = 0.5062
+[A_causal_wavelet] val MAE x0.25 = 0.013192 (raw 0.013233) bal-acc clf = 0.5062
+[B] FAILED: incompatible merge keys [0] dtype('<M8[us]') and dtype('<M8[s]'), must be the same type
+[C_regime] val MAE x0.25 = 0.013192 (raw 0.013231) bal-acc clf = 0.5065
+[D] ranking: ['ret_1', 'close_pos_in_range', 'ret_5', 'turnover_log', 'dist_ma50', 'ret_3', 'range_ma5', 'range_pct', 'dist_ma20', 'vol_chg_5', 'ret_2', 'ma_ratio_5_20', 'vol_ma_ratio', 'vol_5', 'mom_20', 'overnight_gap', 'mom_10', 'ma_ratio_10_50', 'ret_10', 'ret_20', 'rsi_14', 'vol_20', 'vol_regime']
+[D_top16] val MAE x0.25 = 0.013190 (raw 0.013225) bal-acc clf = 0.5069

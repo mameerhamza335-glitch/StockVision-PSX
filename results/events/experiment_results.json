@@ -1,0 +1,100 @@
+{
+  "stage": "5b_announcement_events",
+  "smoke": false,
+  "window": [
+    "2021-01-01",
+    "2026-10-13"
+  ],
+  "cutoffs": {
+    "train": [
+      "2021-01-01T00:00:00.000000000",
+      "2024-06-13T00:00:00.000000000"
+    ],
+    "validation": [
+      "2024-06-14T00:00:00.000000000",
+      "2025-05-02T00:00:00.000000000"
+    ],
+    "calibration": [
+      "2025-05-05T00:00:00.000000000",
+      "2025-08-15T00:00:00.000000000"
+    ],
+    "test": [
+      "2025-08-18T00:00:00.000000000",
+      "2026-10-13T00:00:00.000000000"
+    ]
+  },
+  "validation": {
+    "Random Forest": {
+      "base": {
+        "n": 2653,
+        "mae": 0.020473705087888445,
+        "baseline_mae": 0.020371523482276485,
+        "skill_pct": -0.501590397501972,
+        "classifier_balanced_acc": 0.5255047912096908
+      },
+      "plus_events": {
+        "n": 2653,
+        "mae": 0.020452098838289502,
+        "baseline_mae": 0.020371523482276485,
+        "skill_pct": -0.39552935784659127,
+        "classifier_balanced_acc": 0.5202470824620233
+      }
+    },
+    "Stacking": {
+      "base": {
+        "n": 2653,
+        "mae": 0.020383152469446844,
+        "baseline_mae": 0.020371523482276485,
+        "skill_pct": -0.05708452379851181,
+        "classifier_balanced_acc": 0.5168260893790588
+      },
+      "plus_events": {
+        "n": 2653,
+        "mae": 0.020382176730900353,
+        "baseline_mae": 0.020371523482276485,
+        "skill_pct": -0.05229480570334566,
+        "classifier_balanced_acc": 0.5249933763388039
+      }
+    }
+  },
+  "test": {
+    "Random Forest": {
+      "base": {
+        "n": 3588,
+        "mae": 0.014244771960818782,
+        "baseline_mae": 0.014013631207085646,
+        "skill_pct": -1.6493994334335405,
+        "classifier_balanced_acc": 0.5276139418632304
+      },
+      "plus_events": {
+        "n": 3588,
+        "mae": 0.014239491675809516,
+        "baseline_mae": 0.014013631207085646,
+        "skill_pct": -1.611719799003053,
+        "classifier_balanced_acc": 0.5209124798606506
+      }
+    },
+    "Stacking": {
+      "base": {
+        "n": 3588,
+        "mae": 0.014080853765557837,
+        "baseline_mae": 0.014013631207085646,
+        "skill_pct": -0.4796940741397693,
+        "classifier_balanced_acc": 0.5297616666482925
+      },
+      "plus_events": {
+        "n": 3588,
+        "mae": 0.014088727206552071,
+        "baseline_mae": 0.014013631207085646,
+        "skill_pct": -0.5358782342470558,
+        "classifier_balanced_acc": 0.5248513664833979
+      }
+    }
+  },
+  "notes": [
+    "Announcements verified by inspection (20,884 rows, coverage 2021-2026); no event claim outside the window.",
+    "Lag-1 alignment: an announcement dated d first enters the NEXT session's row.",
+    "Arms differ only in features; selection on validation only."
+  ],
+  "runtime_seconds": 1609.9
+}

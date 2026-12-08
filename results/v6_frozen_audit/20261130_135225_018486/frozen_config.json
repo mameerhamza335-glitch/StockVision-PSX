@@ -1,0 +1,85 @@
+{
+  "start": "2023-03-21",
+  "stop": "2026-11-20",
+  "models": {
+    "1": {
+      "full": [
+        "logistic5",
+        1.0
+      ],
+      "selective": [
+        "logistic5",
+        0.65
+      ]
+    },
+    "3": {
+      "full": [
+        "macro_logistic5",
+        1.0
+      ],
+      "selective": [
+        "macro_sector5",
+        0.8
+      ]
+    },
+    "5": {
+      "full": [
+        "macro_sector5",
+        1.0
+      ],
+      "selective": [
+        "macro_logistic3",
+        0.8
+      ]
+    },
+    "10": {
+      "full": [
+        "macro_logistic5",
+        1.0
+      ],
+      "selective": [
+        "regime_logistic5",
+        0.8
+      ]
+    },
+    "15": {
+      "full": [
+        "macro_ensemble5",
+        1.0
+      ],
+      "selective": [
+        "macro_logistic3",
+        0.8
+      ]
+    },
+    "20": {
+      "full": [
+        "macro_sector5",
+        1.0
+      ],
+      "selective": [
+        "macro_ensemble5",
+        0.8
+      ]
+    }
+  },
+  "source_v6": "C:\\Users\\MASTER\\Downloads\\StockVision_AI_FYP_v2\\results\\accuracy_upgrade_v6\\20261130_134848_140022",
+  "macro_dir": "C:\\Users\\MASTER\\Downloads\\StockVision_AI_FYP_v2\\data\\macro_v6\\20261130_081649_476700",
+  "raw_sha256": "3f939987ce3c51b99436624d5ba162ac0fe9e357df298dc0b818c668c70f7eed",
+  "macro_hashes": {
+    "usd_pkr": "f9eb5b35074cff4e2551d86d4177fb9ba5fe4ae6ea7d9f28aa9cc4e2f5f5ad84",
+    "wti_oil": "ce6c4d7fadb29d64d4cdae4c30a96de786b5c213e3fbdd7dbdc049c57afe5ed6",
+    "brent_oil": "c4bcb948f3ea782e4011b3b776e357d976316bd7fc187a511f70e9213a3aff2a",
+    "gold": "f6eed68e2dd40e15193e41610fc24a68e654668e3683e9b6fb285660b2f425b2",
+    "sp500": "6cfc2c4387c884f166c3aa7f7b858d12ead953f6e3153261e24d385e0f7b6943",
+    "vix": "64144ac2b1b8a2165214a316ba3a5ccc1f1c5b5351c86c838beec5feaaeb0327",
+    "dollar_index": "8e5b70a5f9aa90554f9008fde660ce767f374ac673ffb4afc3fe33f8b2d7d7ea"
+  },
+  "index_sha256": "346bbc7d5c1240703836c197fd1115cd5b16e2c990ff592e07e8f2da0c8d0934",
+  "policy_sha256": "06a84138f57bb01ff4509ef372dab270a187ba2710ebe7a3f095db7bfeede3b6",
+  "script_hashes": {
+    "stockvision_accuracy_upgrade_v6.py": "af4eee04309facecf83b37d713987454079ae4d2b6ad1fb0142724e335e14bf3",
+    "stockvision_quality_pipeline.py": "7e9f82853a3eab3f50320e87135be28aac56943a9104bc7f9038c34bd60ba619"
+  },
+  "notes": "Historical audit, not fresh independent test of wider project. Frozen recipe refit and thresholds tuned only before test start. No test-period updates. Proxy session calendar and uncorrected prices. Macro dates strictly older, not timestamp-verified; data revisions not ruled out. Historical index/policy hashes recorded now, not available in prior V6 manifest. Main metrics conditional on observable endpoints; clean-path metrics retrospective only. Majority baseline is realized class prevalence, not a deployable forecaster. Direction only."
+}

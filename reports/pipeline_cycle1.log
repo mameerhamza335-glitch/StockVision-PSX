@@ -1,0 +1,42 @@
+[data] downloading period=max for 12 symbols ...
+[data] rows=55284 symbols_ok=['HBL', 'MCB', 'UBL', 'OGDC', 'PPL', 'MARI', 'PSO', 'FFC', 'EFERT', 'LUCK', 'SYS', 'SEARL'] sha256=2a74f14b1412e417...
+[data] symbols meeting >=750 rows: ['EFERT', 'FFC', 'HBL', 'LUCK', 'MARI', 'MCB', 'OGDC', 'PPL', 'PSO', 'SEARL', 'SYS', 'UBL']
+[features] panel with causal features: 52888 rows, 23 features
+[split] cutoffs: {'train': ('2008-03-10T00:00:00', '2019-08-15T00:00:00'), 'validation': ('2019-08-16T00:00:00', '2022-04-26T00:00:00'), 'calibration': ('2022-04-27T00:00:00', '2023-03-20T00:00:00'), 'test': ('2023-03-21T00:00:00', '2026-11-20T00:00:00')}
+[split] train: 30404 rows
+[split] validation: 8421 rows
+[split] calibration: 2807 rows
+[split] test: 11256 rows
+[validation] Persistence (baseline)                 MAE=0.01321 dirAcc=0.527 balAcc=0.500
+[validation] Ridge + Logistic                       MAE=0.01336 dirAcc=0.479 balAcc=0.488
+[validation] Random Forest                          MAE=0.01323 dirAcc=0.510 balAcc=0.517
+[validation] XGBoost                                MAE=0.01326 dirAcc=0.515 balAcc=0.523
+[validation] LightGBM                               MAE=0.01339 dirAcc=0.515 balAcc=0.520
+[validation] ExtraTrees (extra challenger)          MAE=0.01335 dirAcc=0.518 balAcc=0.524
+[validation] HistGradientBoosting (extra challenger) MAE=0.01325 dirAcc=0.492 balAcc=0.506
+[selection] Winner on validation: Random Forest
+[walk-forward] fold 1: Ridge + Logistic MAE=0.01161 skill=-0.009 dir=0.510
+[walk-forward] fold 2: XGBoost MAE=0.01473 skill=-0.000 dir=0.525
+[walk-forward] fold 3: Ridge + Logistic MAE=0.02341 skill=-0.023 dir=0.483
+[walk-forward] fold 4: Ridge + Logistic MAE=0.01539 skill=-0.015 dir=0.522
+[walk-forward] fold 5: Ridge + Logistic MAE=0.01413 skill=-0.014 dir=0.500
+
+================ FINAL TEST (untouched, unseen) ================
+{
+  "n": 11256,
+  "mae_return": NaN,
+  "rmse_return": NaN,
+  "mae_price_pkr": NaN,
+  "rmse_price_pkr": NaN,
+  "direction_accuracy": 0.4976012793176972,
+  "balanced_accuracy": 0.5112441924045691,
+  "macro_f1": 0.4782266765770734,
+  "majority_baseline_accuracy": 0.5304726368159204,
+  "brier_score": 0.248353624273802,
+  "skill_vs_persistence": 0.0,
+  "interval_coverage": 0.85545486851457,
+  "mean_interval_width": 0.054195392935836605
+}
+Winner: Random Forest
+Gate ablation: {"A_best_model_only": {"coverage": 1.0, "mae_return": NaN}, "C_full_evidence_gate": {"coverage": 1.0, "mae_return": NaN}}
+Walk-forward: {"mean_mae": 0.01585397277125539, "mean_skill_vs_persistence": -0.012096669086780976, "mean_direction_accuracy": 0.5080072274169206, "mean_balanced_accuracy": 0.5156142981766167}

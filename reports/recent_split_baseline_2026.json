@@ -1,0 +1,181 @@
+{
+  "source": "results/predictions.csv (Cycle 3, 2026-11-25)",
+  "winner_model": "Stacking (RF+XGB+LGBM+ET, Ridge meta) [seed-ensemble x3] x0.25",
+  "rows_2026_test": 2736,
+  "date_range_2026": [
+    "2026-01-01",
+    "2026-11-19"
+  ],
+  "symbols": [
+    "EFERT",
+    "FFC",
+    "HBL",
+    "LUCK",
+    "MARI",
+    "MCB",
+    "OGDC",
+    "PPL",
+    "PSO",
+    "SEARL",
+    "SYS",
+    "UBL"
+  ],
+  "n_up_days_share": 0.43128654970760233,
+  "majority_baseline_accuracy": 0.5687134502923976,
+  "winner_mae_return_2026": 0.014375263886334231,
+  "persistence_mae_return_2026": 0.014352989582965346,
+  "winner_skill_vs_persistence_2026": -0.0015518929516482594,
+  "winner_rmse_return_2026": 0.022126612180810478,
+  "persistence_rmse_return_2026": 0.022111787926296436,
+  "direction_accuracy_regressor_sign_2026": 0.4411549707602339,
+  "balanced_accuracy_regressor_sign_2026": 0.488812034334016,
+  "direction_accuracy_classifier_prob_gt_0.5_2026": 0.5723684210526315,
+  "balanced_accuracy_classifier_prob_gt_0.5_2026": 0.5181626072937998,
+  "winner_up_rate_regressor_sign": 0.8483187134502924,
+  "winner_up_rate_classifier": 0.10307017543859649,
+  "brier_score": 0.24565404203548352,
+  "per_symbol": [
+    {
+      "symbol": "EFERT",
+      "n": 228,
+      "mae_winner": 0.0112774145500388,
+      "mae_persistence": 0.011257471970997602,
+      "skill": -0.0017714971081053132,
+      "dir_acc_regressor": 0.40789473684210525,
+      "bal_acc_regressor": 0.48081841432225064,
+      "dir_acc_classifier": 0.5964912280701754,
+      "bal_acc_classifier": 0.5123081841432224
+    },
+    {
+      "symbol": "FFC",
+      "n": 228,
+      "mae_winner": 0.01122052620819866,
+      "mae_persistence": 0.011211085743282794,
+      "skill": -0.000842065178345619,
+      "dir_acc_regressor": 0.47368421052631576,
+      "bal_acc_regressor": 0.5114563106796117,
+      "dir_acc_classifier": 0.5701754385964912,
+      "bal_acc_classifier": 0.5268349514563107
+    },
+    {
+      "symbol": "HBL",
+      "n": 228,
+      "mae_winner": 0.01495770253237348,
+      "mae_persistence": 0.01495164814439047,
+      "skill": -0.0004049311436800096,
+      "dir_acc_regressor": 0.4473684210526316,
+      "bal_acc_regressor": 0.4923270638230896,
+      "dir_acc_classifier": 0.6096491228070176,
+      "bal_acc_classifier": 0.5519398756590855
+    },
+    {
+      "symbol": "LUCK",
+      "n": 228,
+      "mae_winner": 0.016980896193938357,
+      "mae_persistence": 0.016954698034133305,
+      "skill": -0.0015451858683834807,
+      "dir_acc_regressor": 0.43859649122807015,
+      "bal_acc_regressor": 0.4696545284780579,
+      "dir_acc_classifier": 0.5789473684210527,
+      "bal_acc_classifier": 0.5406162464985994
+    },
+    {
+      "symbol": "MARI",
+      "n": 228,
+      "mae_winner": 0.010819911665383623,
+      "mae_persistence": 0.01080021245511007,
+      "skill": -0.0018239650706346477,
+      "dir_acc_regressor": 0.4298245614035088,
+      "bal_acc_regressor": 0.505137395459976,
+      "dir_acc_classifier": 0.6096491228070176,
+      "bal_acc_classifier": 0.538231780167264
+    },
+    {
+      "symbol": "MCB",
+      "n": 228,
+      "mae_winner": 0.01219254741340536,
+      "mae_persistence": 0.012179902414010579,
+      "skill": -0.0010381856081405072,
+      "dir_acc_regressor": 0.4605263157894737,
+      "bal_acc_regressor": 0.48909681410454686,
+      "dir_acc_classifier": 0.5307017543859649,
+      "bal_acc_classifier": 0.5002319826786267
+    },
+    {
+      "symbol": "OGDC",
+      "n": 228,
+      "mae_winner": 0.013400720681067187,
+      "mae_persistence": 0.013387977414601262,
+      "skill": -0.0009518440367271008,
+      "dir_acc_regressor": 0.5,
+      "bal_acc_regressor": 0.5058497536945813,
+      "dir_acc_classifier": 0.5263157894736842,
+      "bal_acc_classifier": 0.5187807881773399
+    },
+    {
+      "symbol": "PPL",
+      "n": 228,
+      "mae_winner": 0.017418845294188582,
+      "mae_persistence": 0.017391112774568892,
+      "skill": -0.0015946374438007282,
+      "dir_acc_regressor": 0.4473684210526316,
+      "bal_acc_regressor": 0.4859375,
+      "dir_acc_classifier": 0.543859649122807,
+      "bal_acc_classifier": 0.493125
+    },
+    {
+      "symbol": "PSO",
+      "n": 228,
+      "mae_winner": 0.01419672177786137,
+      "mae_persistence": 0.014159192050641433,
+      "skill": -0.002650555701604107,
+      "dir_acc_regressor": 0.39473684210526316,
+      "bal_acc_regressor": 0.4596697364242617,
+      "dir_acc_classifier": 0.5701754385964912,
+      "bal_acc_classifier": 0.502540489044141
+    },
+    {
+      "symbol": "SEARL",
+      "n": 228,
+      "mae_winner": 0.017323492631604445,
+      "mae_persistence": 0.017301298836069994,
+      "skill": -0.0012827820468703788,
+      "dir_acc_regressor": 0.45614035087719296,
+      "bal_acc_regressor": 0.5150841536995872,
+      "dir_acc_classifier": 0.5877192982456141,
+      "bal_acc_classifier": 0.5349317243569387
+    },
+    {
+      "symbol": "SYS",
+      "n": 228,
+      "mae_winner": 0.014958371215811183,
+      "mae_persistence": 0.014925218989565898,
+      "skill": -0.0022212220985475817,
+      "dir_acc_regressor": 0.40350877192982454,
+      "bal_acc_regressor": 0.4595588235294118,
+      "dir_acc_classifier": 0.5657894736842105,
+      "bal_acc_classifier": 0.49888107416879796
+    },
+    {
+      "symbol": "UBL",
+      "n": 228,
+      "mae_winner": 0.017756016472139712,
+      "mae_persistence": 0.017716056168211862,
+      "skill": -0.002255598173116713,
+      "dir_acc_regressor": 0.4342105263157895,
+      "bal_acc_regressor": 0.4894736842105263,
+      "dir_acc_classifier": 0.5789473684210527,
+      "bal_acc_classifier": 0.512781954887218
+    }
+  ],
+  "headline_full_test_for_context": {
+    "n": 11244,
+    "mae_return": 0.01563682328579149,
+    "skill_vs_persistence": -0.00025044483034575293,
+    "direction_accuracy": 0.48256848096762717,
+    "balanced_accuracy": 0.5041905559957724,
+    "direction_accuracy_classifier": 0.5378868729989328,
+    "balanced_accuracy_classifier": 0.5128394391000122,
+    "persistence_test_mae": 0.01563290810477338
+  }
+}
