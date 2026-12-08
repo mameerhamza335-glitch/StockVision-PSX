@@ -231,9 +231,11 @@ def sync_kse100_panel(dry_run: bool = False) -> pd.Timestamp | None:
     if not KSE100_PANEL.exists():
         return None
     kpanel = pd.read_csv(KSE100_PANEL, parse_dates=["date"])
-    last_dt = kpanel["date"].max()
+    counts = kpanel.groupby("date")["symbol"].nunique()
+    full_dates = counts[counts >= 20].index
+    last_full_dt = pd.Timestamp(full_dates.max()) if len(full_dates) else kpanel["date"].max()
     syms = sorted(kpanel["symbol"].dropna().unique().tolist())
-    start_str = (last_dt + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
+    start_str = (last_full_dt + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
     end_str = (pd.Timestamp.today() + pd.Timedelta(days=2)).strftime("%Y-%m-%d")
     if start_str >= end_str:
         return last_dt
@@ -263,7 +265,7 @@ def sync_kse100_panel(dry_run: bool = False) -> pd.Timestamp | None:
         df_s["symbol"] = s
         if "adj_close" not in df_s.columns:
             df_s["adj_close"] = df_s["close"]
-        df_s = df_s[df_s["date"] > last_dt]
+        df_s = df_s[df_s["date"] > last_full_dt]
         ok = (df_s["close"] > 0) & (df_s["open"] > 0) & (df_s["adj_close"] > 0) & (df_s["volume"] >= 0)
         df_s = df_s.loc[ok, ["date", "open", "high", "low", "close", "adj_close", "volume", "symbol"]]
         if not df_s.empty:
@@ -276,7 +278,7 @@ def sync_kse100_panel(dry_run: bool = False) -> pd.Timestamp | None:
         kpanel.to_csv(KSE100_PANEL, index=False)
         print(f"  [KSE-100 Sync] Added {len(add_df)} new bars -> latest {kpanel['date'].max()}")
         return pd.Timestamp(kpanel["date"].max())
-    return last_dt
+    return last_full_dt
 
 
 def run_sequential_update(dry_run: bool = False) -> None:
