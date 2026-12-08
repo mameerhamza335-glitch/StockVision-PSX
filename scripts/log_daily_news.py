@@ -19,13 +19,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from stockvision.config import ROOT
 from stockvision.news.keys import load_newsapi_key
 from stockvision.news.live import (append_to_log, fetch_hf_announcements,
-                                   fetch_newsapi_headlines)
+                                   fetch_newsapi_headlines, fetch_psx_rss_headlines)
 
 
 def main() -> None:
     log = ROOT / "data" / "news" / "live_log.csv"
     now = datetime.now(timezone.utc).isoformat()
     total = 0
+    rss_added = append_to_log(fetch_psx_rss_headlines(), log, now)
+    print(f"psx/dawn rss: +{rss_added} new headlines")
+    total += rss_added
     key = load_newsapi_key()
     if key:
         added = append_to_log(fetch_newsapi_headlines(key), log, now)

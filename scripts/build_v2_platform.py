@@ -75,7 +75,9 @@ def compute_market_sentiment(panel: pd.DataFrame) -> dict:
     recent_headlines = []
     if news_path.exists():
         ndf = pd.read_csv(news_path, dtype=str).fillna("")
-        # Score latest 100 headlines
+        ndf["_dt"] = pd.to_datetime(ndf["published_at"], errors="coerce", utc=True)
+        ndf = ndf.sort_values("_dt", ascending=True, na_position="first")
+        # Score latest 100 real headlines chronologically
         tail = ndf.tail(100)
         results = analyzer.analyze_batch(tail["title"].tolist())
         if results:

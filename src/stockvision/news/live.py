@@ -17,9 +17,12 @@ never duplicates a headline.
 """
 from __future__ import annotations
 
+import email.utils
 import json
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import timezone
 from pathlib import Path
 
 import pandas as pd
@@ -51,7 +54,7 @@ def append_to_log(rows: list[dict], path, fetched_at: str) -> int:
     return len(new)
 
 
-def fetch_newsapi_headlines(api_key: str, query: str = "PSX OR \"Pakistan Stock Exchange\" OR KSE-100",
+def fetch_newsapi_headlines(api_key: str, query: str = '"Pakistan Stock Exchange" OR "KSE-100" OR "KSE100" OR "PSX stock"',
                             page_size: int = 100) -> list[dict]:
     params = urllib.parse.urlencode({"q": query, "language": "en",
                                      "sortBy": "publishedAt",
@@ -65,6 +68,45 @@ def fetch_newsapi_headlines(api_key: str, query: str = "PSX OR \"Pakistan Stock 
              "title": a.get("title", ""), "ticker": "",
              "url": a.get("url", "")}
             for a in payload.get("articles", [])]
+
+
+def fetch_psx_rss_headlines() -> list[dict]:
+    """Fetch live Pakistan Stock Exchange & Business headlines from Google News RSS + Dawn Business RSS."""
+    feeds = [
+        ("google_news_psx", "https://news.google.com/rss/search?q=%22Pakistan+Stock+Exchange%22+OR+%22KSE-100%22&hl=en-PK&gl=PK&ceid=PK:en"),
+        ("dawn_business", "https://www.dawn.com/feeds/business"),
+    ]
+    rows: list[dict] = []
+    for src, url in feeds:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            xml_bytes = urllib.request.urlopen(req, timeout=15).read()
+            root = ET.fromstring(xml_bytes)
+            for item in root.findall(".//item"):
+                title = (item.findtext("title") or "").strip()
+                link = (item.findtext("link") or "").strip()
+                pub_raw = (item.findtext("pubDate") or "").strip()
+                if not title:
+                    continue
+                try:
+                    dt = email.utils.parsedate_to_datetime(pub_raw)
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    pub_iso = dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                except Exception:
+                    pub_iso = pub_raw
+                tl = title.lower()
+                tkr = "KSE-100" if ("kse-100" in tl or "kse 100" in tl) else ("PSX" if ("psx" in tl or "stock exchange" in tl) else "PK-BIZ")
+                rows.append({
+                    "source": src,
+                    "published_at": pub_iso,
+                    "title": title,
+                    "ticker": tkr,
+                    "url": link,
+                })
+        except Exception:
+            continue
+    return rows
 
 
 def _parse_hf_date(value: str) -> str:
