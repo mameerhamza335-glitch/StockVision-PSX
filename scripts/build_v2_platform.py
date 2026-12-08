@@ -669,6 +669,25 @@ def main():
     OUT_PATH.write_text(json.dumps(payload, indent=2), encoding="utf-8")
     print(f"[saved] {OUT_PATH}")
 
+    # Export compact last-180-candle OHLC bundle for Android APK / static fallback
+    ohlc_map = {}
+    for sym, g in panel.groupby("symbol"):
+        tail = g.sort_values("date").tail(180)
+        ohlc_map[sym] = [
+            {
+                "date": str(pd.Timestamp(r["date"]).date()),
+                "open": round(float(r["open"]), 2),
+                "high": round(float(r["high"]), 2),
+                "low": round(float(r["low"]), 2),
+                "close": round(float(r["close"]), 2),
+                "volume": int(float(r["volume"])) if pd.notna(r["volume"]) else 0,
+            }
+            for _, r in tail.iterrows()
+        ]
+    ohlc_path = ROOT / "results" / "ohlc_mobile.json"
+    ohlc_path.write_text(json.dumps(ohlc_map, separators=(",", ":")), encoding="utf-8")
+    print(f"[saved] {ohlc_path} ({ohlc_path.stat().st_size / 1024:.1f} KB)")
+
 
 if __name__ == "__main__":
     main()

@@ -32,6 +32,7 @@ jobs:
           mkdir -p mobile_app/www/results mobile_app/www/results/risk mobile_app/www/results/portfolio mobile_app/www/data/processed
           cp -r frontend/* mobile_app/www/
           [ -f results/v2_platform_data.json ] && cp results/v2_platform_data.json mobile_app/www/results/ || true
+          [ -f results/ohlc_mobile.json ] && cp results/ohlc_mobile.json mobile_app/www/results/ || true
           [ -f results/v2_universe_benchmark.json ] && cp results/v2_universe_benchmark.json mobile_app/www/results/ || true
           [ -f results/v3_no_compromise_results.json ] && cp results/v3_no_compromise_results.json mobile_app/www/results/ || true
           [ -f results/v3_h40_h60_results.json ] && cp results/v3_h40_h60_results.json mobile_app/www/results/ || true

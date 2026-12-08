@@ -85,7 +85,7 @@ function renderTopCards() {
   const sCls = s.score >= 60 ? "pill-up" : (s.score <= 38 ? "pill-down" : "pill-amber");
   document.getElementById("sentScore").innerHTML = `<span>${s.score}/100</span> <span class="pill ${sCls}">${s.label}</span>`;
   document.getElementById("sentDrivers").innerHTML =
-    `Breadth (5d): <strong>${d.breadth_5d_pct}%</strong> advancing · 20d Trend: <strong>${d.market_return_20d_pct >= 0 ? "+" : ""}${d.market_return_20d_pct}%</strong> · News: <strong>${d.news_counts.positive}+ / ${d.news_counts.negative}-</strong>`;
+    `Breadth (5d): <strong>${d.breadth_5d_pct}%</strong> advancing · 20d Trend: <strong>${d.market_return_20d_pct >= 0 ? "+" : ""}${d.market_return_20d_pct}%</strong> · News: <strong>${d.news_counts.positive} Positive / ${d.news_counts.negative} Negative</strong>`;
 
   renderIndexCard();
 
@@ -206,8 +206,18 @@ async function selectStock(sym) {
 
 async function loadAndDrawChart(sym) {
   if (!OHLC_CACHE[sym]) {
-    const r = await loadJSON([`${API}/api/v2/ohlc?symbol=${sym}&limit=365`, `${API}/api/v1/ohlc?symbol=${sym}&limit=365`]);
-    if (r && r.candles) OHLC_CACHE[sym] = r.candles;
+    if (!GH_RAW) {
+      const r = await loadJSON([`${API}/api/v2/ohlc?symbol=${sym}&limit=365`, `${API}/api/v1/ohlc?symbol=${sym}&limit=365`]);
+      if (r && r.candles) OHLC_CACHE[sym] = r.candles;
+    }
+    if (!OHLC_CACHE[sym]) {
+      const cb = `?t=${Date.now()}`;
+      const gh = GH_RAW ? [`${GH_RAW}/results/ohlc_mobile.json${cb}`] : [];
+      const mob = await loadJSON([...gh, `results/ohlc_mobile.json${cb}`, `../results/ohlc_mobile.json${cb}`]);
+      if (mob && typeof mob === "object") {
+        Object.assign(OHLC_CACHE, mob);
+      }
+    }
   }
   const all = OHLC_CACHE[sym] || [];
   const candles = all.slice(-TIMEFRAME);
