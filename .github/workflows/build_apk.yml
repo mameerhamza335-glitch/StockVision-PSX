@@ -40,21 +40,31 @@ jobs:
           [ -f results/daily_learning_summary.json ] && cp results/daily_learning_summary.json mobile_app/www/results/ || true
           echo "window.GITHUB_REPO = '${{ github.repository }}';" > mobile_app/www/config.js
 
+      - name: Setup Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+
       - name: Install Capacitor & build Android project
         working-directory: mobile_app
         run: |
           npm install
           npx cap add android
           npx cap sync android
+          python3 -c "
+          from pathlib import Path
+          bg = Path('android/build.gradle')
+          txt = bg.read_text()
+          mirror = \"maven { url 'https://maven-central.storage-download.googleapis.com/maven2' }\"
+          bg.write_text(txt.replace('mavenCentral()', f'{mirror}\n        mavenCentral()'))
+          "
 
       - name: Build Debug APK
         working-directory: mobile_app/android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug
+          ./gradlew assembleDebug --no-daemon --max-workers=2 || (sleep 15 && ./gradlew assembleDebug --no-daemon --max-workers=1)
 
-      - name: Upload StockVision-PSX.apk
+      - name: Upload PSX-Pulse.apk
         uses: actions/upload-artifact@v4
         with:
-          name: StockVision-PSX-APK
+          name: PSX-Pulse-APK
           path: mobile_app/android/app/build/outputs/apk/debug/app-debug.apk
