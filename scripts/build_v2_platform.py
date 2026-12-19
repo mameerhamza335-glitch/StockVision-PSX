@@ -88,7 +88,7 @@ def compute_market_sentiment(panel: pd.DataFrame) -> dict:
                 "negative": sum(1 for r in results if r.label == "NEGATIVE"),
                 "total": len(results),
             }
-            for (_, row), res in zip(tail.tail(30).iloc[::-1].iterrows(), results[-30:][::-1]):
+            for (_, row), res in zip(tail.iloc[::-1].iterrows(), results[::-1]):
                 tkr = row["ticker"] or "PSX"
                 src = (row["source"] or "PSX Feed").replace("_", " ").title()
                 if res.label == "POSITIVE":

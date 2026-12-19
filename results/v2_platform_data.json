@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:22:48.529222",
+  "generated_at": "2026-12-19T23:26:53.451409",
   "winner_universe": "KSE-100",
   "universe_scores": {
     "KSE-30": {
@@ -234,7 +234,7 @@
   ],
   "market_sentiment": {
     "as_of": "2026-12-07",
-    "score": 76,
+    "score": 75,
     "label": "Bullish",
     "drivers": {
       "breadth_1d_pct": 100.0,
@@ -246,15 +246,815 @@
       "above_ma200": true,
       "ann_vol_20d_pct": 14.3,
       "calm_volatility": true,
-      "news_lexicon_score": 0.072,
+      "news_lexicon_score": 0.02,
       "news_counts": {
-        "positive": 26,
-        "neutral": 60,
-        "negative": 14,
+        "positive": 16,
+        "neutral": 72,
+        "negative": 12,
         "total": 100
       }
     },
     "recent_headlines": [
+      {
+        "title": "PM's fuel scheme to conclude on Dec 20 after providing Rs80bn in relief",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-19",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Pakistan agrees to five new IMF benchmarks",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-19",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Pakistan\u2019s freelance economy brings in nearly $1bn in five months",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-19",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052316/pakistans-freelance-economy-brings-in-nearly-1bn-in-five-months",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Flour prices stay elevated despite wheat imports",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-19",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "SBP launches Economic Data Matrix",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-19",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052309/sbp-launches-economic-data-matrix",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Two energy firms reject tax liability",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-19",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052304/two-energy-firms-reject-tax-liability",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Shehbaz pledges maximum support to promote SMEs",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-19",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052290/shehbaz-pledges-maximum-support-to-promote-smes",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX modestly higher amid cautious trading - The Express Tribune",
+        "summary": "Positive corporate/market signal for PSX (score +0.50) via Google News Psx.",
+        "ticker": "PSX",
+        "date": "2026-12-18",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnFkMU5LaXN4dktuTFdsdWE4NkZ4NHBVZk1xUzBzMEZRSFp5c0xNc2VSZFp2V0RUX3RCMHJGb3llRkg3WHZRcnp3VGw3TWE5MXBscE9tcUVFTjF2SFU2azBES3J3dGRPdTgxd0NWRWZOOTI1Nm9qTzdRcXhsYnlLUXRtSVHSAYwBQVVfeXFMUEVSQVFZUXE0SUp0cVRIOFpFM2VTT2d2eEdDU0JoNThjREZoTFJuekd0aURFQnAwX3JHTHpiUFlyaDdBNGxoOFA2WGxSeTdPYndQa1lyMmRVVkxLTzlJM19hSlpVV1dGdEsyOVhJZFlzV01wcWpKbmFNaEpPQkRBMzVmX3JGd0FTUkw4VE0?oc=5",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "Govt keeps petrol. diesel prices unchanged",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052164/govt-keeps-petrol-diesel-prices-unchanged",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX loses 1,322 points over week despite Friday rebound - The Express Tribune",
+        "summary": "Routine PSX disclosure/update for PSX via Google News Psx.",
+        "ticker": "PSX",
+        "date": "2026-12-18",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOekdRUnFSR3pzVXB0bm5TNGtsaF9pMUhXYWU4d3dzUjluOS04RkVRVkxSbkI1MlhrU1RiQ1MxaC1GM3h6cnJ4N3Zoa0QyYS1iOE5pUlFSZ2daOE54OWNteU9CcmdIZ2VwRWdyeEY3RnAxTE5zd25GeHkxVnk2a3c3OFZvWHN0cGZGNnliQW80c0RXTjRMYkHSAZ4BQVVfeXFMT3RrNmo5NGRjUDVtaVNxclIxazF5Z3RfaFA5OTBlMDZCT0dfMXlXX2NkTmRwRVE1SlBJclBiS245Tm5oUHlSZXBlYzUyZzUwbkVyS0pIbUIwQ0ZqVV9BcC1mYUNQRnJqak10YlNTbEFTVnJuOU1CMEV1OTd2YlBNX3lPU0FXeEpva2FjeFlRZC1wRkZZU2dES0ZsdmV2SkE?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Pakistan, ADB sign two programme loan agreements worth $750 million",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052159/pakistan-adb-sign-two-programme-loan-agreements-worth-750-million",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: KSE-100 Index gains nearly 200 points amid range-bound trading - Investify",
+        "summary": "Positive corporate/market signal for KSE-100 (score +0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-18",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZEg3RVVXbHI5U0NZRjlGSzI5OFdWam40cHhLS0ZJenU5UUxVMm1YX2dGQXJLSFV6VWxWcXJSUFNCNVhwTTBSSWNveVVNVEFWRkM5ak5XN1B6Ukg2a1hqUmJuT2dCaVFlLUpvc3NTRW9SZmNiRWZUQVQwZmotSDhwTWNEMWliVmlzX0hVMTlwYk1BeFpQRHljTXFWd0RieVktSUF5SmlHMUljTGpPdmc?oc=5",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "PSX: volatility at bourse, KSE-100 gains nearly 200 points - Investify",
+        "summary": "Positive corporate/market signal for KSE-100 (score +0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-18",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU214S2xzOGFONkZ1V1NwLTBjTTZMN2pPd1lxc0pLbmVucGtsWVVxbXBMemFmVnFjc0hZYlh4UlphZGJtX3ozRDlBS0xmWGxyMkZwdkJ3aHg4VmpOSFRxZFk4TTIyS09mRkx3Sng2UUxXNm1heWYzM0gyUXNNdWRCcWpSNzN3Tl9LemxaZzNVTWRsVXhnVm96NUswSE5qODI1?oc=5",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "Short-term inflation rises 8.78pc on higher food, energy prices",
+        "summary": "Positive corporate/market signal for PK-BIZ (score +0.67) via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
+        "label": "POSITIVE",
+        "score": 0.667
+      },
+      {
+        "title": "KSE100PR - KSE 100 Price Action Index Technical Analysis - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-18",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95OUFnWWhmVmdpR0Jid3BYbU12ZXFiT2h5ZjFwRFZZbXQ5NlczcVc5VmZ4RWdraVRpWnRMX01hcmhtVFhIZVRsVFBoaDM3akxwZGd4YjNHWjJISllTVVNVVm93?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "KSE100PR - KSE 100 Price Action Index Constituents - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-18",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCOXdRWUxMMGc4bk5Xeklfb2otLWF3OGFscF9Za2J6OXl1bFQ4YnRSWE5FYUxWSF9FZGF4eWJ4anVIaHlLLUxHQ25QWFl1Tjd2UUY5cVNyV3NEd0FlRjV0cW5xTzA?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: KSE-100 Index gains nearly 200 points amid range-bound trading - Business Recorder",
+        "summary": "Positive corporate/market signal for KSE-100 (score +0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-18",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOU44ZmtuYlpGTmc0Y1dfNWRhTGpOQ2paeVN4TVROeWFmX1lPSVBTQkE4NVFUMDYycndKX3FISi01SndzUm8wdzgwLUUwQldJUm1EakY3SnRSSEtXaHNrX1UyVmFOWTJ3dWFNenRhZTdsV2FpYTRxREF6eXhVNmhlTlNrZGhhaUNHeWJ1QzlhMUd3LThyOWhacXhvdHY3bzhiMk5XOXVuZ3g2d9IBVkFVX3lxTFBBSlhuaE9YNTBkNFprMmg2b2ZaMjJhTHJ1elYtTTBvQ3hLNmgyWWZaRDRETWxod2IzU0pMWE0xMk9CaE8xdnBCMDNZU2FDdFptUWw0ZVVR?oc=5",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "PSX: volatility at bourse, KSE-100 trades flat - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-18",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXBGcTZhVnQ3Rmo0S3h6Z0pVcDVlOWk3V09oTkxydWlLNEZaNDVYVnVjTlQwanE2MFNab2ptMmpraF9HZERVWmZoXzB5NDNwdzJycngzNGxYRU9nemgxU1Nwa0UyblJkVDllWmJMTVViVlNRME1QQTRYa0hBcmd3cTJBT190T0tGY1AwX1VOcjc?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: KSE-100 Index gains nearly 200 points amid range-bound trading - Business Recorder",
+        "summary": "Positive corporate/market signal for KSE-100 (score +0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-18",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44ajRtVFEzWWNtMl9vU3J6SV9JTkd4X3ZWRk1PVXpzaXotSVVCUWZZQXFaTGk3bHpRVm1FWTBESjhjbFJRNXd4ZEthekhlNkdZ0gFWQVVfeXFMUEFKWG5oT1g1MGQ0WmsyaDZvZloyMmFMcnV6Vi1NMG9DeEs2aDJZZlpENERNbGh3YjNTSkxYTTEyT0JoTzF2cEIwM1lTYUN0Wm1RbDRlVVE?oc=5",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "pypsx 2.9.1",
+        "summary": "Routine PSX disclosure/update for PSX via Newsapi.",
+        "ticker": "PSX",
+        "date": "2026-12-18",
+        "source": "Newsapi",
+        "url": "https://pypi.org/project/pypsx/2.9.1/",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Equities lose another 912 points on uncertainty",
+        "summary": "Cautionary/negative signal for PK-BIZ (score -0.50) via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052015/equities-lose-another-912-points-on-uncertainty",
+        "label": "NEGATIVE",
+        "score": -0.5
+      },
+      {
+        "title": "FBR says mandatory for companies to submit financial statements in electronically readable format",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052095/fbr-says-mandatory-for-companies-to-submit-financial-statements-in-electronically-readable-format",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Federation of Pakistan Chambers of Commerce and Industry elects new chief",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052024/federation-of-pakistan-chambers-of-commerce-and-industry-elects-new-chief",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Textile exports rise 7.21pc YoY in first five months of FY27",
+        "summary": "Positive corporate/market signal for PK-BIZ (score +0.50) via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052093/textile-exports-rise-721pc-yoy-in-first-five-months-of-fy27",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "Current account turns red in November, posting $158m deficit",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052091/current-account-turns-red-in-november-posting-158m-deficit",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Planning minister eyes $100bn export target",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052087/planning-minister-eyes-100bn-export-target",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Large-scale manufacturing contracts by 1.41pc in October",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052031/large-scale-manufacturing-contracts-by-141pc-in-october",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "State Bank governor stresses reforms for foreign direct investment",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052032/state-bank-governor-stresses-reforms-for-foreign-direct-investment",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Pakistan, China agree to deepen maritime cooperation",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-18",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2052063/pakistan-china-agree-to-deepen-maritime-cooperation",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Profit-taking drags PSX below 169,000 - The Express Tribune",
+        "summary": "Positive corporate/market signal for PSX (score +0.50) via Google News Psx.",
+        "ticker": "PSX",
+        "date": "2026-12-17",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvUlhsTE1kdVVEMW9PeW5wTEx0TUtmR0kyLU9aMk5oVm0wd2hZMDY1NTB6SkVZXzRSUHUzZkNOdkJhQktPRlp1cjJPZkpBcUFYR3kxMHJMRjQ1Q3V4N2ZIa2VnRGdEUE42RFZFV0dTV3JNRmpZRzB6MDFmZ0lMUdIBhgFBVV95cUxQdnUtQ2NweXNVSUl5S0RUbkpoOFZMOFZoUUFBazNDMTB3XzlHazZHUzhtY2RHTFhoWG8ydGdzdms2U3lvZjdpQnc2c0pJR2x6cjZKcVhIYkpzbzdIc0VTU0g2aWxMbkdNem1jVHQ4ZDFjNW5DVmgxTm9Ia0Z4OHc3YU1scmJ1UQ?oc=5",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "Govt cuts petrol price by Rs5 per litre, diesel by Re1 per litre",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-17",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2051900/govt-cuts-petrol-price-by-rs5-per-litre-diesel-by-re1-per-litre",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX KSE-100 Plunges 1,910 Points Amid Selling | BolNews",
+        "summary": "Routine PSX disclosure/update for PSX via Newsapi.",
+        "ticker": "PSX",
+        "date": "2026-12-17",
+        "source": "Newsapi",
+        "url": "https://www.bolnews.com/business/kse-100-plunges-1910-points-as-selling-pressure-hits-psx",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Ogra notifies 8pc cut in RLNG rate due to easing oil prices",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-17",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2051897/ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing-oil-prices",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: Stock closes lower as KSE-100 index declines over 900 points - ARYnews.tv",
+        "summary": "Cautionary/negative signal for KSE-100 (score -0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-17",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUzBTWkVURUVJSUQydjhaVTZzWndfR3c2SG4tUV9zYXQ5Qk9JTnJZaDdpa2Y5WHd5NmpxcHBQTXJxUG9tZGRWNFRZd3dtTGtrMUhwV3dTbHNCNmFESERVYkU4M0NHTHp1TU45OThHcXdLT295MjdNVjhfYW1hTUgyZTVVNTZmSXpidHE0?oc=5",
+        "label": "NEGATIVE",
+        "score": -0.5
+      },
+      {
+        "title": "PM orders coordinated action to remove obstacles facing value-added textile sector",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-17",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2051881/pm-orders-coordinated-action-to-remove-obstacles-facing-value-added-textile-sector",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Bank of England wrong-foots investors by holding rates but could move in February",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-17",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2051882/bank-of-england-wrong-foots-investors-by-holding-rates-but-could-move-in-february",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Pakistan oil refineries records lowest profits among nine major industries",
+        "summary": "Positive corporate/market signal for PSX (score +0.50) via Newsapi.",
+        "ticker": "PSX",
+        "date": "2026-12-17",
+        "source": "Newsapi",
+        "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-oil-refineries-records-lowest-profits-among-nine-major-industries/articleshow/136819894.cms",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "PSX closes lower: KSE-100 down 911.74 points at 168,899.44 - Investify",
+        "summary": "Cautionary/negative signal for KSE-100 (score -0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-17",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGg1eC1HTjYySjBaREpROEVoR3F6UHpjZU80WE9qcnI2ZkFGRU9fcm8yUU9PVFdhcUo1WlZYeTExNXZvS19RNlprZlhRTXRYaExOTlA5Z0VsUFEzRmpDQS1ZLW90YTd0TFZQbUZJa3ZsMGg4YUQwWVNhdXI5SUlCRlJrZkxYdWJXc1I3M0JaWEdsYnluOU9aUzFYRkh3ZVo4SXc?oc=5",
+        "label": "NEGATIVE",
+        "score": -0.5
+      },
+      {
+        "title": "PSX: selling continues at bourse, KSE-100 loses over 900 points - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-17",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSUNUREE5Z3pLSXRvOGNQU3oxY3VXQ3ltR0xzc00waU93WDlpZlRBU0IxYWNlZjktRXpCSEVjRzlaSzQ3N0Q1S0w0Nko2ZDQwTXJ5a3BWVVRuQTdYVFNESV9Ea3FWak1fVkRPLThMaU02NzVRR01SUnJEenFnUHdkcDllWW9sUFJ1ZXg1YlZrZWN2UUEzUVh4SWdUNDFlMXcwajViajZKSQ?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "KSE-100 index drops over 1,400 points amid continued selling pressure - The Express Tribune",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-17",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdGdhbkZjRW14RjQtazJyb2FMSXREY1FoN2ZTYkZnVkhXbG9ybXFoOU1jS19vR0R1bDlXZDkwYk5fNVNVaHg1WFJidlgxNDhLMlMzcXBubHR1UVBkV0NHVlBPNWtxd2VieUdPbjJlX2V6dVh3SGdKQXhoX005SG9rUHRNQVVPX3VZTUlCRGxJdmJsZnhxeXhEcFh4V1JFakllX2gwMXp2UTTSAbABQVVfeXFMTjFqTmpJa0s3RjlSMkVUQy12SC14elQ0dWdobEpEYzREZzRERlhKaXN3MXRNQWtJMjJhUmxEVkZHa2JrMUlFQ1d0ZzlmVHFkZklxT2FNeXQ5LS1GZ1BaUHp4WnhPUXVGUDV6eWFhZ2VuSTBYaGg4aE5Pa0dWd3FpOWozS2xuZkhGbGNmcVRESDY1NXdTOERWclhkck9Qczh3Qk4wZmx0VHRIRGQ1MFczWVk?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "OGDC makes gas and condensate discovery in Punjab's Attock district",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-17",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2051867/ogdc-makes-gas-and-condensate-discovery-in-punjabs-attock-district",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "ADB signs $45m package to facilitate financial inclusion for women in Pakistan",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-17",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2051866/adb-signs-45m-package-to-facilitate-financial-inclusion-for-women-in-pakistan",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "KSE-100 sheds over 1,400 points amid continued selling - Minute Mirror",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-17",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGFkZm9FYmRuMm1TSllWemhpTjlGVGhSX0hzdlNPMjIzYjBER0RYR05CRTFaVU0wajVyRjFvUjFaM3JTaVBsWTI3cVJUcjlQVlcxajRDUF94V1F4R2w0LXNLdFFuZHd5cEh1QkFVV2VqMVZkVF9GVjBPbUduSVA5cWthb1Q5MUJUWHp0QzJ5UzN6M00?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: selling at bourse, KSE-100 sheds over 1,300 points - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-17",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUFY1WlBKTkpEOS1CODRjVlJuZjVhMlZHYWU3a0o2VjVxYXh1ZHB3ckxQdldnMDdqdDdDSzJXdmNfdFZnUmZTZDB0SUQ5UHdFaHI2c294NnZLNTdJNk42OUE2djVaMWZBSmM4bENiTFpKR1RvR0p6Skp5NHU2WEc1bV8yb3dRcWdPaVFfU21XMElRMFVYZEZsdGJfeFA?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: selling continues at bourse, KSE-100 loses over 900 points - Business Recorder",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-17",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd0lFRFVyWDJLS3J2UFo3WG1TVU9fa2hybVB3MnR6YjZuUW50ZWQxVkF5emY5MTh3SExYWnVzWFBPMkgtbzRPbkZkbHhJWlJHa01uaDMtdFptbXlGYkwzWmIzeVdYOER2czg2OTZQSmVKN0RZX1dIMThiNlRVaG1FM3k3dUZUSG12cnlZcHktcVpIelBGd3hn0gFWQVVfeXFMT3BNTW5vODBSTU5zT2NST2YxSEZXdE5HYzY4TFlOdVNyY2dTRUpKaFVaMmNaV1dmMDhOaHBLbXpvMlFMSkFvZ3NFMlZIZHJhclB5bGpyZGc?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: selling continues at bourse, KSE-100 loses over 900 points - Business Recorder",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-17",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1NtZlZYb0hEU0xvd3dDVmJKRG9LZng2YmJyQTdtSmpScDNmbTdvRC1TYUdjLTg3dnVEbmhqVHNpMDNud0hyTWtTT2hGMUEwdEZMbDlSQ1BaaXl4bWEzelBnd0RoTXc2R0lNNkJDN3g0UVJlOGViaHVPZmU3SV9IVnBmaEVwNlBHQzBVX0dDYVNNVHFheHUzS21qZ0lQaGJURU130gFWQVVfeXFMT3BNTW5vODBSTU5zT2NST2YxSEZXdE5HYzY4TFlOdVNyY2dTRUpKaFVaMmNaV1dmMDhOaHBLbXpvMlFMSkFvZ3NFMlZIZHJhclB5bGpyZGc?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Auto financing inches up, car sales drop amid policy uncertainty",
+        "summary": "Cautionary/negative signal for PK-BIZ (score -0.67) via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-17",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2051829/auto-financing-inches-up-car-sales-drop-amid-policy-uncertainty",
+        "label": "NEGATIVE",
+        "score": -0.667
+      },
+      {
+        "title": "Certification being made easy to boost exports: PM Shehbaz",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-17",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2051824/certification-being-made-easy-to-boost-exports-pm-shehbaz",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "IMF says no talks with govt on new provinces",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-17",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2051814/imf-says-no-talks-with-govt-on-new-provinces",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "FBR to expand digital monitoring",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-17",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2051818/fbr-to-expand-digital-monitoring",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Govt slashes petrol by Rs5 per litre, diesel by Rs4 per litre",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-16",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2051667/govt-slashes-petrol-by-rs5-per-litre-diesel-by-rs4-per-litre",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "KSE-100 Index closes at 169,811 after losing 352 points - Minute Mirror",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-16",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHdVanhkcVFjMmN2eHRPREVaYUV2b3djaVo1Uk5DYVJIRGt6TS0xV3ZpVXMzaUFIRnBYaVN5dnpFSlZFdFJpdzl2NlRPN2JkQVktZU9QZWxxRjAwSEpnRzFDZ2tadzNiQkFfVTgzcDFzT1JyMGktSFl1MGFpakh1c0VTODc5bFcydlFJOWFpeVc0NXpl?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Pakistan Stock Exchange loses 170,000-point mark as benchmark index falls 352 points - Dunya News",
+        "summary": "Cautionary/negative signal for PSX (score -0.50) via Google News Psx.",
+        "ticker": "PSX",
+        "date": "2026-12-16",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2ZJOXFXbk02Q2ZFRkZQSFVENzlWeTJoZnFKeGNTdXdSNHlfWXBlUGNFQWRqTW16dmNpeHhNMTFSTWJWTVEwQUdqQWFROGVXTkZISE1Hai1DMy1mNVVSdUJob3JvTXBaYmtpeWtqdkdQd291aE5qS0NlMjd2MWdvYUw2VnpEdlp5R3N3MUEtSEx3RlA0Rm8wV1BsT2ZlSUpXUUR5Tl9kRHBqOXQt0gFWQVVfeXFMUHZtbWVYcGVpeHpsUGE0dUxzY0hHWUNXYWFFYXNIcWV1b1BHOURaTUY2WVMzbkU3QzRNZ1p0enAwc2NBdjJwdk9zTk9OM0dXSkh6OTExcFE?oc=5",
+        "label": "NEGATIVE",
+        "score": -0.5
+      },
+      {
+        "title": "PSX slips 352 points to close below 170,000 mark - Investify",
+        "summary": "Routine PSX disclosure/update for PSX via Google News Psx.",
+        "ticker": "PSX",
+        "date": "2026-12-16",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFU0QUdzUkFqYmRBaHotUFA5UjZtR2FSRVJiOTJ3eGtjN2lNTkFtU1BZdzVBRDRsVnhGWklpbl9VWnk4alhsVHVFNDdDTnRYUDlDaTV2YW9vTDhwMkNNeE5GTUlFZUtZS1J0S0lDWFk4ZDlLeXBCMm1UNEt4ZnpfMWwtMlNzbl9PS3V6T0RTTElPNTEzTUE?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: stocks end in red, KSE-100 loses over 350 points - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-16",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaDRxQi0xUjlUTHFzT2wzUGRRVkV1THhJTkRTcXZtMEFCWEdmekM1b1d0U09XeDJaTkU3NXNac3E4Q2FZN1l1UmY0aG1sQjA2Sk5RUE8waGN3UTY2Rl9NNFpDcTFXVXpkQk5oTE85eklHODI2V0pVdHVDT0R6ckdZdWVDYi01VHAwSTBxcVl2aDYyNFhxVEFoUkVn?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Pakistan Stock Exchange rebounds as KSE-100 gains over 600 points - Daily Times",
+        "summary": "Positive corporate/market signal for KSE-100 (score +0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-16",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdXVJZjdjSWVJdVdrd0Zza2Y0YWxsU04yWE1DQTNiYXRQbFZYVzh6Zkx5TWRKMmlnYTJod2F1Z3VMRW5PaTdhQW5QSENyaXUta3FSQV9PNWFnM1lBdlYyTXFDTzM3N3BVWnJINUZLS0hTei1lOF9JZm9Ja0xWMVF5Qnkwa21sSTZqMXFCVkdodVMzaFlETzZyOThLemZ2eWRPOWc?oc=5",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "PSX ends flat as KSE-100 holds above 170,000 - Minute Mirror",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-16",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNmRMZEY5RnFHWHd3TFZCZVhIRk02c2RGd3RpVjNheXFjM1EtUGpxeGl4d1dOWXl0QTV6eHM3a2kzRlVialFVRnA2TFRzYm1Qd3VQN0pEaV95SFhSSjNwNk1CTVF2akFzdW40VGpvZlVyRFZDS2NXalVaRkJpWlFydWRib3hIZw?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: stocks end in red, KSE-100 loses over 350 points - Business Recorder",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-16",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbE1PVFBOS3NEUTlra0Q1YWMyLURyZTExeDRoUllKdl9VX3lJbDVFZktJdjExY0IwcmMwU1ZmY3NGUG9lWnpWRDl2S2JNNmZVZEJ3R3pHbmtIUDBLWHdUd0lONnVYekdSa3hDM0t6bTc0SUVuYmhjWUtGUkJncjQxYWFHUnByeEVHYjVEU3cyR0fSAVZBVV95cUxPV0lFS3BqVnZOdTAwRDdPSnJpVmc0M3FhQjM2Z3lLWFhkT3lfd3liVWNXZjdaeExTMV93cE1kX3MxMDJyUk1tdUo3QWM5R25JdmlTZTZ0dw?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: stocks trade in green, KSE-100 up 400 points - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-16",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbWMxR3Y5YS0xcHk1eVRFTXA3MVVxbVBzbmpNUXh3YzZna0hlSHVqRlFVTFhVb2E5MkJ0Ry1jZFZRc0NzNlJWdTZDVnVmamZnbkxIZmdfZldyNURuMU5RN0JwaDNSY0I5THdOUU5iWTNybVVtcW80eGFNWk85MDlFN3ZGQ1hwbER0VVVKU2dsSm9ZVFli?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "KSE 100 Price Action Index Today: Live Chart & Price (KSE100PR) - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-15",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PRUpLN3NCdVYxNGdzMkhiZzliaktoZEl4ZUllZnd3QXZjVDVRQ3Jud252aEQ4MmlRYmcwUkdSX0pMOXQzUGVTZnVYNUdQaUZSZlBqX21PVWNUUQ?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: volatility at bourse, KSE-100 settles flat - Business Recorder",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-15",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGpEcVhTS0NjNW1sWmcxRUpBMldJeVJGbzhhZEdyaHRWdHA4cGdTcEp2LWhoTUI4eWdtcEtSSTVtLW9OTHRJU3AtakFaVHJiOWRNdUxYeDEyUGhuTk9kWGlxUG5rdllHSkY3NmZSNUNxUENrTlFJZUd4SGZCRDdpeGhzajlBdmw5T3B4UjJYeWY5cTZsTlHSAVZBVV95cUxOQnNZNWZDNUhGOWlTb3NsWGtTV3FuRkVjejRsN0M4TGtsM3F5X3gzN3FURHJLcTlTY2dIZ0pfVVZUbWhfazhXZTRtb1MwNGFfV2w0WEtjUQ?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: buying returns as KSE-100 gains over 500 points - Investify",
+        "summary": "Positive corporate/market signal for KSE-100 (score +0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-15",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaGIxQ2E5eXlQN1Bac2RxX0tEY1JJWEFrT0tETURYQ01PWDZqZW1mNjZDRHUtWmtJQW9BWllmeFhYVXl3TF83RHZUQzA1QU1EUDhxRGFZWGpPZlUwSzRRd19XS0RZbE9rbVF4OVhORWdyc28wdVNsTFRvRko5QXNvTFNXZWd3VFQ1aXV0OVVrd29JbVBJYU9RNGRn?oc=5",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "Pakistan's first full KSE-100 tracking ETF lists on PSX - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-14",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSnc4M3duQnF3Q0lFX3VjODZJcUh0cDk3d3dkMjI0M2ZxSDAzVnNyX0lUVFFzalk4NTNIUTM3UG5tM2pmazJKbnRvb2JEWnNzUWJNbTNoaEs1Ynk0WUJQVjRKbFlqSlMzUGJGZF8yQ1FYemJ3VUJGRjJsc3dlS2h5Wk1WQnFnSDhxNHkxMEhDekE2STNwQjgwcWJNbU5Kamc?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Pakistan's first full KSE-100 tracking ETF lists on PSX - Mettis Global",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-14",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamd1ekF2YTliME1ERmNGNktkWGNqdEd4UlZWNnZJNnJaTG5IN1RtLTFSQUNfemFvaEZ3dGttckJWbGFiYUJCcHhueXRQRzhlOHAxc2YyeU1FeFNrREZKVVVZc0NtSHBnSlczOVJKNDU5R05xU1FmbV9KRjZQTnpvREh4Q3c0N0RzZE9walVR?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "KSE-100 jumps over 369 points in bullish session - Minute Mirror",
+        "summary": "Positive corporate/market signal for KSE-100 (score +0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-14",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQW9CeHZKd0NrUHJ4WHZCNWxCMjFVZ2ZzQW5MWkh3WDU1THZMeERHcldGT3ktQmdBSVZ2ZloxY2pwSWQxa2NHbnRYTmNvTl84Q2tSelJPbWwtN1REaDNkaTNwOUEwQnVLLWZ5ZGl4VGJ4ZEJBZzN2N0dtVkRnckFJYzM2Smt3Y2ZHT0pMbA?oc=5",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "PSX closes lower: KSE-100 down 204.81 points at 170,202.89 - Investify",
+        "summary": "Cautionary/negative signal for KSE-100 (score -0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-14",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUldydGNOeFNpenAwYUVzTlJjVEJ3RGpwOXpuc2lsSEpQNGNBNHVsSWN1Y0R5akN6bUNPeUhsTnpMSjFOMnBOdnhFZktXWDFTdjRKOFVYZzh1OU5UdkpoTThONkQyZ3ZHSGp1WUZyMUMxYjN0NWhseEZkRi1xRzd4ZlFZRXlXUHpLTXhHaGR1NEIwU2RJSjA4dEE2Nm4wT3cxVmc?oc=5",
+        "label": "NEGATIVE",
+        "score": -0.5
+      },
+      {
+        "title": "KSE 100-share index fluctuations - Dawn",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-14",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHNlQ2bDEtczgteDI2UnNLeVgwSWpBWThyeEtKX1JncjNIS3lEMUxPdHJCYmxwS3JqYnNqdTNWYkZJcHVjSkNMTA?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX closes lower: KSE-100 down 153.08 points at 170,407.69 - Investify",
+        "summary": "Cautionary/negative signal for KSE-100 (score -0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-11",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUDA0LUVYOTE1YW1jdm4tTTdGMHRHY00zcFFDM0ZlSmVIckpNeFhhYWh6S0t4VHVBMmJTS2Y4TTVxS2tKbmZ3c0Z3X0trUndHSFNPa245YzZzNWpzZUNKQXFmSFI3ZnpDSVA0M0dkWjdFZEJLWWRMRm1mV0lNWkphLUQyYXhpN1hmQU5Hemhhd1VVbFdfdkNGaGdJX2lHcTk3RHc?oc=5",
+        "label": "NEGATIVE",
+        "score": -0.5
+      },
+      {
+        "title": "PSX: KSE-100 settles lower as investors await IMF decision - Business Recorder",
+        "summary": "Cautionary/negative signal for KSE-100 (score -0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-11",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10Q28yQ1BHUXJEcnR3QWYzcUI4NzN3X1Z4WUljUldlWFdLSUxyMFJNUGpJS09mZ3JTSHNzb0ZqcEdmLWNjd0t1ZGRnZ2NDbVlR0gFWQVVfeXFMTlpmRFpGZVZCYzhmNUJTdVhLUlM3NzU3RHFpOFpKWkgzVGg5M2dmY2tNa3lDYVBqV3RnN3o5QmFFVzE1bzFwZDYyX2tlRkQxcE1PVVg1RFE?oc=5",
+        "label": "NEGATIVE",
+        "score": -0.5
+      },
+      {
+        "title": "PSX: selling at bourse, KSE-100 loses nearly 1,400 points - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-10",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRkU1QnFSMF9aLU52QTZ5VGFWN1QzeWY1a3IweHVOMnpNNFlld25Kc3VVTGswYTJDRlNWeTZ5LWUwS2ZISllsUEM5R1l2d2JwejlXMHRuaVhPQVZmQTZucDl6Q25fR05OOVpnV0RJMXNOUjZSVFVnb3lGbGV4WGRpSEhQSmxGVjNLRERROG53Z1YyME5rb3RZTlBfUF9MeXc?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "KSE-100 sheds 1,374 points as rising T-bill yields weigh - The Express Tribune",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-10",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQXBPaEF1SmN1VzZQWGlyay1mU1hnNEROTjk0VXpfMmJmU1VnYzlDQmNwRUZhRWZQaVFIOG4zQVlFVTBQU1QtZUhQVHdjMWppcEh0VDItYmk4cDI4X2p3SDNzbFZxei14TDlILUNZQVZPNzl0dWxoZVhTMkVON1VYVWZ4M0lGQVVUeEJQYVZGSklqWGZ5N1HSAZ4BQVVfeXFMUGtWb1cwQ3kxNnVBMmFMZ1JMZk96RnZhQ0RuaDRyUDBXZVVJZzRvakxnLVlKUWxLVnpMbkE2Q3U5MFh3a3JzcFpJTjNoSFNxd0VPNGNYa09kc3FST21CTm5qNXo3V2J5Q2NMb3RxaDRBbjVlY1ltc0dMNkZjbDdkU0NwWFliYjAxUGRWbUpVTjdPUGdKSHp6S1FPdEhTY0E?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: volatility at bourse, KSE-100 down over 500 points - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-10",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZkgzVW00NHR1aU5oVkg2SEpWc1V3cnlUYlE2MWgxdEV5Q3ZYM24yWElIb0p4QkhWZmVUZjRDYzBMT2NKMzhXYThwN1BmN0ZxVS1VTHdYdHpoNUpxZ2VaU3BCdzhCUnQwb1oxcVFNXzZhZEJHWlN0Q2pqVnJYNkNHS2VBYjJQVm9UUUVhaE53cVVzanNXdGRlSklBdDE?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: selling at bourse, KSE-100 loses nearly 1,400 points - Business Recorder",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-10",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83UFBvM01OMmZsZkpXaHlyX19LMVpWWElsa01ORUttMkE5bGQwTU1RZWtaZ2hVN1hnYjR2Ti1BV2UxaXg1SHNTTDJwODZsRXFo0gFWQVVfeXFMTnhRMDJUeEpiaGh3QV9iWUhIVmZVQWxYQURsVElmSnpwZlFFaUx1Z044VC1iRHE4eFJwWi1pNG1zV2FrZ3ZPVWNEZGYzSVI4ZThVNUZJcWc?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: KSE-100 gains nearly 300 points - Investify",
+        "summary": "Positive corporate/market signal for KSE-100 (score +0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-09",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWTNnTmM4OTNVc3JCd2MtYWdleWd2VEtYcmpWcVNJWFpva0lMUHhfSDd3MVZoX1YtZ0ZzaFkzYjE3azRMUldNeHRWNUM0SnNzeTNSc1o0WlZ3X1pYNDN4VERfNkNVYVJDS3FlX0lmNmRjWU51aXlEc2xYWV9MM1JPN2tjS1E?oc=5",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "PSX: selling continues, KSE-100 down nearly 300 points - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-09",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMVlubnRWX1Q2TnExYjlGN0pkS1NmNU5BdzJXRE5la1ZxT3c2Wmg4amphM1UzOG1ZQXFoVFhKNjN6ZUE3dW1aMUhXbk1pc0pMWEhUdDBVV1JGMXJNakF3MXlHTG1SVlZObVNESVBQT1dTUThMOGVKa2VlamtlcnVlYlJsOE9vRmp2T0E4NkI0X0xCSjIxcEpCMzlnZw?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX closes higher: KSE-100 up 276.78 points at 171,934.69 - Investify",
+        "summary": "Positive corporate/market signal for KSE-100 (score +0.50) via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-09",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVjJ3MXlyNm9LVUhtSDhGSy1Wc1RzcVFNVHVpNzJwem1valpsMGllR0hpc0paeW5LRGRvYjM1bllpT0xYc29jcWFzTWVfcXdGcGRhVXc5b2tBeGpWckZHWHVLWGtEOGs4dko2c0FOUHp3M213aU1LTDRrekJFWm5uc3lhVE5TT21mZ0h3STRiWXNBcXlXdGEtQ01uVjBKbmhE?oc=5",
+        "label": "POSITIVE",
+        "score": 0.5
+      },
+      {
+        "title": "NETSOL subsidiary approves share buyback on Pakistan Stock Exchange - Investing.com",
+        "summary": "Routine PSX disclosure/update for PSX via Google News Psx.",
+        "ticker": "PSX",
+        "date": "2026-12-08",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdmpwS2d1MmQtVUd0NXpHaEZBeVFWc1B3WUdwTXZtdU1nVjI0NzVSMlpDenlLd1puMnhEcm9jRHpaVjlheHBJYUZUVXRMNV9RYmg1TGVPR1RHWlhnc1g2MDgxbXhoU1VEVVpQdV94M2ZROU1CTTVaODV4bWNFOXBrRzJ0N1ZrYWMzQlVJbHBnMzkzOEFPUTVTRjl0LTlyZHZqRldOQTBpdWZnXzFXc1ZmZ1M0ZDlNRHZZeWFGUmstYmFvQQ?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "KSE-100 closes marginally lower as selling trims intra-day gains - Business Recorder",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-08",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15cU91aU96Z01qYng4WHN1QmZNUVlod2Z0N0V5STlMNkotSVNoSWhpcmpJd3FKY001cHh1RVhQTjcwRFJ6LUd3dXdNd204Wm9xNS1tMGx30gFWQVVfeXFMTXlxT3VpT3pnTWpieDhYc3VCZk1RWWh3ZnQ3RXlJOUw2Si1JU2hJaGlyakl3cUpjTTVweHVFWFBONzBEUnotR3d1d013bThab3E1LW0wbHc?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "KSE-100 closes marginally lower as selling trims intra-day gains - Business Recorder",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-08",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjFHR0NFT0psanJZN0ZCRTlPd0V5UlJmb1k3VjZoQUVSYmFnN1FrQVJycGcxR1Zsa1VLNVdTS1Y2M1N5bXhLTkd6YmUyR1lsbjdCdl8yVk9FQkpCbTh0SXpxYmNTRFhoTm9xRHM2Tm1SNWUtT3hJS29ud0ZrS3FJMDZ4YkdsX0ZtbElYYlhnSnJhSGJMcmRQRG00U3o3bDlIUGxwRHRuONIBVkFVX3lxTE15cU91aU96Z01qYng4WHN1QmZNUVlod2Z0N0V5STlMNkotSVNoSWhpcmpJd3FKY001cHh1RVhQTjcwRFJ6LUd3dXdNd204Wm9xNS1tMGx3?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "PSX: selling continues, KSE-100 sheds nearly 200 points - Investify",
+        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
+        "ticker": "KSE-100",
+        "date": "2026-12-08",
+        "source": "Google News Psx",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObnloMTg5cGlMZmhrSF9Gckt1amZub2d0S3NkVFlqLS1EYzhrRE5EbHBVM1lJZkF3Vm5SSFotb05ncHRxb1NrTWN3OTg0czgxWWpsMmhZbExWNmdBZXlrU1BNQ1hCR3J3TnZBSmR5QUpDV2RZYzZ6ZWJhc0Vrb21YdWRGRlAyd045S3pWbTZSX2tyejhtUkY1X2NSWnI?oc=5",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
       {
         "title": "PSX: buying returns at bourse, KSE-100 up over 900 points - Investify",
         "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
@@ -326,22 +1126,22 @@
         "score": 0.0
       },
       {
-        "title": "Steps to boost agriculture competitiveness discussed",
-        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
-        "ticker": "PK-BIZ",
-        "date": "2026-12-08",
-        "source": "Dawn Business",
-        "url": "https://www.dawn.com/news/2049785/steps-to-boost-agriculture-competitiveness-discussed",
-        "label": "NEUTRAL",
-        "score": 0.0
-      },
-      {
         "title": "Global goods trade to exceed $31tr",
         "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
         "ticker": "PK-BIZ",
         "date": "2026-12-08",
         "source": "Dawn Business",
         "url": "https://www.dawn.com/news/2049783/global-goods-trade-to-exceed-31tr",
+        "label": "NEUTRAL",
+        "score": 0.0
+      },
+      {
+        "title": "Steps to boost agriculture competitiveness discussed",
+        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
+        "ticker": "PK-BIZ",
+        "date": "2026-12-08",
+        "source": "Dawn Business",
+        "url": "https://www.dawn.com/news/2049785/steps-to-boost-agriculture-competitiveness-discussed",
         "label": "NEUTRAL",
         "score": 0.0
       },
@@ -454,106 +1254,6 @@
         "url": "https://www.dawn.com/news/2049640/bitcoin-steadies-above-near-3-year-low-but-worries-over-ai-risks-persist",
         "label": "NEGATIVE",
         "score": -0.5
-      },
-      {
-        "title": "PSX opens week in red, declines by 1,900 points - Dawn",
-        "summary": "Routine PSX disclosure/update for PSX via Google News Psx.",
-        "ticker": "PSX",
-        "date": "2026-12-07",
-        "source": "Google News Psx",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iNTFmbTNUMkZKX1JDdlpMUG9JZkR2ZHZMNXhyWU1JN2xGZ0ZBSGZXVEJtN2pyLU81SFBCVVNPY2xtdlo3T3N2aQ?oc=5",
-        "label": "NEUTRAL",
-        "score": 0.0
-      },
-      {
-        "title": "PSX begins week with sharp decline as selling pressure wipes out over 4,000 points - Dunya News",
-        "summary": "Cautionary/negative signal for PSX (score -0.50) via Google News Psx.",
-        "ticker": "PSX",
-        "date": "2026-12-07",
-        "source": "Google News Psx",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcjh1NUVQNXRqSi1DQTgyQ25JbXdOUnQ2RVdUQlo0ejRfbS1zSDBQUjRnYlJwZjJnbm9yUGh0TENHSE15QWFFMGhsMm1CX2pDSXpJbVlPVldiaHdvbkZISzgtM1lrZ2p1a1lkbFJQbFJRX01UZ1VtMDFpUElMbWhxdWFiYklnMlZaNm1PNzE1bENWSlFMYUphb21qRTRqUHk3bVVRTEV1UjRVRk90aFFN0gFWQVVfeXFMTnpPLW1iZGNWNlB6R2xMNnM3MllpT2JJdTZSY0l3ZXVCTEJQMmFKMUppRkx6YkFPQ25NVGFEX0h0NVFuYVZlaWxkLXRxQU1rT3haTTVyS3c?oc=5",
-        "label": "NEGATIVE",
-        "score": -0.5
-      },
-      {
-        "title": "PM orders crackdown on wheat hoarders",
-        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
-        "ticker": "PK-BIZ",
-        "date": "2026-12-07",
-        "source": "Dawn Business",
-        "url": "https://www.dawn.com/news/2049559/pm-orders-crackdown-on-wheat-hoarders",
-        "label": "NEUTRAL",
-        "score": 0.0
-      },
-      {
-        "title": "PSX: intense selling engulfs bourse, KSE-100 down nearly 5,000 points as Reko Diq attack rattles investors - Investify",
-        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
-        "ticker": "KSE-100",
-        "date": "2026-12-07",
-        "source": "Google News Psx",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVE9aaENUakd1aVA1VFcyRlV0ZTh2ajdkdVpaQjVkMXAwVnpzU216U2trQjc3UnpZYW55ZW9NSTk0d0hsaDNveEpNdnNwQS1SalJpN0tidDFTZjFPUjdUSDhlM2djS0liSnRMY3h2QTdyRmdkRmRPbXZaUi1saWtMcXFrTGdxRGtVWXQ3eTRnaVkyVkRjNzZCbW5IUW4tMWhlMUhxd2dTS1dXYjQ0a05NS1Y3VEZ6dVRlV3FEeGNHTmpWU2tuOFZ1ZWtWUUg2Zw?oc=5",
-        "label": "NEUTRAL",
-        "score": 0.0
-      },
-      {
-        "title": "Consumers pay as coal terminal holds back Rs6.4bn in royalties",
-        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
-        "ticker": "PK-BIZ",
-        "date": "2026-12-07",
-        "source": "Dawn Business",
-        "url": "https://www.dawn.com/news/2049554/consumers-pay-as-coal-terminal-holds-back-rs64bn-in-royalties",
-        "label": "NEUTRAL",
-        "score": 0.0
-      },
-      {
-        "title": "PSX: intense selling engulfs bourse, KSE-100 down nearly 5,000 points as Reko Diq attack rattles investors - Business Recorder",
-        "summary": "Routine PSX disclosure/update for KSE-100 via Google News Psx.",
-        "ticker": "KSE-100",
-        "date": "2026-12-07",
-        "source": "Google News Psx",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5md1JleDc5cXRQX1puaVdxaDEzT2Vza1VSb0p0TUFKOW44dGNIaVEyMFlwb2RMQ0pLM3hBQmxPdklmbjl5OGN5WmtpWWhQeUhC0gFWQVVfeXFMTWpoTkRhbEZUaDdMTHhicHBWNmNSbTJFV3JKU25YWWlIbGNaZncyMThVTlkxZ1RwZmVvR290UUtMLS1Yb2tZNU5rcE1NMWEwa3I5LXZfdmc?oc=5",
-        "label": "NEUTRAL",
-        "score": 0.0
-      },
-      {
-        "title": "The business cost of keeping women out of leadership roles",
-        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
-        "ticker": "PK-BIZ",
-        "date": "2026-12-07",
-        "source": "Dawn Business",
-        "url": "https://www.dawn.com/news/2049601/the-business-cost-of-keeping-women-out-of-leadership-roles",
-        "label": "NEUTRAL",
-        "score": 0.0
-      },
-      {
-        "title": "Sindh\u2019s livestock sector \u2014 performing in a vacuum",
-        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
-        "ticker": "PK-BIZ",
-        "date": "2026-12-07",
-        "source": "Dawn Business",
-        "url": "https://www.dawn.com/news/2049603/sindhs-livestock-sector-performing-in-a-vacuum",
-        "label": "NEUTRAL",
-        "score": 0.0
-      },
-      {
-        "title": "Why firms avoid stock market listing",
-        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
-        "ticker": "PK-BIZ",
-        "date": "2026-12-07",
-        "source": "Dawn Business",
-        "url": "https://www.dawn.com/news/2049512/why-firms-avoid-stock-market-listing",
-        "label": "NEUTRAL",
-        "score": 0.0
-      },
-      {
-        "title": "India's SpiceJet auditors flag 'significant doubt' over airline's survival",
-        "summary": "Routine PSX disclosure/update for PK-BIZ via Dawn Business.",
-        "ticker": "PK-BIZ",
-        "date": "2026-12-06",
-        "source": "Dawn Business",
-        "url": "https://www.dawn.com/news/2049422/indias-spicejet-auditors-flag-significant-doubt-over-airlines-survival",
-        "label": "NEUTRAL",
-        "score": 0.0
       }
     ]
   },
