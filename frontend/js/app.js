@@ -43,12 +43,50 @@ function gatePill(tier) {
   return `<span class="pill pill-gray">WAIT</span>`;
 }
 
+async function triggerGitHubSync(titleEl, subEl) {
+  const pat = (localStorage.getItem("psx_pulse_gh_pat") || "").trim();
+  if (!pat || !window.GITHUB_REPO) return false;
+  try {
+    if (titleEl) titleEl.textContent = "Triggering Live PSX Fetch on GitHub…";
+    if (subEl) subEl.textContent = "Fetching latest Yahoo Finance bars & recalculating models (~45s).";
+    const headers = {
+      "Authorization": `Bearer ${pat}`,
+      "Accept": "application/vnd.github+json",
+      "Content-Type": "application/json",
+    };
+    const disp = await fetch(
+      `https://api.github.com/repos/${window.GITHUB_REPO}/actions/workflows/daily_ml.yml/dispatches`,
+      { method: "POST", headers, body: JSON.stringify({ ref: "main" }) }
+    );
+    if (!disp.ok) return false;
+    const t0 = Date.now();
+    for (let i = 0; i < 16; i++) {
+      await new Promise(r => setTimeout(r, 5000));
+      const runsRes = await fetch(
+        `https://api.github.com/repos/${window.GITHUB_REPO}/actions/runs?event=workflow_dispatch&per_page=1&t=${Date.now()}`,
+        { headers }
+      );
+      if (!runsRes.ok) continue;
+      const runs = await runsRes.json();
+      const latest = runs.workflow_runs?.[0];
+      if (latest && new Date(latest.created_at).getTime() >= t0 - 15000) {
+        if (subEl) subEl.textContent = `Cloud job ${latest.status}… (${Math.round((Date.now() - t0) / 1000)}s)`;
+        if (latest.status === "completed") return true;
+      }
+    }
+  } catch (e) {}
+  return false;
+}
+
 async function syncBackend(force = false) {
   const ov = document.getElementById("syncOverlay");
   const title = document.getElementById("syncTitle");
   const sub = document.getElementById("syncSub");
   if (ov) ov.classList.remove("hidden");
   if (GH_RAW) {
+    if (force) {
+      await triggerGitHubSync(title, sub);
+    }
     if (title) title.textContent = "Syncing PSX Forecasts from GitHub Cloud…";
     if (sub) sub.textContent = "Fetching market sentiment, index outlook & 94 stock signals.";
     return;
@@ -606,6 +644,23 @@ function setupControls() {
   });
   document.getElementById("closeHistoryBtn").addEventListener("click", () => backdrop.classList.add("hidden"));
   backdrop.addEventListener("click", e => { if (e.target === backdrop) backdrop.classList.add("hidden"); });
+
+  const tokenBtn = document.getElementById("cloudTokenBtn");
+  if (tokenBtn && GH_RAW) {
+    tokenBtn.classList.remove("hidden");
+    const refreshTokLabel = () => {
+      tokenBtn.textContent = localStorage.getItem("psx_pulse_gh_pat") ? "🔑 Key Saved" : "⚙ Sync Key";
+    };
+    refreshTokLabel();
+    tokenBtn.addEventListener("click", () => {
+      const cur = localStorage.getItem("psx_pulse_gh_pat") || "";
+      const val = window.prompt("Enter GitHub Fine-Grained Token (Actions: Read & Write) stored ONLY on your phone (leave blank to clear):", cur);
+      if (val === null) return;
+      if (val.trim()) localStorage.setItem("psx_pulse_gh_pat", val.trim());
+      else localStorage.removeItem("psx_pulse_gh_pat");
+      refreshTokLabel();
+    });
+  }
 
   document.getElementById("syncNowBtn").addEventListener("click", async () => {
     OHLC_CACHE = {};

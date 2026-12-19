@@ -2,8 +2,8 @@ name: Daily PSX Market Close & Self-Learning
 
 on:
   schedule:
-    # Mon-Fri 11:15 UTC = 4:15 PM PKT (after PSX closes at 3:30 PM PKT)
-    - cron: '15 11 * * 1-5'
+    # Mon-Fri 14:00 UTC = 7:00 PM PKT (gives Yahoo Finance time to publish all 94 .KA bars)
+    - cron: '0 14 * * 1-5'
   workflow_dispatch:
 
 permissions:
