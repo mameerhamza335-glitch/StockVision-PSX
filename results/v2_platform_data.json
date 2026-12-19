@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:26:53.451409",
+  "generated_at": "2026-12-19T23:35:10.251960",
   "winner_universe": "KSE-100",
   "universe_scores": {
     "KSE-30": {
@@ -233,9 +233,9 @@
     }
   ],
   "market_sentiment": {
-    "as_of": "2026-12-07",
-    "score": 75,
-    "label": "Bullish",
+    "as_of": "2026-12-18",
+    "score": 27,
+    "label": "Bearish",
     "drivers": {
       "breadth_1d_pct": 0.0,
       "breadth_5d_pct": 23.4,
@@ -3425,7 +3425,7 @@
         "margin": 0.0182,
         "gate_tier": "ABSTAIN",
         "range_90_pkr": [
-          651.8,
+          651.79,
           1096.64
         ]
       },

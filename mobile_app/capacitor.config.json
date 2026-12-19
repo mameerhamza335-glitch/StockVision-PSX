@@ -1,6 +1,6 @@
 {
   "appId": "com.stockvision.psx",
-  "appName": "StockVision PSX",
+  "appName": "PSX Pulse",
   "webDir": "www",
   "bundledWebRuntime": false,
   "server": {

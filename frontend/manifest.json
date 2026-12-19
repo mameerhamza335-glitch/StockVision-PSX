@@ -1,6 +1,6 @@
 {
-  "name": "StockVision PSX",
-  "short_name": "StockVision",
+  "name": "PSX Pulse",
+  "short_name": "PSX Pulse",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f6f5f1",
