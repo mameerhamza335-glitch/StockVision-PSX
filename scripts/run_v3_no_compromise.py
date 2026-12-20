@@ -141,13 +141,17 @@ def fit_eval_seq_ensemble(kind: str, train: pd.DataFrame, eval_df: pd.DataFrame,
     X_tr, yr_tr, yu_tr, _ = build_sequences(train, scaler, seq_len=20, fit_scaler=True)
     X_ev, _, _, idx_ev = build_sequences(eval_df, scaler, seq_len=20, fit_scaler=False)
 
+    pos_n = float((yu_tr > 0.5).sum())
+    neg_n = float((yu_tr <= 0.5).sum())
+    pw = torch.tensor([neg_n / max(pos_n, 1.0)], dtype=torch.float32)
+
     preds_all, probs_all, state_dicts = [], [], []
     for seed in SEEDS:
         torch.manual_seed(seed)
         np.random.seed(seed)
         net = DeepSeqNet(len(F), kind=kind, hidden=64)
         opt = torch.optim.AdamW(net.parameters(), lr=1e-3, weight_decay=1e-4)
-        bce = nn.BCEWithLogitsLoss()
+        bce = nn.BCEWithLogitsLoss(pos_weight=pw)
         l1 = nn.L1Loss()
         loader = DataLoader(TensorDataset(torch.from_numpy(X_tr), torch.from_numpy(yr_tr), torch.from_numpy(yu_tr)),
                             batch_size=512, shuffle=True)

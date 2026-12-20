@@ -491,17 +491,8 @@ def _build_gru_sequences(df: pd.DataFrame, cols: list[str], scaler: StandardScal
     )
 
 
-def _calibrate_h1_prob(p: float, cutoff: float = 0.38) -> float:
-    """Shift log-odds so empirical balanced cutoff (0.38) maps cleanly to 0.50."""
-    p = float(np.clip(p, 1e-4, 1.0 - 1e-4))
-    logit_p = np.log(p / (1.0 - p))
-    shift = -np.log(cutoff / (1.0 - cutoff))
-    z = logit_p + shift
-    return float(1.0 / (1.0 + np.exp(-z)))
-
-
 def attach_h1_winner_signals(stocks: list[dict], panel: pd.DataFrame) -> None:
-    """Load saved 1-Day (h=1) GRU x3 + LSTM x3 50/50 Blend (MAE=0.01694, dirAcc=55.17%, top50=58.69%, cov90=91.84%)."""
+    """Load saved pos_weight class-balanced 1-Day (h=1) GRU x3 + LSTM x3 50/50 Blend."""
     gru_bundle = torch.load(ROOT / "models" / "v3_h1_winner.pt", weights_only=False)
     lstm_path = ROOT / "models" / "v3_h1_lstm.pt"
     has_lstm = lstm_path.exists()
@@ -529,7 +520,7 @@ def attach_h1_winner_signals(stocks: list[dict], panel: pd.DataFrame) -> None:
 
     latest_map = {}
     for sym, last in latest_rows.items():
-        prob_up = _calibrate_h1_prob(float(prob_map.get(sym, 0.5)))
+        prob_up = float(prob_map.get(sym, 0.5))
         pred_ret = float(ret_map.get(sym, 0.0))
         px = float(last["adj_close"])
         margin = abs(prob_up - 0.5)
@@ -607,11 +598,11 @@ def build_last_7_days_history(panel: pd.DataFrame) -> dict:
         {
             "target_date": pd.Timestamp(tdt),
             "symbol": sym,
-            "predicted_dir": "UP" if _calibrate_h1_prob(float(p)) >= 0.5 else "DOWN",
+            "predicted_dir": "UP" if p >= 0.5 else "DOWN",
             "actual_dir": "UP" if ret > 0 else "DOWN",
             "actual_return": ret,
-            "prob_up": _calibrate_h1_prob(float(p)),
-            "correct": bool((_calibrate_h1_prob(float(p)) >= 0.5) == (ret > 0)),
+            "prob_up": float(p),
+            "correct": bool((p >= 0.5) == (ret > 0)),
         }
         for (tdt, sym, ret), p in zip(meta, probs)
     ]).sort_values(["target_date", "symbol"], ascending=[False, True])

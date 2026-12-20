@@ -1,0 +1,33 @@
+{
+  "runtime_seconds": 4482.7,
+  "arm_A_default": {
+    "n": 78653,
+    "mae_return": 0.01700286343917079,
+    "rmse_return": 0.03775072072591765,
+    "mae_price_pkr": 6.703669700294272,
+    "rmse_price_pkr": 43.06589296637911,
+    "interval_coverage": 0.9176890900537805,
+    "mean_interval_width": 0.08850482336290623,
+    "pred_up_pct": 0.11229069456981933,
+    "direction_accuracy_classifier": 0.5505066558173242,
+    "balanced_accuracy_classifier": 0.5153543283086228,
+    "top50_selective_acc": 0.5873318585195921,
+    "top50_selective_ba": 0.5116065992615801,
+    "pos_weight_used": 1.0
+  },
+  "arm_B_pos_weight": {
+    "n": 78653,
+    "mae_return": 0.017004165255203648,
+    "rmse_return": 0.03775001460127175,
+    "mae_price_pkr": 6.7061899798838,
+    "rmse_price_pkr": 42.984558306537835,
+    "interval_coverage": 0.9180832263232171,
+    "mean_interval_width": 0.08882317870935999,
+    "pred_up_pct": 0.600193253912756,
+    "direction_accuracy_classifier": 0.5327959518390907,
+    "balanced_accuracy_classifier": 0.5422629371168105,
+    "top50_selective_acc": 0.5533348590027207,
+    "top50_selective_ba": 0.5629236490274325,
+    "pos_weight_used": 1.458355188369751
+  }
+}
