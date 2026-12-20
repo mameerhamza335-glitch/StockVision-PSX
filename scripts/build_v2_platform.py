@@ -541,15 +541,46 @@ def attach_h1_winner_signals(stocks: list[dict], panel: pd.DataFrame) -> None:
         })
 
 
-def build_last_7_days_history(panel: pd.DataFrame) -> dict:
-    """Return last 7 trading days of out-of-sample 1-Day (PyTorch GRU x3) predictions vs actuals for ALL 94 KSE-100 stocks."""
-    bundle = torch.load(ROOT / "models" / "v3_h1_winner.pt", weights_only=False)
-    art = bundle["dir_artifact"]
+def _score_history_probs(art: dict, feat_df: pd.DataFrame, target_set: set) -> tuple[list[tuple], np.ndarray]:
     cols = art["features"]
     seq_len = int(art.get("seq_len", 20))
     hidden = int(art.get("hidden", 64))
     kind = art["kind"]
     scaler = art["scaler"]
+
+    seqs, meta = [], []
+    for sym, g in feat_df.groupby("symbol"):
+        g = g.sort_values("date").reset_index(drop=True)
+        if len(g) < seq_len + 1:
+            continue
+        arr = scaler.transform(g[cols].fillna(0.0).to_numpy(dtype=float))
+        for i in range(seq_len - 1, len(g) - 1):
+            tdt = g.loc[i, "target_date"]
+            if pd.isna(tdt) or tdt not in target_set or pd.isna(g.loc[i, "target_return"]):
+                continue
+            seqs.append(arr[i - seq_len + 1: i + 1])
+            meta.append((tdt, sym, float(g.loc[i, "target_return"])))
+
+    if not seqs:
+        return [], np.array([], dtype=float)
+
+    X_seq = torch.from_numpy(np.asarray(seqs, dtype=np.float32))
+    probs = np.zeros(len(seqs), dtype=float)
+    sds = art["state_dicts"]
+    for sd in sds:
+        net = _GRURegressorNet(len(cols), hidden=hidden) if kind == "GRU" else _LSTMRegressorNet(len(cols), hidden=hidden)
+        net.load_state_dict(sd)
+        net.eval()
+        with torch.no_grad():
+            _, pu = net(X_seq)
+            probs += torch.sigmoid(pu).numpy() / len(sds)
+    return meta, probs
+
+
+def build_last_7_days_history(panel: pd.DataFrame) -> dict:
+    """Return last 7 trading days of out-of-sample 1-Day (GRU x3 + LSTM x3 Blend) predictions vs actuals for ALL 94 KSE-100 stocks."""
+    bundle = torch.load(ROOT / "models" / "v3_h1_winner.pt", weights_only=False)
+    lstm_path = ROOT / "models" / "v3_h1_lstm.pt"
 
     fe = FeatureEngineer()
     feat_df = fe.build_panel(panel)
@@ -567,32 +598,18 @@ def build_last_7_days_history(panel: pd.DataFrame) -> dict:
         return {"days": [], "summary": {"total": 0, "hits": 0, "accuracy_pct": None}}
 
     target_set = set(last_7_targets)
-    seqs, meta = [], []
-    for sym, g in feat_df.groupby("symbol"):
-        g = g.sort_values("date").reset_index(drop=True)
-        if len(g) < seq_len + 1:
-            continue
-        arr = scaler.transform(g[cols].fillna(0.0).to_numpy(dtype=float))
-        for i in range(seq_len - 1, len(g) - 1):
-            tdt = g.loc[i, "target_date"]
-            if pd.isna(tdt) or tdt not in target_set or pd.isna(g.loc[i, "target_return"]):
-                continue
-            seqs.append(arr[i - seq_len + 1: i + 1])
-            meta.append((tdt, sym, float(g.loc[i, "target_return"])))
-
-    if not seqs:
+    meta, probs = _score_history_probs(bundle["dir_artifact"], feat_df, target_set)
+    if not meta:
         return {"days": [], "summary": {"total": 0, "hits": 0, "accuracy_pct": None}}
 
-    X_seq = torch.from_numpy(np.asarray(seqs, dtype=np.float32))
-    probs = np.zeros(len(seqs), dtype=float)
-    sds = art["state_dicts"]
-    for sd in sds:
-        net = _GRURegressorNet(len(cols), hidden=hidden) if kind == "GRU" else _LSTMRegressorNet(len(cols), hidden=hidden)
-        net.load_state_dict(sd)
-        net.eval()
-        with torch.no_grad():
-            _, pu = net(X_seq)
-            probs += torch.sigmoid(pu).numpy() / len(sds)
+    if lstm_path.exists():
+        lstm_bundle = torch.load(lstm_path, weights_only=False)
+        l_meta, l_probs = _score_history_probs(lstm_bundle["artifact"], feat_df, target_set)
+        l_map = {(tdt, sym): p for (tdt, sym, _), p in zip(l_meta, l_probs)}
+        probs = np.array([
+            0.5 * p + 0.5 * l_map.get((tdt, sym), p)
+            for (tdt, sym, _), p in zip(meta, probs)
+        ], dtype=float)
 
     rows_df = pd.DataFrame([
         {

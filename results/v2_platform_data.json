@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:20:16.874547",
+  "generated_at": "2026-12-20T11:36:19.559749",
   "winner_universe": "KSE-100",
   "universe_scores": {
     "KSE-30": {
@@ -6215,48 +6215,48 @@
     "days": [
       {
         "date": "2026-12-18",
-        "hits": 61,
+        "hits": 52,
         "total": 94,
-        "accuracy_pct": 64.9,
+        "accuracy_pct": 55.3,
         "rows": [
           {
             "symbol": "ABL",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.2,
-            "prob_up": 36.9,
+            "prob_up": 44.3,
             "correct": false
           },
           {
             "symbol": "ABOT",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.26,
-            "prob_up": 50.0,
-            "correct": true
+            "prob_up": 53.4,
+            "correct": false
           },
           {
             "symbol": "AGP",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 1.23,
-            "prob_up": 38.8,
+            "prob_up": 42.9,
             "correct": false
           },
           {
             "symbol": "AICL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.2,
-            "prob_up": 51.8,
-            "correct": true
+            "prob_up": 47.9,
+            "correct": false
           },
           {
             "symbol": "AIRLINK",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.55,
-            "prob_up": 64.2,
+            "prob_up": 64.4,
             "correct": false
           },
           {
@@ -6264,7 +6264,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.43,
-            "prob_up": 48.8,
+            "prob_up": 49.4,
             "correct": true
           },
           {
@@ -6272,7 +6272,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.22,
-            "prob_up": 41.8,
+            "prob_up": 45.6,
             "correct": false
           },
           {
@@ -6280,7 +6280,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.35,
-            "prob_up": 44.7,
+            "prob_up": 49.0,
             "correct": true
           },
           {
@@ -6288,7 +6288,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.07,
-            "prob_up": 49.6,
+            "prob_up": 45.2,
             "correct": true
           },
           {
@@ -6296,7 +6296,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.79,
-            "prob_up": 38.8,
+            "prob_up": 41.1,
             "correct": false
           },
           {
@@ -6304,7 +6304,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.42,
-            "prob_up": 56.5,
+            "prob_up": 57.2,
             "correct": false
           },
           {
@@ -6312,7 +6312,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.34,
-            "prob_up": 55.2,
+            "prob_up": 57.3,
             "correct": true
           },
           {
@@ -6320,7 +6320,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.01,
-            "prob_up": 54.2,
+            "prob_up": 56.3,
             "correct": false
           },
           {
@@ -6328,7 +6328,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.05,
-            "prob_up": 61.6,
+            "prob_up": 62.5,
             "correct": true
           },
           {
@@ -6336,7 +6336,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.52,
-            "prob_up": 51.5,
+            "prob_up": 55.6,
             "correct": true
           },
           {
@@ -6344,7 +6344,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.45,
-            "prob_up": 61.9,
+            "prob_up": 59.2,
             "correct": true
           },
           {
@@ -6352,7 +6352,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.22,
-            "prob_up": 50.6,
+            "prob_up": 54.5,
             "correct": true
           },
           {
@@ -6360,7 +6360,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.37,
-            "prob_up": 68.7,
+            "prob_up": 63.1,
             "correct": true
           },
           {
@@ -6368,7 +6368,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.05,
-            "prob_up": 50.2,
+            "prob_up": 52.6,
             "correct": false
           },
           {
@@ -6376,7 +6376,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.08,
-            "prob_up": 53.1,
+            "prob_up": 57.1,
             "correct": true
           },
           {
@@ -6384,7 +6384,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.99,
-            "prob_up": 36.1,
+            "prob_up": 41.8,
             "correct": false
           },
           {
@@ -6392,7 +6392,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.04,
-            "prob_up": 53.0,
+            "prob_up": 55.6,
             "correct": true
           },
           {
@@ -6400,7 +6400,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.4,
-            "prob_up": 58.4,
+            "prob_up": 56.6,
             "correct": true
           },
           {
@@ -6408,23 +6408,23 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.62,
-            "prob_up": 39.8,
+            "prob_up": 45.2,
             "correct": false
           },
           {
             "symbol": "FFC",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.08,
-            "prob_up": 49.9,
-            "correct": true
+            "prob_up": 51.8,
+            "correct": false
           },
           {
             "symbol": "FFL",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.93,
-            "prob_up": 60.0,
+            "prob_up": 62.1,
             "correct": true
           },
           {
@@ -6432,7 +6432,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.39,
-            "prob_up": 54.2,
+            "prob_up": 57.2,
             "correct": true
           },
           {
@@ -6440,7 +6440,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.33,
-            "prob_up": 53.6,
+            "prob_up": 57.9,
             "correct": false
           },
           {
@@ -6448,7 +6448,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.02,
-            "prob_up": 56.4,
+            "prob_up": 55.8,
             "correct": true
           },
           {
@@ -6456,7 +6456,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.91,
-            "prob_up": 62.7,
+            "prob_up": 65.7,
             "correct": false
           },
           {
@@ -6464,23 +6464,23 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.42,
-            "prob_up": 42.3,
+            "prob_up": 46.1,
             "correct": false
           },
           {
             "symbol": "HALEON",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.16,
-            "prob_up": 49.4,
-            "correct": false
+            "prob_up": 51.1,
+            "correct": true
           },
           {
             "symbol": "HBL",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.42,
-            "prob_up": 42.1,
+            "prob_up": 48.5,
             "correct": false
           },
           {
@@ -6488,7 +6488,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.96,
-            "prob_up": 58.5,
+            "prob_up": 57.1,
             "correct": true
           },
           {
@@ -6496,7 +6496,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.72,
-            "prob_up": 37.6,
+            "prob_up": 40.2,
             "correct": true
           },
           {
@@ -6504,7 +6504,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.12,
-            "prob_up": 63.6,
+            "prob_up": 62.7,
             "correct": false
           },
           {
@@ -6512,7 +6512,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.28,
-            "prob_up": 55.7,
+            "prob_up": 58.8,
             "correct": true
           },
           {
@@ -6520,23 +6520,23 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 4.06,
-            "prob_up": 53.2,
+            "prob_up": 62.1,
             "correct": true
           },
           {
             "symbol": "ILP",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.04,
-            "prob_up": 46.6,
-            "correct": true
+            "prob_up": 51.3,
+            "correct": false
           },
           {
             "symbol": "IMAGE",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.52,
-            "prob_up": 63.8,
+            "prob_up": 64.4,
             "correct": true
           },
           {
@@ -6544,7 +6544,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.12,
-            "prob_up": 55.8,
+            "prob_up": 58.0,
             "correct": true
           },
           {
@@ -6552,7 +6552,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.36,
-            "prob_up": 70.9,
+            "prob_up": 64.9,
             "correct": true
           },
           {
@@ -6560,7 +6560,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.11,
-            "prob_up": 50.6,
+            "prob_up": 52.4,
             "correct": false
           },
           {
@@ -6568,7 +6568,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.33,
-            "prob_up": 36.7,
+            "prob_up": 46.7,
             "correct": false
           },
           {
@@ -6576,23 +6576,23 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.23,
-            "prob_up": 70.3,
+            "prob_up": 63.9,
             "correct": true
           },
           {
             "symbol": "KAPCO",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.71,
-            "prob_up": 46.9,
-            "correct": true
+            "prob_up": 51.1,
+            "correct": false
           },
           {
             "symbol": "KEL",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.74,
-            "prob_up": 66.7,
+            "prob_up": 69.4,
             "correct": true
           },
           {
@@ -6600,23 +6600,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.52,
-            "prob_up": 46.8,
+            "prob_up": 50.0,
             "correct": true
           },
           {
             "symbol": "KTML",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.66,
-            "prob_up": 48.9,
-            "correct": true
+            "prob_up": 53.6,
+            "correct": false
           },
           {
             "symbol": "LCI",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.16,
-            "prob_up": 64.2,
+            "prob_up": 61.2,
             "correct": true
           },
           {
@@ -6624,31 +6624,31 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.51,
-            "prob_up": 54.9,
+            "prob_up": 53.5,
             "correct": false
           },
           {
             "symbol": "LUCK",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.12,
-            "prob_up": 46.8,
-            "correct": true
+            "prob_up": 50.7,
+            "correct": false
           },
           {
             "symbol": "MARI",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.15,
-            "prob_up": 42.5,
-            "correct": true
+            "prob_up": 51.0,
+            "correct": false
           },
           {
             "symbol": "MCB",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.45,
-            "prob_up": 56.5,
+            "prob_up": 57.4,
             "correct": false
           },
           {
@@ -6656,23 +6656,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.2,
-            "prob_up": 40.0,
+            "prob_up": 43.9,
             "correct": true
           },
           {
             "symbol": "MLCF",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.21,
-            "prob_up": 45.8,
-            "correct": true
+            "prob_up": 53.3,
+            "correct": false
           },
           {
             "symbol": "MTL",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.22,
-            "prob_up": 56.1,
+            "prob_up": 56.2,
             "correct": true
           },
           {
@@ -6680,7 +6680,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.62,
-            "prob_up": 52.0,
+            "prob_up": 53.5,
             "correct": false
           },
           {
@@ -6688,23 +6688,23 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 7.87,
-            "prob_up": 53.8,
+            "prob_up": 57.6,
             "correct": true
           },
           {
             "symbol": "NBP",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.62,
-            "prob_up": 49.4,
-            "correct": false
+            "prob_up": 50.4,
+            "correct": true
           },
           {
             "symbol": "NCPL",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.12,
-            "prob_up": 55.6,
+            "prob_up": 62.5,
             "correct": false
           },
           {
@@ -6712,7 +6712,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.09,
-            "prob_up": 54.4,
+            "prob_up": 55.7,
             "correct": true
           },
           {
@@ -6720,7 +6720,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.86,
-            "prob_up": 56.0,
+            "prob_up": 58.5,
             "correct": false
           },
           {
@@ -6728,23 +6728,23 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.2,
-            "prob_up": 50.6,
+            "prob_up": 54.5,
             "correct": true
           },
           {
             "symbol": "OGDC",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.91,
-            "prob_up": 44.5,
-            "correct": false
+            "prob_up": 53.4,
+            "correct": true
           },
           {
             "symbol": "PAEL",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.34,
-            "prob_up": 83.3,
+            "prob_up": 78.4,
             "correct": false
           },
           {
@@ -6752,7 +6752,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.24,
-            "prob_up": 50.5,
+            "prob_up": 53.4,
             "correct": true
           },
           {
@@ -6760,7 +6760,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.69,
-            "prob_up": 69.9,
+            "prob_up": 78.5,
             "correct": true
           },
           {
@@ -6768,23 +6768,23 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.65,
-            "prob_up": 37.5,
+            "prob_up": 39.0,
             "correct": false
           },
           {
             "symbol": "PIOC",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.12,
-            "prob_up": 46.9,
-            "correct": true
+            "prob_up": 53.1,
+            "correct": false
           },
           {
             "symbol": "PKGS",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.3,
-            "prob_up": 44.4,
+            "prob_up": 47.3,
             "correct": true
           },
           {
@@ -6792,7 +6792,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.33,
-            "prob_up": 45.9,
+            "prob_up": 48.8,
             "correct": false
           },
           {
@@ -6800,7 +6800,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -4.72,
-            "prob_up": 50.4,
+            "prob_up": 51.0,
             "correct": false
           },
           {
@@ -6808,7 +6808,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.18,
-            "prob_up": 51.0,
+            "prob_up": 55.7,
             "correct": true
           },
           {
@@ -6816,7 +6816,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.54,
-            "prob_up": 52.7,
+            "prob_up": 56.2,
             "correct": true
           },
           {
@@ -6824,7 +6824,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.68,
-            "prob_up": 43.6,
+            "prob_up": 46.4,
             "correct": true
           },
           {
@@ -6832,39 +6832,39 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.44,
-            "prob_up": 69.1,
+            "prob_up": 64.8,
             "correct": true
           },
           {
             "symbol": "PTC",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.07,
-            "prob_up": 53.6,
-            "correct": true
+            "prob_up": 47.8,
+            "correct": false
           },
           {
             "symbol": "SAZEW",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.57,
-            "prob_up": 70.0,
+            "prob_up": 71.2,
             "correct": true
           },
           {
             "symbol": "SCBPL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.46,
-            "prob_up": 42.7,
-            "correct": false
+            "prob_up": 52.2,
+            "correct": true
           },
           {
             "symbol": "SEARL",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.4,
-            "prob_up": 59.7,
+            "prob_up": 60.3,
             "correct": true
           },
           {
@@ -6872,23 +6872,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.43,
-            "prob_up": 41.7,
+            "prob_up": 43.4,
             "correct": true
           },
           {
             "symbol": "SNGP",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.6,
-            "prob_up": 48.9,
-            "correct": true
+            "prob_up": 56.4,
+            "correct": false
           },
           {
             "symbol": "SRVI",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.38,
-            "prob_up": 71.1,
+            "prob_up": 68.2,
             "correct": true
           },
           {
@@ -6896,7 +6896,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 1.05,
-            "prob_up": 42.0,
+            "prob_up": 43.8,
             "correct": false
           },
           {
@@ -6904,7 +6904,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -6.11,
-            "prob_up": 40.7,
+            "prob_up": 46.5,
             "correct": true
           },
           {
@@ -6912,23 +6912,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.17,
-            "prob_up": 31.1,
+            "prob_up": 34.2,
             "correct": true
           },
           {
             "symbol": "TGL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.03,
-            "prob_up": 49.1,
-            "correct": false
+            "prob_up": 52.5,
+            "correct": true
           },
           {
             "symbol": "THALL",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.62,
-            "prob_up": 65.1,
+            "prob_up": 65.5,
             "correct": true
           },
           {
@@ -6936,31 +6936,31 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.14,
-            "prob_up": 53.4,
+            "prob_up": 58.7,
             "correct": true
           },
           {
             "symbol": "TRG",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.11,
-            "prob_up": 51.3,
-            "correct": true
+            "prob_up": 45.9,
+            "correct": false
           },
           {
             "symbol": "UBL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.18,
-            "prob_up": 50.1,
-            "correct": true
+            "prob_up": 49.9,
+            "correct": false
           },
           {
             "symbol": "UPFL",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.3,
-            "prob_up": 53.1,
+            "prob_up": 55.4,
             "correct": true
           },
           {
@@ -6968,23 +6968,23 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.0,
-            "prob_up": 66.8,
+            "prob_up": 66.9,
             "correct": false
           }
         ]
       },
       {
         "date": "2026-12-17",
-        "hits": 39,
+        "hits": 35,
         "total": 94,
-        "accuracy_pct": 41.5,
+        "accuracy_pct": 37.2,
         "rows": [
           {
             "symbol": "ABL",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.27,
-            "prob_up": 65.6,
+            "prob_up": 65.1,
             "correct": true
           },
           {
@@ -6992,7 +6992,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.29,
-            "prob_up": 52.0,
+            "prob_up": 53.8,
             "correct": false
           },
           {
@@ -7000,7 +7000,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.1,
-            "prob_up": 53.1,
+            "prob_up": 53.8,
             "correct": false
           },
           {
@@ -7008,7 +7008,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.58,
-            "prob_up": 54.2,
+            "prob_up": 53.0,
             "correct": true
           },
           {
@@ -7016,7 +7016,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -4.06,
-            "prob_up": 67.5,
+            "prob_up": 63.9,
             "correct": false
           },
           {
@@ -7024,7 +7024,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.88,
-            "prob_up": 50.0,
+            "prob_up": 48.8,
             "correct": true
           },
           {
@@ -7032,39 +7032,39 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.01,
-            "prob_up": 50.5,
+            "prob_up": 52.9,
             "correct": false
           },
           {
             "symbol": "ATLH",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.17,
-            "prob_up": 49.8,
-            "correct": false
+            "prob_up": 54.3,
+            "correct": true
           },
           {
             "symbol": "ATRL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.38,
-            "prob_up": 48.1,
+            "prob_up": 45.4,
             "correct": true
           },
           {
             "symbol": "BAFL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.38,
-            "prob_up": 50.1,
-            "correct": true
+            "prob_up": 49.6,
+            "correct": false
           },
           {
             "symbol": "BAHL",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.3,
-            "prob_up": 51.0,
+            "prob_up": 53.8,
             "correct": false
           },
           {
@@ -7072,7 +7072,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.26,
-            "prob_up": 71.3,
+            "prob_up": 67.9,
             "correct": false
           },
           {
@@ -7080,7 +7080,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.83,
-            "prob_up": 40.5,
+            "prob_up": 48.5,
             "correct": true
           },
           {
@@ -7088,7 +7088,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.08,
-            "prob_up": 45.3,
+            "prob_up": 47.5,
             "correct": true
           },
           {
@@ -7096,7 +7096,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.84,
-            "prob_up": 55.7,
+            "prob_up": 58.6,
             "correct": false
           },
           {
@@ -7104,7 +7104,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.07,
-            "prob_up": 36.9,
+            "prob_up": 42.3,
             "correct": true
           },
           {
@@ -7112,7 +7112,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.56,
-            "prob_up": 51.4,
+            "prob_up": 54.6,
             "correct": false
           },
           {
@@ -7120,7 +7120,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -2.31,
-            "prob_up": 44.0,
+            "prob_up": 46.2,
             "correct": true
           },
           {
@@ -7128,7 +7128,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.26,
-            "prob_up": 40.4,
+            "prob_up": 45.8,
             "correct": true
           },
           {
@@ -7136,7 +7136,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.42,
-            "prob_up": 55.2,
+            "prob_up": 55.4,
             "correct": false
           },
           {
@@ -7144,23 +7144,23 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.01,
-            "prob_up": 52.8,
+            "prob_up": 53.7,
             "correct": false
           },
           {
             "symbol": "FABL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.79,
-            "prob_up": 47.3,
-            "correct": true
+            "prob_up": 50.6,
+            "correct": false
           },
           {
             "symbol": "FATIMA",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.34,
-            "prob_up": 50.8,
+            "prob_up": 51.1,
             "correct": false
           },
           {
@@ -7168,7 +7168,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.46,
-            "prob_up": 55.3,
+            "prob_up": 54.3,
             "correct": false
           },
           {
@@ -7176,7 +7176,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.23,
-            "prob_up": 50.8,
+            "prob_up": 52.4,
             "correct": false
           },
           {
@@ -7184,7 +7184,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.27,
-            "prob_up": 53.6,
+            "prob_up": 57.7,
             "correct": false
           },
           {
@@ -7192,7 +7192,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.42,
-            "prob_up": 53.3,
+            "prob_up": 58.7,
             "correct": false
           },
           {
@@ -7200,7 +7200,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.62,
-            "prob_up": 59.7,
+            "prob_up": 61.1,
             "correct": false
           },
           {
@@ -7208,7 +7208,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.08,
-            "prob_up": 63.8,
+            "prob_up": 59.7,
             "correct": false
           },
           {
@@ -7216,7 +7216,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -3.87,
-            "prob_up": 62.4,
+            "prob_up": 59.7,
             "correct": false
           },
           {
@@ -7224,7 +7224,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.62,
-            "prob_up": 55.2,
+            "prob_up": 57.4,
             "correct": true
           },
           {
@@ -7232,7 +7232,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.04,
-            "prob_up": 45.7,
+            "prob_up": 46.0,
             "correct": true
           },
           {
@@ -7240,7 +7240,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.19,
-            "prob_up": 58.3,
+            "prob_up": 58.0,
             "correct": false
           },
           {
@@ -7248,7 +7248,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.69,
-            "prob_up": 55.0,
+            "prob_up": 52.9,
             "correct": false
           },
           {
@@ -7256,39 +7256,39 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.22,
-            "prob_up": 63.5,
+            "prob_up": 56.2,
             "correct": false
           },
           {
             "symbol": "HINOON",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.37,
-            "prob_up": 46.3,
-            "correct": true
+            "prob_up": 52.3,
+            "correct": false
           },
           {
             "symbol": "HMB",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.48,
-            "prob_up": 45.3,
+            "prob_up": 49.5,
             "correct": true
           },
           {
             "symbol": "IBFL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -3.88,
-            "prob_up": 45.4,
-            "correct": true
+            "prob_up": 51.2,
+            "correct": false
           },
           {
             "symbol": "ILP",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.45,
-            "prob_up": 55.6,
+            "prob_up": 56.1,
             "correct": false
           },
           {
@@ -7296,7 +7296,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.14,
-            "prob_up": 58.7,
+            "prob_up": 61.1,
             "correct": false
           },
           {
@@ -7304,7 +7304,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.66,
-            "prob_up": 57.6,
+            "prob_up": 59.2,
             "correct": false
           },
           {
@@ -7312,31 +7312,31 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.78,
-            "prob_up": 34.6,
+            "prob_up": 38.5,
             "correct": true
           },
           {
             "symbol": "ISL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.38,
-            "prob_up": 49.8,
-            "correct": true
+            "prob_up": 53.0,
+            "correct": false
           },
           {
             "symbol": "JDWS",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.26,
-            "prob_up": 44.8,
-            "correct": true
+            "prob_up": 50.9,
+            "correct": false
           },
           {
             "symbol": "JVDC",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.69,
-            "prob_up": 38.6,
+            "prob_up": 40.8,
             "correct": true
           },
           {
@@ -7344,7 +7344,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.59,
-            "prob_up": 54.3,
+            "prob_up": 55.2,
             "correct": false
           },
           {
@@ -7352,7 +7352,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.36,
-            "prob_up": 58.1,
+            "prob_up": 59.6,
             "correct": false
           },
           {
@@ -7360,7 +7360,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.91,
-            "prob_up": 60.8,
+            "prob_up": 56.3,
             "correct": false
           },
           {
@@ -7368,7 +7368,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.72,
-            "prob_up": 53.6,
+            "prob_up": 55.7,
             "correct": false
           },
           {
@@ -7376,23 +7376,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -2.53,
-            "prob_up": 48.4,
+            "prob_up": 49.2,
             "correct": true
           },
           {
             "symbol": "LOTCHEM",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -2.08,
-            "prob_up": 51.7,
-            "correct": false
+            "prob_up": 47.1,
+            "correct": true
           },
           {
             "symbol": "LUCK",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.23,
-            "prob_up": 56.6,
+            "prob_up": 54.8,
             "correct": false
           },
           {
@@ -7400,7 +7400,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.94,
-            "prob_up": 61.5,
+            "prob_up": 60.0,
             "correct": false
           },
           {
@@ -7408,7 +7408,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.02,
-            "prob_up": 42.0,
+            "prob_up": 45.2,
             "correct": true
           },
           {
@@ -7416,7 +7416,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.39,
-            "prob_up": 57.7,
+            "prob_up": 54.8,
             "correct": true
           },
           {
@@ -7424,7 +7424,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.34,
-            "prob_up": 55.9,
+            "prob_up": 57.0,
             "correct": false
           },
           {
@@ -7432,7 +7432,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.51,
-            "prob_up": 52.2,
+            "prob_up": 53.6,
             "correct": false
           },
           {
@@ -7440,7 +7440,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.49,
-            "prob_up": 41.9,
+            "prob_up": 43.6,
             "correct": true
           },
           {
@@ -7448,7 +7448,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.57,
-            "prob_up": 65.1,
+            "prob_up": 63.4,
             "correct": false
           },
           {
@@ -7456,7 +7456,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.18,
-            "prob_up": 53.0,
+            "prob_up": 51.4,
             "correct": false
           },
           {
@@ -7464,7 +7464,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.91,
-            "prob_up": 74.3,
+            "prob_up": 71.0,
             "correct": false
           },
           {
@@ -7472,7 +7472,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.35,
-            "prob_up": 36.1,
+            "prob_up": 39.4,
             "correct": true
           },
           {
@@ -7480,7 +7480,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.03,
-            "prob_up": 57.8,
+            "prob_up": 56.7,
             "correct": false
           },
           {
@@ -7488,7 +7488,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.43,
-            "prob_up": 65.1,
+            "prob_up": 60.5,
             "correct": false
           },
           {
@@ -7496,7 +7496,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.74,
-            "prob_up": 65.6,
+            "prob_up": 64.7,
             "correct": false
           },
           {
@@ -7504,7 +7504,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.41,
-            "prob_up": 35.3,
+            "prob_up": 40.2,
             "correct": true
           },
           {
@@ -7512,7 +7512,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.08,
-            "prob_up": 54.5,
+            "prob_up": 56.3,
             "correct": true
           },
           {
@@ -7520,7 +7520,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -3.99,
-            "prob_up": 52.6,
+            "prob_up": 55.4,
             "correct": false
           },
           {
@@ -7528,7 +7528,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.91,
-            "prob_up": 63.2,
+            "prob_up": 57.4,
             "correct": true
           },
           {
@@ -7536,39 +7536,39 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.01,
-            "prob_up": 54.4,
+            "prob_up": 57.5,
             "correct": false
           },
           {
             "symbol": "PKGS",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.04,
-            "prob_up": 48.9,
-            "correct": false
+            "prob_up": 52.0,
+            "correct": true
           },
           {
             "symbol": "POL",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.28,
-            "prob_up": 52.6,
+            "prob_up": 53.5,
             "correct": true
           },
           {
             "symbol": "POWER",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.34,
-            "prob_up": 49.7,
-            "correct": true
+            "prob_up": 51.4,
+            "correct": false
           },
           {
             "symbol": "PPL",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.11,
-            "prob_up": 59.4,
+            "prob_up": 57.2,
             "correct": false
           },
           {
@@ -7576,23 +7576,23 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.32,
-            "prob_up": 50.2,
+            "prob_up": 53.3,
             "correct": false
           },
           {
             "symbol": "PSO",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.23,
-            "prob_up": 48.4,
-            "correct": true
+            "prob_up": 50.2,
+            "correct": false
           },
           {
             "symbol": "PSX",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.77,
-            "prob_up": 45.2,
+            "prob_up": 48.3,
             "correct": true
           },
           {
@@ -7600,7 +7600,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.82,
-            "prob_up": 47.6,
+            "prob_up": 43.2,
             "correct": true
           },
           {
@@ -7608,7 +7608,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 3.39,
-            "prob_up": 62.0,
+            "prob_up": 67.2,
             "correct": true
           },
           {
@@ -7616,7 +7616,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.64,
-            "prob_up": 56.1,
+            "prob_up": 59.9,
             "correct": false
           },
           {
@@ -7624,7 +7624,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.95,
-            "prob_up": 59.4,
+            "prob_up": 57.0,
             "correct": false
           },
           {
@@ -7632,7 +7632,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.04,
-            "prob_up": 56.7,
+            "prob_up": 57.0,
             "correct": false
           },
           {
@@ -7640,7 +7640,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.29,
-            "prob_up": 65.5,
+            "prob_up": 62.9,
             "correct": false
           },
           {
@@ -7648,7 +7648,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.81,
-            "prob_up": 33.5,
+            "prob_up": 36.5,
             "correct": true
           },
           {
@@ -7656,7 +7656,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.14,
-            "prob_up": 65.4,
+            "prob_up": 55.9,
             "correct": false
           },
           {
@@ -7664,7 +7664,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 9.95,
-            "prob_up": 71.0,
+            "prob_up": 65.9,
             "correct": true
           },
           {
@@ -7672,7 +7672,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.43,
-            "prob_up": 57.7,
+            "prob_up": 53.2,
             "correct": true
           },
           {
@@ -7680,7 +7680,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.29,
-            "prob_up": 53.9,
+            "prob_up": 57.3,
             "correct": false
           },
           {
@@ -7688,7 +7688,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.74,
-            "prob_up": 43.8,
+            "prob_up": 49.6,
             "correct": true
           },
           {
@@ -7696,7 +7696,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.8,
-            "prob_up": 56.4,
+            "prob_up": 55.3,
             "correct": false
           },
           {
@@ -7704,7 +7704,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.39,
-            "prob_up": 43.4,
+            "prob_up": 41.3,
             "correct": true
           },
           {
@@ -7712,39 +7712,39 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.58,
-            "prob_up": 75.5,
+            "prob_up": 74.0,
             "correct": false
           },
           {
             "symbol": "UPFL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.09,
-            "prob_up": 45.0,
-            "correct": false
+            "prob_up": 51.6,
+            "correct": true
           },
           {
             "symbol": "YOUW",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -4.13,
-            "prob_up": 53.6,
+            "prob_up": 59.6,
             "correct": false
           }
         ]
       },
       {
         "date": "2026-12-16",
-        "hits": 55,
+        "hits": 51,
         "total": 94,
-        "accuracy_pct": 58.5,
+        "accuracy_pct": 54.3,
         "rows": [
           {
             "symbol": "ABL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.62,
-            "prob_up": 37.8,
+            "prob_up": 42.6,
             "correct": true
           },
           {
@@ -7752,7 +7752,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 1.53,
-            "prob_up": 42.2,
+            "prob_up": 47.6,
             "correct": false
           },
           {
@@ -7760,7 +7760,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.82,
-            "prob_up": 44.7,
+            "prob_up": 46.7,
             "correct": true
           },
           {
@@ -7768,7 +7768,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.33,
-            "prob_up": 49.1,
+            "prob_up": 49.9,
             "correct": true
           },
           {
@@ -7776,7 +7776,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -3.97,
-            "prob_up": 44.5,
+            "prob_up": 48.6,
             "correct": true
           },
           {
@@ -7784,7 +7784,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.13,
-            "prob_up": 48.6,
+            "prob_up": 46.8,
             "correct": false
           },
           {
@@ -7792,23 +7792,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.01,
-            "prob_up": 44.0,
+            "prob_up": 44.3,
             "correct": true
           },
           {
             "symbol": "ATLH",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.42,
-            "prob_up": 48.2,
-            "correct": true
+            "prob_up": 53.3,
+            "correct": false
           },
           {
             "symbol": "ATRL",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.17,
-            "prob_up": 61.5,
+            "prob_up": 53.3,
             "correct": false
           },
           {
@@ -7816,7 +7816,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.29,
-            "prob_up": 50.0,
+            "prob_up": 49.1,
             "correct": true
           },
           {
@@ -7824,7 +7824,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.26,
-            "prob_up": 54.8,
+            "prob_up": 55.5,
             "correct": true
           },
           {
@@ -7832,7 +7832,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.72,
-            "prob_up": 32.1,
+            "prob_up": 36.7,
             "correct": true
           },
           {
@@ -7840,7 +7840,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.03,
-            "prob_up": 63.6,
+            "prob_up": 62.0,
             "correct": true
           },
           {
@@ -7848,23 +7848,23 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.16,
-            "prob_up": 45.9,
+            "prob_up": 49.6,
             "correct": false
           },
           {
             "symbol": "CHCC",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.21,
-            "prob_up": 46.2,
-            "correct": true
+            "prob_up": 51.9,
+            "correct": false
           },
           {
             "symbol": "CNERGY",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.71,
-            "prob_up": 67.4,
+            "prob_up": 60.7,
             "correct": false
           },
           {
@@ -7872,7 +7872,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.7,
-            "prob_up": 54.4,
+            "prob_up": 55.0,
             "correct": false
           },
           {
@@ -7880,7 +7880,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.32,
-            "prob_up": 56.0,
+            "prob_up": 53.3,
             "correct": true
           },
           {
@@ -7888,7 +7888,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.26,
-            "prob_up": 57.9,
+            "prob_up": 58.3,
             "correct": true
           },
           {
@@ -7896,7 +7896,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.95,
-            "prob_up": 45.8,
+            "prob_up": 48.2,
             "correct": true
           },
           {
@@ -7904,7 +7904,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.03,
-            "prob_up": 52.3,
+            "prob_up": 51.4,
             "correct": false
           },
           {
@@ -7912,7 +7912,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.09,
-            "prob_up": 52.5,
+            "prob_up": 53.7,
             "correct": false
           },
           {
@@ -7920,7 +7920,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.22,
-            "prob_up": 43.5,
+            "prob_up": 47.2,
             "correct": true
           },
           {
@@ -7928,7 +7928,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.13,
-            "prob_up": 40.3,
+            "prob_up": 43.3,
             "correct": true
           },
           {
@@ -7936,7 +7936,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.07,
-            "prob_up": 50.9,
+            "prob_up": 53.5,
             "correct": true
           },
           {
@@ -7944,7 +7944,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.14,
-            "prob_up": 58.9,
+            "prob_up": 60.7,
             "correct": true
           },
           {
@@ -7952,23 +7952,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.35,
-            "prob_up": 42.3,
+            "prob_up": 48.6,
             "correct": true
           },
           {
             "symbol": "GADT",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.78,
-            "prob_up": 46.1,
-            "correct": true
+            "prob_up": 51.3,
+            "correct": false
           },
           {
             "symbol": "GHGL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.48,
-            "prob_up": 48.8,
+            "prob_up": 49.6,
             "correct": true
           },
           {
@@ -7976,7 +7976,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.87,
-            "prob_up": 38.9,
+            "prob_up": 45.4,
             "correct": true
           },
           {
@@ -7984,23 +7984,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.77,
-            "prob_up": 40.7,
+            "prob_up": 45.8,
             "correct": true
           },
           {
             "symbol": "HALEON",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.27,
-            "prob_up": 48.5,
-            "correct": false
+            "prob_up": 52.0,
+            "correct": true
           },
           {
             "symbol": "HBL",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.24,
-            "prob_up": 50.2,
+            "prob_up": 52.5,
             "correct": true
           },
           {
@@ -8008,7 +8008,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.18,
-            "prob_up": 48.7,
+            "prob_up": 47.6,
             "correct": true
           },
           {
@@ -8016,7 +8016,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 3.48,
-            "prob_up": 45.2,
+            "prob_up": 47.9,
             "correct": false
           },
           {
@@ -8024,7 +8024,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.53,
-            "prob_up": 64.5,
+            "prob_up": 63.8,
             "correct": false
           },
           {
@@ -8032,7 +8032,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.13,
-            "prob_up": 45.2,
+            "prob_up": 49.5,
             "correct": false
           },
           {
@@ -8040,7 +8040,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.27,
-            "prob_up": 45.2,
+            "prob_up": 43.0,
             "correct": true
           },
           {
@@ -8048,7 +8048,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.97,
-            "prob_up": 37.4,
+            "prob_up": 39.5,
             "correct": true
           },
           {
@@ -8056,7 +8056,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.56,
-            "prob_up": 58.2,
+            "prob_up": 60.3,
             "correct": false
           },
           {
@@ -8064,7 +8064,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.03,
-            "prob_up": 50.0,
+            "prob_up": 55.7,
             "correct": false
           },
           {
@@ -8072,7 +8072,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.97,
-            "prob_up": 44.8,
+            "prob_up": 41.0,
             "correct": true
           },
           {
@@ -8080,7 +8080,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.46,
-            "prob_up": 51.9,
+            "prob_up": 53.2,
             "correct": false
           },
           {
@@ -8088,7 +8088,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.13,
-            "prob_up": 52.9,
+            "prob_up": 57.5,
             "correct": false
           },
           {
@@ -8096,7 +8096,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.96,
-            "prob_up": 57.3,
+            "prob_up": 55.9,
             "correct": true
           },
           {
@@ -8104,7 +8104,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.15,
-            "prob_up": 38.0,
+            "prob_up": 41.2,
             "correct": true
           },
           {
@@ -8112,7 +8112,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.3,
-            "prob_up": 58.8,
+            "prob_up": 56.8,
             "correct": false
           },
           {
@@ -8120,7 +8120,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.39,
-            "prob_up": 36.7,
+            "prob_up": 37.5,
             "correct": true
           },
           {
@@ -8128,7 +8128,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": 0.0,
-            "prob_up": 59.1,
+            "prob_up": 58.7,
             "correct": false
           },
           {
@@ -8136,7 +8136,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.54,
-            "prob_up": 45.4,
+            "prob_up": 47.1,
             "correct": true
           },
           {
@@ -8144,7 +8144,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.08,
-            "prob_up": 44.6,
+            "prob_up": 43.4,
             "correct": true
           },
           {
@@ -8152,7 +8152,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.94,
-            "prob_up": 39.4,
+            "prob_up": 42.3,
             "correct": true
           },
           {
@@ -8160,7 +8160,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.28,
-            "prob_up": 45.8,
+            "prob_up": 49.7,
             "correct": true
           },
           {
@@ -8168,7 +8168,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.73,
-            "prob_up": 60.7,
+            "prob_up": 58.2,
             "correct": true
           },
           {
@@ -8176,7 +8176,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.5,
-            "prob_up": 40.5,
+            "prob_up": 44.6,
             "correct": true
           },
           {
@@ -8184,7 +8184,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.0,
-            "prob_up": 42.9,
+            "prob_up": 46.6,
             "correct": true
           },
           {
@@ -8192,7 +8192,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.07,
-            "prob_up": 50.8,
+            "prob_up": 53.2,
             "correct": true
           },
           {
@@ -8200,7 +8200,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.96,
-            "prob_up": 50.6,
+            "prob_up": 55.1,
             "correct": true
           },
           {
@@ -8208,7 +8208,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.19,
-            "prob_up": 62.1,
+            "prob_up": 60.2,
             "correct": false
           },
           {
@@ -8216,7 +8216,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.56,
-            "prob_up": 42.6,
+            "prob_up": 44.6,
             "correct": false
           },
           {
@@ -8224,7 +8224,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.76,
-            "prob_up": 52.9,
+            "prob_up": 57.4,
             "correct": false
           },
           {
@@ -8232,31 +8232,31 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.46,
-            "prob_up": 53.1,
+            "prob_up": 57.6,
             "correct": true
           },
           {
             "symbol": "NML",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.98,
-            "prob_up": 49.3,
-            "correct": true
+            "prob_up": 51.0,
+            "correct": false
           },
           {
             "symbol": "NPL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.39,
-            "prob_up": 50.0,
-            "correct": true
+            "prob_up": 54.4,
+            "correct": false
           },
           {
             "symbol": "OGDC",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.45,
-            "prob_up": 54.2,
+            "prob_up": 55.3,
             "correct": false
           },
           {
@@ -8264,7 +8264,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.51,
-            "prob_up": 73.3,
+            "prob_up": 65.8,
             "correct": true
           },
           {
@@ -8272,7 +8272,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.32,
-            "prob_up": 55.9,
+            "prob_up": 56.2,
             "correct": false
           },
           {
@@ -8280,7 +8280,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.53,
-            "prob_up": 51.2,
+            "prob_up": 60.8,
             "correct": false
           },
           {
@@ -8288,7 +8288,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.91,
-            "prob_up": 36.8,
+            "prob_up": 45.0,
             "correct": false
           },
           {
@@ -8296,7 +8296,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.63,
-            "prob_up": 39.4,
+            "prob_up": 47.8,
             "correct": true
           },
           {
@@ -8304,7 +8304,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.22,
-            "prob_up": 43.1,
+            "prob_up": 49.5,
             "correct": false
           },
           {
@@ -8312,7 +8312,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.11,
-            "prob_up": 44.4,
+            "prob_up": 48.2,
             "correct": true
           },
           {
@@ -8320,7 +8320,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.19,
-            "prob_up": 45.0,
+            "prob_up": 49.5,
             "correct": false
           },
           {
@@ -8328,7 +8328,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.96,
-            "prob_up": 54.9,
+            "prob_up": 51.5,
             "correct": false
           },
           {
@@ -8336,7 +8336,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.26,
-            "prob_up": 33.5,
+            "prob_up": 32.5,
             "correct": true
           },
           {
@@ -8349,18 +8349,18 @@
           },
           {
             "symbol": "PSX",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": 0.0,
-            "prob_up": 50.5,
-            "correct": false
+            "prob_up": 49.7,
+            "correct": true
           },
           {
             "symbol": "PTC",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.15,
-            "prob_up": 58.3,
+            "prob_up": 50.4,
             "correct": false
           },
           {
@@ -8368,7 +8368,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.36,
-            "prob_up": 72.3,
+            "prob_up": 68.6,
             "correct": false
           },
           {
@@ -8376,23 +8376,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.57,
-            "prob_up": 36.8,
+            "prob_up": 39.2,
             "correct": true
           },
           {
             "symbol": "SEARL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.82,
-            "prob_up": 48.5,
-            "correct": true
+            "prob_up": 50.3,
+            "correct": false
           },
           {
             "symbol": "SHFA",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.09,
-            "prob_up": 43.0,
+            "prob_up": 47.2,
             "correct": true
           },
           {
@@ -8400,7 +8400,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.01,
-            "prob_up": 51.0,
+            "prob_up": 53.4,
             "correct": false
           },
           {
@@ -8408,7 +8408,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.27,
-            "prob_up": 63.4,
+            "prob_up": 59.6,
             "correct": true
           },
           {
@@ -8416,7 +8416,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.75,
-            "prob_up": 42.9,
+            "prob_up": 41.6,
             "correct": true
           },
           {
@@ -8424,7 +8424,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 10.0,
-            "prob_up": 39.0,
+            "prob_up": 43.9,
             "correct": false
           },
           {
@@ -8432,31 +8432,31 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -2.18,
-            "prob_up": 44.8,
+            "prob_up": 43.2,
             "correct": true
           },
           {
             "symbol": "TGL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.5,
-            "prob_up": 45.9,
-            "correct": true
+            "prob_up": 51.6,
+            "correct": false
           },
           {
             "symbol": "THALL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.13,
-            "prob_up": 46.5,
-            "correct": false
+            "prob_up": 50.7,
+            "correct": true
           },
           {
             "symbol": "THCCL",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.4,
-            "prob_up": 52.4,
+            "prob_up": 50.5,
             "correct": false
           },
           {
@@ -8464,7 +8464,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.71,
-            "prob_up": 44.1,
+            "prob_up": 40.3,
             "correct": false
           },
           {
@@ -8472,7 +8472,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 4.17,
-            "prob_up": 72.7,
+            "prob_up": 62.9,
             "correct": true
           },
           {
@@ -8480,7 +8480,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.16,
-            "prob_up": 63.5,
+            "prob_up": 63.4,
             "correct": false
           },
           {
@@ -8488,47 +8488,47 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -3.82,
-            "prob_up": 56.1,
+            "prob_up": 52.6,
             "correct": false
           }
         ]
       },
       {
         "date": "2026-12-15",
-        "hits": 43,
+        "hits": 49,
         "total": 94,
-        "accuracy_pct": 45.7,
+        "accuracy_pct": 52.1,
         "rows": [
           {
             "symbol": "ABL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.31,
-            "prob_up": 49.7,
-            "correct": false
+            "prob_up": 52.3,
+            "correct": true
           },
           {
             "symbol": "ABOT",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.48,
-            "prob_up": 50.5,
+            "prob_up": 53.4,
             "correct": true
           },
           {
             "symbol": "AGP",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.03,
-            "prob_up": 50.6,
-            "correct": false
+            "prob_up": 49.9,
+            "correct": true
           },
           {
             "symbol": "AICL",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.11,
-            "prob_up": 56.8,
+            "prob_up": 54.1,
             "correct": false
           },
           {
@@ -8536,39 +8536,39 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.45,
-            "prob_up": 60.1,
+            "prob_up": 57.8,
             "correct": false
           },
           {
             "symbol": "AKBL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.38,
-            "prob_up": 52.0,
-            "correct": false
+            "prob_up": 48.6,
+            "correct": true
           },
           {
             "symbol": "APL",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.5,
-            "prob_up": 44.4,
+            "prob_up": 48.6,
             "correct": false
           },
           {
             "symbol": "ATLH",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.05,
-            "prob_up": 49.3,
-            "correct": true
+            "prob_up": 52.4,
+            "correct": false
           },
           {
             "symbol": "ATRL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.15,
-            "prob_up": 48.9,
+            "prob_up": 46.7,
             "correct": true
           },
           {
@@ -8576,7 +8576,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.21,
-            "prob_up": 48.9,
+            "prob_up": 46.6,
             "correct": false
           },
           {
@@ -8584,7 +8584,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.02,
-            "prob_up": 54.3,
+            "prob_up": 54.9,
             "correct": true
           },
           {
@@ -8592,7 +8592,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": 0.0,
-            "prob_up": 61.3,
+            "prob_up": 58.0,
             "correct": false
           },
           {
@@ -8600,7 +8600,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.06,
-            "prob_up": 42.2,
+            "prob_up": 47.1,
             "correct": true
           },
           {
@@ -8608,7 +8608,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.08,
-            "prob_up": 61.6,
+            "prob_up": 59.8,
             "correct": true
           },
           {
@@ -8616,7 +8616,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.45,
-            "prob_up": 52.1,
+            "prob_up": 54.1,
             "correct": false
           },
           {
@@ -8624,7 +8624,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.05,
-            "prob_up": 35.5,
+            "prob_up": 35.1,
             "correct": true
           },
           {
@@ -8632,7 +8632,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 1.07,
-            "prob_up": 44.6,
+            "prob_up": 47.5,
             "correct": false
           },
           {
@@ -8640,7 +8640,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.3,
-            "prob_up": 54.9,
+            "prob_up": 52.0,
             "correct": false
           },
           {
@@ -8648,7 +8648,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.05,
-            "prob_up": 38.8,
+            "prob_up": 42.2,
             "correct": true
           },
           {
@@ -8656,7 +8656,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.87,
-            "prob_up": 55.2,
+            "prob_up": 51.7,
             "correct": false
           },
           {
@@ -8664,7 +8664,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 1.58,
-            "prob_up": 47.2,
+            "prob_up": 49.6,
             "correct": false
           },
           {
@@ -8672,7 +8672,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.47,
-            "prob_up": 49.7,
+            "prob_up": 49.6,
             "correct": true
           },
           {
@@ -8680,7 +8680,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.05,
-            "prob_up": 64.0,
+            "prob_up": 59.9,
             "correct": false
           },
           {
@@ -8688,7 +8688,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.1,
-            "prob_up": 61.0,
+            "prob_up": 53.8,
             "correct": true
           },
           {
@@ -8696,7 +8696,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.12,
-            "prob_up": 54.6,
+            "prob_up": 56.0,
             "correct": true
           },
           {
@@ -8704,7 +8704,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.0,
-            "prob_up": 53.5,
+            "prob_up": 55.7,
             "correct": false
           },
           {
@@ -8712,23 +8712,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.56,
-            "prob_up": 41.1,
+            "prob_up": 44.8,
             "correct": true
           },
           {
             "symbol": "GADT",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.05,
-            "prob_up": 45.6,
-            "correct": true
+            "prob_up": 52.0,
+            "correct": false
           },
           {
             "symbol": "GHGL",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.0,
-            "prob_up": 64.8,
+            "prob_up": 61.7,
             "correct": false
           },
           {
@@ -8736,7 +8736,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.11,
-            "prob_up": 61.0,
+            "prob_up": 58.7,
             "correct": true
           },
           {
@@ -8744,7 +8744,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.24,
-            "prob_up": 56.9,
+            "prob_up": 56.7,
             "correct": true
           },
           {
@@ -8752,7 +8752,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.41,
-            "prob_up": 57.5,
+            "prob_up": 57.6,
             "correct": false
           },
           {
@@ -8760,7 +8760,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.37,
-            "prob_up": 55.8,
+            "prob_up": 53.7,
             "correct": true
           },
           {
@@ -8768,7 +8768,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.42,
-            "prob_up": 59.0,
+            "prob_up": 52.4,
             "correct": false
           },
           {
@@ -8776,7 +8776,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.17,
-            "prob_up": 57.6,
+            "prob_up": 53.5,
             "correct": false
           },
           {
@@ -8784,7 +8784,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.46,
-            "prob_up": 41.7,
+            "prob_up": 49.3,
             "correct": true
           },
           {
@@ -8792,39 +8792,39 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.8,
-            "prob_up": 57.0,
+            "prob_up": 56.3,
             "correct": true
           },
           {
             "symbol": "IBFL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": 0.0,
-            "prob_up": 51.4,
-            "correct": false
+            "prob_up": 46.1,
+            "correct": true
           },
           {
             "symbol": "ILP",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.9,
-            "prob_up": 52.3,
+            "prob_up": 51.9,
             "correct": true
           },
           {
             "symbol": "IMAGE",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.95,
-            "prob_up": 47.5,
-            "correct": true
+            "prob_up": 50.0,
+            "correct": false
           },
           {
             "symbol": "INDU",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.28,
-            "prob_up": 64.2,
+            "prob_up": 63.1,
             "correct": false
           },
           {
@@ -8832,7 +8832,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.54,
-            "prob_up": 43.8,
+            "prob_up": 40.3,
             "correct": false
           },
           {
@@ -8840,7 +8840,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.23,
-            "prob_up": 56.6,
+            "prob_up": 57.2,
             "correct": true
           },
           {
@@ -8848,7 +8848,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.38,
-            "prob_up": 50.5,
+            "prob_up": 55.2,
             "correct": false
           },
           {
@@ -8856,7 +8856,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.46,
-            "prob_up": 48.8,
+            "prob_up": 49.5,
             "correct": true
           },
           {
@@ -8864,7 +8864,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.41,
-            "prob_up": 57.4,
+            "prob_up": 58.3,
             "correct": true
           },
           {
@@ -8872,7 +8872,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -2.25,
-            "prob_up": 48.6,
+            "prob_up": 48.7,
             "correct": true
           },
           {
@@ -8880,7 +8880,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.56,
-            "prob_up": 60.2,
+            "prob_up": 55.7,
             "correct": true
           },
           {
@@ -8888,7 +8888,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.55,
-            "prob_up": 43.3,
+            "prob_up": 48.7,
             "correct": true
           },
           {
@@ -8896,23 +8896,23 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.23,
-            "prob_up": 51.1,
+            "prob_up": 51.3,
             "correct": false
           },
           {
             "symbol": "LOTCHEM",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.08,
-            "prob_up": 53.1,
-            "correct": false
+            "prob_up": 47.6,
+            "correct": true
           },
           {
             "symbol": "LUCK",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.55,
-            "prob_up": 54.7,
+            "prob_up": 51.2,
             "correct": true
           },
           {
@@ -8920,7 +8920,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.54,
-            "prob_up": 52.2,
+            "prob_up": 52.5,
             "correct": true
           },
           {
@@ -8928,7 +8928,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.91,
-            "prob_up": 49.6,
+            "prob_up": 48.7,
             "correct": true
           },
           {
@@ -8936,7 +8936,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.14,
-            "prob_up": 57.2,
+            "prob_up": 54.4,
             "correct": true
           },
           {
@@ -8944,7 +8944,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.24,
-            "prob_up": 56.7,
+            "prob_up": 52.1,
             "correct": false
           },
           {
@@ -8952,23 +8952,23 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.21,
-            "prob_up": 57.8,
+            "prob_up": 58.5,
             "correct": false
           },
           {
             "symbol": "MUREB",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.65,
-            "prob_up": 46.5,
-            "correct": false
+            "prob_up": 53.7,
+            "correct": true
           },
           {
             "symbol": "NATF",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.91,
-            "prob_up": 53.4,
+            "prob_up": 54.6,
             "correct": true
           },
           {
@@ -8976,7 +8976,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.04,
-            "prob_up": 54.6,
+            "prob_up": 50.4,
             "correct": true
           },
           {
@@ -8984,7 +8984,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -3.8,
-            "prob_up": 63.3,
+            "prob_up": 59.8,
             "correct": false
           },
           {
@@ -8992,7 +8992,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.84,
-            "prob_up": 55.2,
+            "prob_up": 54.0,
             "correct": false
           },
           {
@@ -9000,7 +9000,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.65,
-            "prob_up": 52.0,
+            "prob_up": 50.3,
             "correct": false
           },
           {
@@ -9008,7 +9008,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.1,
-            "prob_up": 65.1,
+            "prob_up": 63.0,
             "correct": false
           },
           {
@@ -9016,7 +9016,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.34,
-            "prob_up": 59.9,
+            "prob_up": 55.8,
             "correct": false
           },
           {
@@ -9024,7 +9024,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -7.1,
-            "prob_up": 48.5,
+            "prob_up": 45.6,
             "correct": true
           },
           {
@@ -9032,7 +9032,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.05,
-            "prob_up": 44.3,
+            "prob_up": 45.4,
             "correct": true
           },
           {
@@ -9040,7 +9040,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.79,
-            "prob_up": 51.7,
+            "prob_up": 57.9,
             "correct": false
           },
           {
@@ -9048,7 +9048,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.41,
-            "prob_up": 71.5,
+            "prob_up": 64.0,
             "correct": false
           },
           {
@@ -9056,7 +9056,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.42,
-            "prob_up": 69.2,
+            "prob_up": 62.2,
             "correct": false
           },
           {
@@ -9064,7 +9064,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.46,
-            "prob_up": 57.0,
+            "prob_up": 58.6,
             "correct": false
           },
           {
@@ -9072,7 +9072,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.15,
-            "prob_up": 53.2,
+            "prob_up": 52.9,
             "correct": true
           },
           {
@@ -9080,23 +9080,23 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.38,
-            "prob_up": 62.1,
+            "prob_up": 58.4,
             "correct": false
           },
           {
             "symbol": "PPL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.19,
-            "prob_up": 52.3,
-            "correct": false
+            "prob_up": 46.2,
+            "correct": true
           },
           {
             "symbol": "PSEL",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.59,
-            "prob_up": 37.2,
+            "prob_up": 34.9,
             "correct": false
           },
           {
@@ -9104,23 +9104,23 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.03,
-            "prob_up": 47.2,
+            "prob_up": 47.9,
             "correct": false
           },
           {
             "symbol": "PSX",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.25,
-            "prob_up": 54.1,
-            "correct": false
+            "prob_up": 49.0,
+            "correct": true
           },
           {
             "symbol": "PTC",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.33,
-            "prob_up": 42.1,
+            "prob_up": 38.7,
             "correct": true
           },
           {
@@ -9128,7 +9128,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -3.39,
-            "prob_up": 56.8,
+            "prob_up": 54.8,
             "correct": false
           },
           {
@@ -9136,7 +9136,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.95,
-            "prob_up": 52.5,
+            "prob_up": 56.3,
             "correct": true
           },
           {
@@ -9144,7 +9144,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.47,
-            "prob_up": 63.5,
+            "prob_up": 57.6,
             "correct": false
           },
           {
@@ -9152,7 +9152,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.46,
-            "prob_up": 53.0,
+            "prob_up": 54.0,
             "correct": false
           },
           {
@@ -9160,7 +9160,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.0,
-            "prob_up": 51.9,
+            "prob_up": 52.8,
             "correct": false
           },
           {
@@ -9168,7 +9168,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.85,
-            "prob_up": 40.5,
+            "prob_up": 43.2,
             "correct": true
           },
           {
@@ -9176,7 +9176,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": 0.0,
-            "prob_up": 58.5,
+            "prob_up": 51.0,
             "correct": false
           },
           {
@@ -9184,7 +9184,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 5.36,
-            "prob_up": 28.7,
+            "prob_up": 30.9,
             "correct": false
           },
           {
@@ -9192,7 +9192,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.11,
-            "prob_up": 47.4,
+            "prob_up": 45.0,
             "correct": false
           },
           {
@@ -9200,7 +9200,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.96,
-            "prob_up": 56.9,
+            "prob_up": 57.6,
             "correct": false
           },
           {
@@ -9208,23 +9208,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.35,
-            "prob_up": 39.6,
+            "prob_up": 44.5,
             "correct": true
           },
           {
             "symbol": "THCCL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.1,
-            "prob_up": 51.9,
-            "correct": false
+            "prob_up": 48.0,
+            "correct": true
           },
           {
             "symbol": "TRG",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.12,
-            "prob_up": 48.3,
+            "prob_up": 44.2,
             "correct": true
           },
           {
@@ -9232,7 +9232,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.52,
-            "prob_up": 67.4,
+            "prob_up": 55.0,
             "correct": true
           },
           {
@@ -9240,7 +9240,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.74,
-            "prob_up": 45.1,
+            "prob_up": 49.7,
             "correct": true
           },
           {
@@ -9248,31 +9248,31 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -5.76,
-            "prob_up": 39.1,
+            "prob_up": 35.9,
             "correct": true
           }
         ]
       },
       {
         "date": "2026-12-14",
-        "hits": 56,
+        "hits": 58,
         "total": 94,
-        "accuracy_pct": 59.6,
+        "accuracy_pct": 61.7,
         "rows": [
           {
             "symbol": "ABL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.03,
-            "prob_up": 49.0,
-            "correct": true
+            "prob_up": 51.5,
+            "correct": false
           },
           {
             "symbol": "ABOT",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.4,
-            "prob_up": 43.2,
+            "prob_up": 46.0,
             "correct": false
           },
           {
@@ -9280,7 +9280,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.22,
-            "prob_up": 41.2,
+            "prob_up": 42.2,
             "correct": true
           },
           {
@@ -9288,7 +9288,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.1,
-            "prob_up": 46.7,
+            "prob_up": 47.2,
             "correct": true
           },
           {
@@ -9296,7 +9296,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.03,
-            "prob_up": 40.4,
+            "prob_up": 42.3,
             "correct": true
           },
           {
@@ -9304,7 +9304,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 2.31,
-            "prob_up": 49.7,
+            "prob_up": 47.4,
             "correct": false
           },
           {
@@ -9312,7 +9312,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.3,
-            "prob_up": 52.4,
+            "prob_up": 56.1,
             "correct": true
           },
           {
@@ -9320,23 +9320,23 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.21,
-            "prob_up": 35.8,
+            "prob_up": 43.0,
             "correct": false
           },
           {
             "symbol": "ATRL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.5,
-            "prob_up": 53.9,
-            "correct": false
+            "prob_up": 49.5,
+            "correct": true
           },
           {
             "symbol": "BAFL",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 2.08,
-            "prob_up": 44.7,
+            "prob_up": 44.2,
             "correct": false
           },
           {
@@ -9344,7 +9344,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.23,
-            "prob_up": 52.0,
+            "prob_up": 52.9,
             "correct": true
           },
           {
@@ -9352,7 +9352,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.47,
-            "prob_up": 31.0,
+            "prob_up": 34.0,
             "correct": true
           },
           {
@@ -9360,7 +9360,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.34,
-            "prob_up": 59.4,
+            "prob_up": 56.2,
             "correct": true
           },
           {
@@ -9368,7 +9368,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.32,
-            "prob_up": 45.6,
+            "prob_up": 46.8,
             "correct": false
           },
           {
@@ -9376,23 +9376,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.22,
-            "prob_up": 39.8,
+            "prob_up": 42.0,
             "correct": true
           },
           {
             "symbol": "CNERGY",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.35,
-            "prob_up": 50.2,
-            "correct": true
+            "prob_up": 42.8,
+            "correct": false
           },
           {
             "symbol": "COLG",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.57,
-            "prob_up": 53.2,
+            "prob_up": 56.3,
             "correct": true
           },
           {
@@ -9400,7 +9400,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.3,
-            "prob_up": 36.6,
+            "prob_up": 40.9,
             "correct": true
           },
           {
@@ -9408,7 +9408,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.28,
-            "prob_up": 54.3,
+            "prob_up": 55.3,
             "correct": true
           },
           {
@@ -9416,23 +9416,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.27,
-            "prob_up": 42.3,
+            "prob_up": 42.0,
             "correct": true
           },
           {
             "symbol": "EFERT",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.97,
-            "prob_up": 48.3,
-            "correct": false
+            "prob_up": 50.1,
+            "correct": true
           },
           {
             "symbol": "FABL",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 1.09,
-            "prob_up": 43.2,
+            "prob_up": 48.0,
             "correct": false
           },
           {
@@ -9440,7 +9440,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.6,
-            "prob_up": 49.2,
+            "prob_up": 46.2,
             "correct": true
           },
           {
@@ -9448,7 +9448,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.19,
-            "prob_up": 43.6,
+            "prob_up": 42.0,
             "correct": false
           },
           {
@@ -9456,7 +9456,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.24,
-            "prob_up": 50.5,
+            "prob_up": 53.9,
             "correct": true
           },
           {
@@ -9464,7 +9464,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.56,
-            "prob_up": 58.4,
+            "prob_up": 55.5,
             "correct": false
           },
           {
@@ -9472,7 +9472,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.42,
-            "prob_up": 51.1,
+            "prob_up": 54.1,
             "correct": true
           },
           {
@@ -9480,7 +9480,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.97,
-            "prob_up": 55.9,
+            "prob_up": 56.6,
             "correct": false
           },
           {
@@ -9488,7 +9488,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.46,
-            "prob_up": 39.5,
+            "prob_up": 44.9,
             "correct": true
           },
           {
@@ -9496,7 +9496,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.21,
-            "prob_up": 46.5,
+            "prob_up": 49.1,
             "correct": true
           },
           {
@@ -9504,7 +9504,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.14,
-            "prob_up": 42.2,
+            "prob_up": 43.3,
             "correct": true
           },
           {
@@ -9512,7 +9512,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.0,
-            "prob_up": 40.6,
+            "prob_up": 44.1,
             "correct": false
           },
           {
@@ -9520,7 +9520,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.45,
-            "prob_up": 52.6,
+            "prob_up": 51.8,
             "correct": false
           },
           {
@@ -9528,7 +9528,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.9,
-            "prob_up": 42.5,
+            "prob_up": 43.3,
             "correct": true
           },
           {
@@ -9536,7 +9536,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.09,
-            "prob_up": 47.8,
+            "prob_up": 43.5,
             "correct": true
           },
           {
@@ -9544,7 +9544,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.51,
-            "prob_up": 66.7,
+            "prob_up": 64.1,
             "correct": true
           },
           {
@@ -9552,7 +9552,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.36,
-            "prob_up": 53.1,
+            "prob_up": 53.8,
             "correct": false
           },
           {
@@ -9560,7 +9560,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.79,
-            "prob_up": 42.8,
+            "prob_up": 36.4,
             "correct": true
           },
           {
@@ -9568,7 +9568,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.79,
-            "prob_up": 38.5,
+            "prob_up": 42.2,
             "correct": false
           },
           {
@@ -9576,7 +9576,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.05,
-            "prob_up": 41.5,
+            "prob_up": 47.7,
             "correct": true
           },
           {
@@ -9584,31 +9584,31 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.69,
-            "prob_up": 39.5,
+            "prob_up": 43.2,
             "correct": true
           },
           {
             "symbol": "INIL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.02,
-            "prob_up": 52.2,
-            "correct": true
+            "prob_up": 46.4,
+            "correct": false
           },
           {
             "symbol": "ISL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.1,
-            "prob_up": 46.0,
-            "correct": false
+            "prob_up": 51.0,
+            "correct": true
           },
           {
             "symbol": "JDWS",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.08,
-            "prob_up": 53.8,
+            "prob_up": 56.0,
             "correct": true
           },
           {
@@ -9616,7 +9616,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.21,
-            "prob_up": 57.3,
+            "prob_up": 55.4,
             "correct": false
           },
           {
@@ -9624,7 +9624,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.22,
-            "prob_up": 42.5,
+            "prob_up": 44.2,
             "correct": true
           },
           {
@@ -9632,7 +9632,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.86,
-            "prob_up": 47.1,
+            "prob_up": 47.0,
             "correct": true
           },
           {
@@ -9640,7 +9640,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 1.6,
-            "prob_up": 43.7,
+            "prob_up": 41.3,
             "correct": false
           },
           {
@@ -9648,7 +9648,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.61,
-            "prob_up": 61.9,
+            "prob_up": 58.8,
             "correct": false
           },
           {
@@ -9656,7 +9656,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.34,
-            "prob_up": 46.9,
+            "prob_up": 47.0,
             "correct": true
           },
           {
@@ -9664,7 +9664,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.29,
-            "prob_up": 46.7,
+            "prob_up": 41.7,
             "correct": true
           },
           {
@@ -9672,7 +9672,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.46,
-            "prob_up": 46.1,
+            "prob_up": 44.6,
             "correct": true
           },
           {
@@ -9680,7 +9680,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.17,
-            "prob_up": 52.0,
+            "prob_up": 51.0,
             "correct": true
           },
           {
@@ -9688,7 +9688,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.06,
-            "prob_up": 50.8,
+            "prob_up": 51.5,
             "correct": true
           },
           {
@@ -9696,31 +9696,31 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.11,
-            "prob_up": 45.6,
+            "prob_up": 45.8,
             "correct": false
           },
           {
             "symbol": "MLCF",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.36,
-            "prob_up": 50.1,
-            "correct": false
+            "prob_up": 47.4,
+            "correct": true
           },
           {
             "symbol": "MTL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.5,
-            "prob_up": 48.5,
-            "correct": true
+            "prob_up": 53.5,
+            "correct": false
           },
           {
             "symbol": "MUREB",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.74,
-            "prob_up": 65.0,
+            "prob_up": 65.9,
             "correct": false
           },
           {
@@ -9728,7 +9728,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.56,
-            "prob_up": 55.6,
+            "prob_up": 53.8,
             "correct": false
           },
           {
@@ -9736,23 +9736,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.12,
-            "prob_up": 42.9,
+            "prob_up": 40.7,
             "correct": true
           },
           {
             "symbol": "NCPL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -3.89,
-            "prob_up": 51.6,
-            "correct": false
+            "prob_up": 49.0,
+            "correct": true
           },
           {
             "symbol": "NESTLE",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.99,
-            "prob_up": 36.0,
+            "prob_up": 41.7,
             "correct": false
           },
           {
@@ -9760,7 +9760,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.67,
-            "prob_up": 42.4,
+            "prob_up": 44.7,
             "correct": false
           },
           {
@@ -9768,7 +9768,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -3.12,
-            "prob_up": 56.9,
+            "prob_up": 55.5,
             "correct": false
           },
           {
@@ -9776,7 +9776,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.02,
-            "prob_up": 55.1,
+            "prob_up": 52.5,
             "correct": false
           },
           {
@@ -9784,7 +9784,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.22,
-            "prob_up": 52.1,
+            "prob_up": 50.2,
             "correct": false
           },
           {
@@ -9792,7 +9792,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.68,
-            "prob_up": 52.5,
+            "prob_up": 53.0,
             "correct": true
           },
           {
@@ -9800,7 +9800,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": 0.0,
-            "prob_up": 58.2,
+            "prob_up": 59.0,
             "correct": false
           },
           {
@@ -9808,7 +9808,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -2.34,
-            "prob_up": 48.9,
+            "prob_up": 45.5,
             "correct": true
           },
           {
@@ -9816,7 +9816,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.0,
-            "prob_up": 41.2,
+            "prob_up": 44.1,
             "correct": true
           },
           {
@@ -9824,7 +9824,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.24,
-            "prob_up": 35.3,
+            "prob_up": 38.0,
             "correct": true
           },
           {
@@ -9832,7 +9832,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.16,
-            "prob_up": 40.3,
+            "prob_up": 42.4,
             "correct": false
           },
           {
@@ -9840,23 +9840,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.89,
-            "prob_up": 39.3,
+            "prob_up": 40.3,
             "correct": true
           },
           {
             "symbol": "PPL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.88,
-            "prob_up": 57.7,
-            "correct": false
+            "prob_up": 49.4,
+            "correct": true
           },
           {
             "symbol": "PSEL",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.02,
-            "prob_up": 35.6,
+            "prob_up": 28.9,
             "correct": false
           },
           {
@@ -9864,7 +9864,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.05,
-            "prob_up": 40.7,
+            "prob_up": 43.9,
             "correct": true
           },
           {
@@ -9872,39 +9872,39 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.64,
-            "prob_up": 40.5,
+            "prob_up": 41.0,
             "correct": true
           },
           {
             "symbol": "PTC",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 2.47,
-            "prob_up": 50.6,
-            "correct": true
+            "prob_up": 46.8,
+            "correct": false
           },
           {
             "symbol": "SAZEW",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -4.09,
-            "prob_up": 60.4,
+            "prob_up": 53.6,
             "correct": false
           },
           {
             "symbol": "SCBPL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.24,
-            "prob_up": 48.1,
-            "correct": false
+            "prob_up": 53.4,
+            "correct": true
           },
           {
             "symbol": "SEARL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.02,
-            "prob_up": 40.3,
+            "prob_up": 42.0,
             "correct": true
           },
           {
@@ -9912,7 +9912,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.47,
-            "prob_up": 48.2,
+            "prob_up": 48.0,
             "correct": true
           },
           {
@@ -9920,7 +9920,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.4,
-            "prob_up": 53.8,
+            "prob_up": 52.3,
             "correct": false
           },
           {
@@ -9928,7 +9928,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.34,
-            "prob_up": 53.2,
+            "prob_up": 53.8,
             "correct": true
           },
           {
@@ -9936,7 +9936,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.44,
-            "prob_up": 43.1,
+            "prob_up": 42.8,
             "correct": true
           },
           {
@@ -9944,7 +9944,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -7.12,
-            "prob_up": 43.3,
+            "prob_up": 39.0,
             "correct": true
           },
           {
@@ -9952,7 +9952,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.92,
-            "prob_up": 46.5,
+            "prob_up": 44.9,
             "correct": false
           },
           {
@@ -9960,7 +9960,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.72,
-            "prob_up": 49.2,
+            "prob_up": 49.4,
             "correct": true
           },
           {
@@ -9968,7 +9968,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.5,
-            "prob_up": 40.6,
+            "prob_up": 44.8,
             "correct": true
           },
           {
@@ -9976,7 +9976,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.66,
-            "prob_up": 42.5,
+            "prob_up": 41.8,
             "correct": true
           },
           {
@@ -9984,7 +9984,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.58,
-            "prob_up": 39.9,
+            "prob_up": 39.6,
             "correct": true
           },
           {
@@ -9992,7 +9992,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.75,
-            "prob_up": 73.2,
+            "prob_up": 53.7,
             "correct": false
           },
           {
@@ -10000,7 +10000,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.86,
-            "prob_up": 56.8,
+            "prob_up": 59.9,
             "correct": true
           },
           {
@@ -10008,23 +10008,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -2.94,
-            "prob_up": 43.2,
+            "prob_up": 39.1,
             "correct": true
           }
         ]
       },
       {
         "date": "2026-12-11",
-        "hits": 44,
+        "hits": 51,
         "total": 94,
-        "accuracy_pct": 46.8,
+        "accuracy_pct": 54.3,
         "rows": [
           {
             "symbol": "ABL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.16,
-            "prob_up": 41.5,
+            "prob_up": 45.7,
             "correct": true
           },
           {
@@ -10032,7 +10032,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.68,
-            "prob_up": 49.2,
+            "prob_up": 48.9,
             "correct": false
           },
           {
@@ -10040,7 +10040,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.72,
-            "prob_up": 57.7,
+            "prob_up": 57.5,
             "correct": true
           },
           {
@@ -10048,7 +10048,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.4,
-            "prob_up": 60.5,
+            "prob_up": 57.8,
             "correct": true
           },
           {
@@ -10056,23 +10056,23 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.13,
-            "prob_up": 46.7,
+            "prob_up": 48.8,
             "correct": false
           },
           {
             "symbol": "AKBL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.18,
-            "prob_up": 56.3,
-            "correct": false
+            "prob_up": 49.5,
+            "correct": true
           },
           {
             "symbol": "APL",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.48,
-            "prob_up": 52.2,
+            "prob_up": 53.9,
             "correct": false
           },
           {
@@ -10080,7 +10080,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.05,
-            "prob_up": 58.4,
+            "prob_up": 59.9,
             "correct": false
           },
           {
@@ -10088,7 +10088,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.57,
-            "prob_up": 58.2,
+            "prob_up": 52.4,
             "correct": false
           },
           {
@@ -10096,7 +10096,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.51,
-            "prob_up": 47.2,
+            "prob_up": 49.0,
             "correct": false
           },
           {
@@ -10104,7 +10104,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.23,
-            "prob_up": 52.0,
+            "prob_up": 51.9,
             "correct": false
           },
           {
@@ -10112,7 +10112,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.33,
-            "prob_up": 50.9,
+            "prob_up": 55.3,
             "correct": true
           },
           {
@@ -10120,7 +10120,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.61,
-            "prob_up": 44.3,
+            "prob_up": 44.8,
             "correct": true
           },
           {
@@ -10128,23 +10128,23 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.43,
-            "prob_up": 51.7,
+            "prob_up": 53.6,
             "correct": true
           },
           {
             "symbol": "CHCC",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.81,
-            "prob_up": 47.2,
-            "correct": false
+            "prob_up": 51.1,
+            "correct": true
           },
           {
             "symbol": "CNERGY",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.98,
-            "prob_up": 41.0,
+            "prob_up": 37.5,
             "correct": true
           },
           {
@@ -10152,7 +10152,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.09,
-            "prob_up": 49.8,
+            "prob_up": 49.5,
             "correct": false
           },
           {
@@ -10160,7 +10160,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.63,
-            "prob_up": 63.7,
+            "prob_up": 60.1,
             "correct": false
           },
           {
@@ -10168,23 +10168,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.18,
-            "prob_up": 43.4,
+            "prob_up": 47.9,
             "correct": true
           },
           {
             "symbol": "DGKC",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 2.1,
-            "prob_up": 50.1,
-            "correct": true
+            "prob_up": 47.4,
+            "correct": false
           },
           {
             "symbol": "EFERT",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.19,
-            "prob_up": 47.5,
+            "prob_up": 49.9,
             "correct": true
           },
           {
@@ -10192,7 +10192,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.31,
-            "prob_up": 51.6,
+            "prob_up": 53.3,
             "correct": false
           },
           {
@@ -10200,7 +10200,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.99,
-            "prob_up": 48.0,
+            "prob_up": 49.7,
             "correct": false
           },
           {
@@ -10208,7 +10208,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 2.79,
-            "prob_up": 56.8,
+            "prob_up": 52.4,
             "correct": true
           },
           {
@@ -10216,7 +10216,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.07,
-            "prob_up": 56.1,
+            "prob_up": 56.8,
             "correct": false
           },
           {
@@ -10224,23 +10224,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.87,
-            "prob_up": 49.3,
+            "prob_up": 49.0,
             "correct": true
           },
           {
             "symbol": "FHAM",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.42,
-            "prob_up": 41.2,
-            "correct": false
+            "prob_up": 50.2,
+            "correct": true
           },
           {
             "symbol": "GADT",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.9,
-            "prob_up": 41.6,
+            "prob_up": 45.9,
             "correct": true
           },
           {
@@ -10248,31 +10248,31 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.39,
-            "prob_up": 78.7,
+            "prob_up": 71.8,
             "correct": true
           },
           {
             "symbol": "GHNI",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.94,
-            "prob_up": 46.3,
-            "correct": false
+            "prob_up": 53.6,
+            "correct": true
           },
           {
             "symbol": "GLAXO",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.09,
-            "prob_up": 47.9,
-            "correct": false
+            "prob_up": 51.0,
+            "correct": true
           },
           {
             "symbol": "HALEON",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.09,
-            "prob_up": 42.3,
+            "prob_up": 48.1,
             "correct": false
           },
           {
@@ -10280,7 +10280,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.95,
-            "prob_up": 47.2,
+            "prob_up": 49.4,
             "correct": true
           },
           {
@@ -10288,7 +10288,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.22,
-            "prob_up": 46.6,
+            "prob_up": 47.4,
             "correct": true
           },
           {
@@ -10296,7 +10296,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.14,
-            "prob_up": 49.9,
+            "prob_up": 45.6,
             "correct": true
           },
           {
@@ -10304,63 +10304,63 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.84,
-            "prob_up": 52.7,
+            "prob_up": 56.8,
             "correct": false
           },
           {
             "symbol": "HMB",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.23,
-            "prob_up": 49.0,
-            "correct": false
+            "prob_up": 50.8,
+            "correct": true
           },
           {
             "symbol": "IBFL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 7.02,
-            "prob_up": 45.9,
-            "correct": false
+            "prob_up": 55.1,
+            "correct": true
           },
           {
             "symbol": "ILP",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.82,
-            "prob_up": 55.5,
+            "prob_up": 55.6,
             "correct": true
           },
           {
             "symbol": "IMAGE",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.5,
-            "prob_up": 47.5,
-            "correct": true
+            "prob_up": 52.9,
+            "correct": false
           },
           {
             "symbol": "INDU",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.21,
-            "prob_up": 54.2,
+            "prob_up": 55.9,
             "correct": false
           },
           {
             "symbol": "INIL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.26,
-            "prob_up": 50.0,
-            "correct": false
+            "prob_up": 44.4,
+            "correct": true
           },
           {
             "symbol": "ISL",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.37,
-            "prob_up": 63.3,
+            "prob_up": 62.8,
             "correct": false
           },
           {
@@ -10368,7 +10368,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.25,
-            "prob_up": 44.6,
+            "prob_up": 42.2,
             "correct": true
           },
           {
@@ -10376,7 +10376,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.56,
-            "prob_up": 49.8,
+            "prob_up": 50.0,
             "correct": false
           },
           {
@@ -10384,7 +10384,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.19,
-            "prob_up": 55.0,
+            "prob_up": 55.5,
             "correct": false
           },
           {
@@ -10392,7 +10392,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.19,
-            "prob_up": 49.1,
+            "prob_up": 46.2,
             "correct": true
           },
           {
@@ -10400,7 +10400,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 3.26,
-            "prob_up": 59.2,
+            "prob_up": 54.1,
             "correct": true
           },
           {
@@ -10408,7 +10408,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.15,
-            "prob_up": 38.4,
+            "prob_up": 42.7,
             "correct": true
           },
           {
@@ -10416,7 +10416,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.74,
-            "prob_up": 51.0,
+            "prob_up": 51.8,
             "correct": true
           },
           {
@@ -10424,7 +10424,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.12,
-            "prob_up": 41.4,
+            "prob_up": 38.3,
             "correct": false
           },
           {
@@ -10432,7 +10432,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.99,
-            "prob_up": 43.2,
+            "prob_up": 43.0,
             "correct": false
           },
           {
@@ -10440,39 +10440,39 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.46,
-            "prob_up": 52.8,
+            "prob_up": 52.0,
             "correct": false
           },
           {
             "symbol": "MCB",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.38,
-            "prob_up": 49.5,
-            "correct": false
+            "prob_up": 52.0,
+            "correct": true
           },
           {
             "symbol": "MEBL",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.03,
-            "prob_up": 47.1,
+            "prob_up": 47.0,
             "correct": false
           },
           {
             "symbol": "MLCF",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 3.41,
-            "prob_up": 53.4,
-            "correct": true
+            "prob_up": 49.8,
+            "correct": false
           },
           {
             "symbol": "MTL",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.09,
-            "prob_up": 53.5,
+            "prob_up": 56.5,
             "correct": false
           },
           {
@@ -10480,7 +10480,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -2.08,
-            "prob_up": 34.8,
+            "prob_up": 36.4,
             "correct": true
           },
           {
@@ -10488,7 +10488,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.2,
-            "prob_up": 76.6,
+            "prob_up": 75.3,
             "correct": true
           },
           {
@@ -10496,7 +10496,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.31,
-            "prob_up": 43.0,
+            "prob_up": 40.5,
             "correct": false
           },
           {
@@ -10512,7 +10512,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.12,
-            "prob_up": 57.3,
+            "prob_up": 58.4,
             "correct": false
           },
           {
@@ -10520,7 +10520,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.02,
-            "prob_up": 53.5,
+            "prob_up": 52.0,
             "correct": false
           },
           {
@@ -10528,23 +10528,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.7,
-            "prob_up": 43.6,
+            "prob_up": 48.2,
             "correct": true
           },
           {
             "symbol": "OGDC",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.32,
-            "prob_up": 47.9,
-            "correct": true
+            "prob_up": 50.9,
+            "correct": false
           },
           {
             "symbol": "PAEL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.59,
-            "prob_up": 49.8,
+            "prob_up": 49.0,
             "correct": true
           },
           {
@@ -10552,7 +10552,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.2,
-            "prob_up": 44.0,
+            "prob_up": 46.2,
             "correct": true
           },
           {
@@ -10560,7 +10560,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -3.19,
-            "prob_up": 53.8,
+            "prob_up": 56.9,
             "correct": false
           },
           {
@@ -10568,7 +10568,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.64,
-            "prob_up": 38.4,
+            "prob_up": 41.7,
             "correct": true
           },
           {
@@ -10576,7 +10576,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 3.09,
-            "prob_up": 52.9,
+            "prob_up": 53.9,
             "correct": true
           },
           {
@@ -10584,7 +10584,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.17,
-            "prob_up": 51.5,
+            "prob_up": 51.8,
             "correct": true
           },
           {
@@ -10592,7 +10592,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.51,
-            "prob_up": 51.6,
+            "prob_up": 54.6,
             "correct": true
           },
           {
@@ -10600,7 +10600,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.97,
-            "prob_up": 53.1,
+            "prob_up": 54.4,
             "correct": true
           },
           {
@@ -10608,7 +10608,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.15,
-            "prob_up": 41.2,
+            "prob_up": 42.4,
             "correct": true
           },
           {
@@ -10616,23 +10616,23 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 2.13,
-            "prob_up": 41.0,
+            "prob_up": 33.6,
             "correct": false
           },
           {
             "symbol": "PSO",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.31,
-            "prob_up": 49.3,
-            "correct": false
+            "prob_up": 50.3,
+            "correct": true
           },
           {
             "symbol": "PSX",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.41,
-            "prob_up": 57.0,
+            "prob_up": 52.2,
             "correct": true
           },
           {
@@ -10640,7 +10640,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.92,
-            "prob_up": 54.1,
+            "prob_up": 53.2,
             "correct": false
           },
           {
@@ -10648,7 +10648,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -3.34,
-            "prob_up": 46.6,
+            "prob_up": 44.7,
             "correct": true
           },
           {
@@ -10656,7 +10656,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.42,
-            "prob_up": 51.2,
+            "prob_up": 54.8,
             "correct": false
           },
           {
@@ -10664,7 +10664,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.3,
-            "prob_up": 55.6,
+            "prob_up": 52.7,
             "correct": true
           },
           {
@@ -10672,7 +10672,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.14,
-            "prob_up": 33.1,
+            "prob_up": 41.7,
             "correct": false
           },
           {
@@ -10680,7 +10680,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.11,
-            "prob_up": 38.4,
+            "prob_up": 45.1,
             "correct": false
           },
           {
@@ -10688,7 +10688,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.77,
-            "prob_up": 64.4,
+            "prob_up": 57.1,
             "correct": false
           },
           {
@@ -10696,7 +10696,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.13,
-            "prob_up": 45.2,
+            "prob_up": 48.6,
             "correct": false
           },
           {
@@ -10704,47 +10704,47 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 5.29,
-            "prob_up": 38.1,
+            "prob_up": 36.8,
             "correct": false
           },
           {
             "symbol": "SYS",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.84,
-            "prob_up": 50.7,
-            "correct": false
+            "prob_up": 46.4,
+            "correct": true
           },
           {
             "symbol": "TGL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 1.23,
-            "prob_up": 45.9,
-            "correct": false
+            "prob_up": 50.6,
+            "correct": true
           },
           {
             "symbol": "THALL",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.23,
-            "prob_up": 35.2,
+            "prob_up": 39.7,
             "correct": false
           },
           {
             "symbol": "THCCL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.26,
-            "prob_up": 54.3,
-            "correct": true
+            "prob_up": 49.9,
+            "correct": false
           },
           {
             "symbol": "TRG",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.55,
-            "prob_up": 50.0,
+            "prob_up": 47.0,
             "correct": false
           },
           {
@@ -10752,7 +10752,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -3.07,
-            "prob_up": 41.3,
+            "prob_up": 44.2,
             "correct": true
           },
           {
@@ -10760,7 +10760,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.65,
-            "prob_up": 38.7,
+            "prob_up": 41.4,
             "correct": true
           },
           {
@@ -10768,31 +10768,31 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 2.0,
-            "prob_up": 46.6,
+            "prob_up": 42.9,
             "correct": false
           }
         ]
       },
       {
         "date": "2026-12-10",
-        "hits": 49,
+        "hits": 50,
         "total": 94,
-        "accuracy_pct": 52.1,
+        "accuracy_pct": 53.2,
         "rows": [
           {
             "symbol": "ABL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.16,
-            "prob_up": 49.9,
-            "correct": false
+            "prob_up": 53.3,
+            "correct": true
           },
           {
             "symbol": "ABOT",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 1.11,
-            "prob_up": 38.3,
+            "prob_up": 42.1,
             "correct": false
           },
           {
@@ -10800,23 +10800,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.91,
-            "prob_up": 40.8,
+            "prob_up": 47.2,
             "correct": true
           },
           {
             "symbol": "AICL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.9,
-            "prob_up": 48.8,
-            "correct": true
+            "prob_up": 51.0,
+            "correct": false
           },
           {
             "symbol": "AIRLINK",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.4,
-            "prob_up": 57.6,
+            "prob_up": 55.3,
             "correct": false
           },
           {
@@ -10824,7 +10824,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.14,
-            "prob_up": 49.7,
+            "prob_up": 45.9,
             "correct": true
           },
           {
@@ -10832,23 +10832,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.05,
-            "prob_up": 40.9,
+            "prob_up": 45.7,
             "correct": true
           },
           {
             "symbol": "ATLH",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.79,
-            "prob_up": 50.0,
-            "correct": true
+            "prob_up": 51.2,
+            "correct": false
           },
           {
             "symbol": "ATRL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.68,
-            "prob_up": 45.1,
+            "prob_up": 43.7,
             "correct": true
           },
           {
@@ -10856,7 +10856,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.16,
-            "prob_up": 51.3,
+            "prob_up": 51.8,
             "correct": false
           },
           {
@@ -10864,7 +10864,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.42,
-            "prob_up": 44.6,
+            "prob_up": 46.5,
             "correct": true
           },
           {
@@ -10872,7 +10872,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.38,
-            "prob_up": 55.9,
+            "prob_up": 57.2,
             "correct": false
           },
           {
@@ -10880,7 +10880,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.9,
-            "prob_up": 50.0,
+            "prob_up": 47.6,
             "correct": true
           },
           {
@@ -10888,23 +10888,23 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.31,
-            "prob_up": 54.1,
+            "prob_up": 54.5,
             "correct": false
           },
           {
             "symbol": "CHCC",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.83,
-            "prob_up": 47.5,
-            "correct": true
+            "prob_up": 50.0,
+            "correct": false
           },
           {
             "symbol": "CNERGY",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.17,
-            "prob_up": 39.9,
+            "prob_up": 38.0,
             "correct": false
           },
           {
@@ -10912,7 +10912,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 2.33,
-            "prob_up": 40.2,
+            "prob_up": 42.4,
             "correct": false
           },
           {
@@ -10920,7 +10920,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.66,
-            "prob_up": 35.9,
+            "prob_up": 37.5,
             "correct": true
           },
           {
@@ -10928,7 +10928,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.05,
-            "prob_up": 50.5,
+            "prob_up": 53.0,
             "correct": true
           },
           {
@@ -10936,23 +10936,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.76,
-            "prob_up": 40.7,
+            "prob_up": 41.7,
             "correct": true
           },
           {
             "symbol": "EFERT",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.28,
-            "prob_up": 47.5,
-            "correct": true
+            "prob_up": 50.9,
+            "correct": false
           },
           {
             "symbol": "FABL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.65,
-            "prob_up": 40.2,
+            "prob_up": 42.5,
             "correct": true
           },
           {
@@ -10960,7 +10960,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.03,
-            "prob_up": 56.6,
+            "prob_up": 54.1,
             "correct": false
           },
           {
@@ -10968,23 +10968,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -2.34,
-            "prob_up": 39.0,
+            "prob_up": 42.1,
             "correct": true
           },
           {
             "symbol": "FFC",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.47,
-            "prob_up": 48.7,
-            "correct": true
+            "prob_up": 50.9,
+            "correct": false
           },
           {
             "symbol": "FFL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.07,
-            "prob_up": 46.2,
+            "prob_up": 46.4,
             "correct": true
           },
           {
@@ -10992,7 +10992,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.21,
-            "prob_up": 55.2,
+            "prob_up": 60.4,
             "correct": true
           },
           {
@@ -11000,7 +11000,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 2.74,
-            "prob_up": 59.9,
+            "prob_up": 57.5,
             "correct": true
           },
           {
@@ -11008,7 +11008,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.01,
-            "prob_up": 28.4,
+            "prob_up": 32.1,
             "correct": true
           },
           {
@@ -11016,23 +11016,23 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.18,
-            "prob_up": 62.5,
+            "prob_up": 61.9,
             "correct": false
           },
           {
             "symbol": "GLAXO",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.14,
-            "prob_up": 49.7,
-            "correct": false
+            "prob_up": 52.2,
+            "correct": true
           },
           {
             "symbol": "HALEON",
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.04,
-            "prob_up": 54.2,
+            "prob_up": 55.5,
             "correct": true
           },
           {
@@ -11040,7 +11040,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.92,
-            "prob_up": 53.9,
+            "prob_up": 52.6,
             "correct": false
           },
           {
@@ -11048,7 +11048,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.32,
-            "prob_up": 57.5,
+            "prob_up": 54.5,
             "correct": false
           },
           {
@@ -11056,23 +11056,23 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 1.69,
-            "prob_up": 44.1,
+            "prob_up": 46.0,
             "correct": false
           },
           {
             "symbol": "HINOON",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.02,
-            "prob_up": 47.6,
-            "correct": true
+            "prob_up": 54.2,
+            "correct": false
           },
           {
             "symbol": "HMB",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.1,
-            "prob_up": 47.2,
+            "prob_up": 49.7,
             "correct": false
           },
           {
@@ -11080,7 +11080,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.03,
-            "prob_up": 73.2,
+            "prob_up": 66.7,
             "correct": false
           },
           {
@@ -11088,7 +11088,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.31,
-            "prob_up": 42.8,
+            "prob_up": 47.9,
             "correct": true
           },
           {
@@ -11096,7 +11096,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.07,
-            "prob_up": 52.9,
+            "prob_up": 54.6,
             "correct": false
           },
           {
@@ -11104,23 +11104,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.19,
-            "prob_up": 41.4,
+            "prob_up": 45.4,
             "correct": true
           },
           {
             "symbol": "INIL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.91,
-            "prob_up": 50.0,
-            "correct": false
+            "prob_up": 44.8,
+            "correct": true
           },
           {
             "symbol": "ISL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.49,
-            "prob_up": 40.7,
+            "prob_up": 44.1,
             "correct": true
           },
           {
@@ -11136,7 +11136,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.54,
-            "prob_up": 40.2,
+            "prob_up": 41.7,
             "correct": true
           },
           {
@@ -11144,7 +11144,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.15,
-            "prob_up": 41.5,
+            "prob_up": 45.0,
             "correct": true
           },
           {
@@ -11152,7 +11152,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 1.55,
-            "prob_up": 35.8,
+            "prob_up": 40.9,
             "correct": false
           },
           {
@@ -11160,7 +11160,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.75,
-            "prob_up": 59.5,
+            "prob_up": 53.6,
             "correct": false
           },
           {
@@ -11168,39 +11168,39 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.49,
-            "prob_up": 48.1,
+            "prob_up": 48.9,
             "correct": true
           },
           {
             "symbol": "LCI",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.52,
-            "prob_up": 49.5,
-            "correct": true
+            "prob_up": 51.0,
+            "correct": false
           },
           {
             "symbol": "LOTCHEM",
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.33,
-            "prob_up": 47.7,
+            "prob_up": 44.4,
             "correct": false
           },
           {
             "symbol": "LUCK",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.49,
-            "prob_up": 50.4,
-            "correct": false
+            "prob_up": 46.1,
+            "correct": true
           },
           {
             "symbol": "MARI",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.3,
-            "prob_up": 42.7,
+            "prob_up": 46.5,
             "correct": true
           },
           {
@@ -11208,7 +11208,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.59,
-            "prob_up": 50.2,
+            "prob_up": 52.3,
             "correct": false
           },
           {
@@ -11216,7 +11216,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.46,
-            "prob_up": 49.7,
+            "prob_up": 48.4,
             "correct": true
           },
           {
@@ -11224,7 +11224,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.37,
-            "prob_up": 42.8,
+            "prob_up": 44.7,
             "correct": true
           },
           {
@@ -11232,7 +11232,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.96,
-            "prob_up": 51.7,
+            "prob_up": 53.4,
             "correct": false
           },
           {
@@ -11240,7 +11240,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.27,
-            "prob_up": 38.1,
+            "prob_up": 39.3,
             "correct": false
           },
           {
@@ -11248,23 +11248,23 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -80.02,
-            "prob_up": 48.5,
+            "prob_up": 48.3,
             "correct": true
           },
           {
             "symbol": "NBP",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.58,
-            "prob_up": 51.1,
-            "correct": false
+            "prob_up": 45.7,
+            "correct": true
           },
           {
             "symbol": "NCPL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.06,
-            "prob_up": 46.6,
+            "prob_up": 47.3,
             "correct": true
           },
           {
@@ -11272,7 +11272,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.63,
-            "prob_up": 49.6,
+            "prob_up": 48.8,
             "correct": true
           },
           {
@@ -11280,7 +11280,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.3,
-            "prob_up": 43.5,
+            "prob_up": 44.9,
             "correct": true
           },
           {
@@ -11288,7 +11288,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.02,
-            "prob_up": 59.8,
+            "prob_up": 59.1,
             "correct": false
           },
           {
@@ -11296,7 +11296,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.91,
-            "prob_up": 43.8,
+            "prob_up": 47.7,
             "correct": true
           },
           {
@@ -11304,7 +11304,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.31,
-            "prob_up": 50.3,
+            "prob_up": 50.5,
             "correct": false
           },
           {
@@ -11312,7 +11312,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.13,
-            "prob_up": 54.1,
+            "prob_up": 51.9,
             "correct": false
           },
           {
@@ -11320,23 +11320,23 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.06,
-            "prob_up": 62.3,
+            "prob_up": 63.2,
             "correct": false
           },
           {
             "symbol": "PIBTL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -2.35,
-            "prob_up": 61.4,
-            "correct": false
+            "prob_up": 48.9,
+            "correct": true
           },
           {
             "symbol": "PIOC",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -2.26,
-            "prob_up": 57.3,
+            "prob_up": 55.6,
             "correct": false
           },
           {
@@ -11344,7 +11344,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.04,
-            "prob_up": 40.8,
+            "prob_up": 46.0,
             "correct": false
           },
           {
@@ -11352,7 +11352,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.05,
-            "prob_up": 54.6,
+            "prob_up": 57.1,
             "correct": true
           },
           {
@@ -11360,7 +11360,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.28,
-            "prob_up": 53.5,
+            "prob_up": 54.7,
             "correct": false
           },
           {
@@ -11368,7 +11368,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.23,
-            "prob_up": 47.7,
+            "prob_up": 46.5,
             "correct": true
           },
           {
@@ -11376,7 +11376,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.69,
-            "prob_up": 35.7,
+            "prob_up": 36.3,
             "correct": false
           },
           {
@@ -11384,7 +11384,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.21,
-            "prob_up": 43.9,
+            "prob_up": 46.9,
             "correct": true
           },
           {
@@ -11392,7 +11392,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.02,
-            "prob_up": 42.6,
+            "prob_up": 41.2,
             "correct": true
           },
           {
@@ -11400,7 +11400,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.91,
-            "prob_up": 34.1,
+            "prob_up": 30.2,
             "correct": true
           },
           {
@@ -11408,7 +11408,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.3,
-            "prob_up": 46.9,
+            "prob_up": 43.6,
             "correct": true
           },
           {
@@ -11416,23 +11416,23 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.37,
-            "prob_up": 56.4,
+            "prob_up": 57.4,
             "correct": false
           },
           {
             "symbol": "SEARL",
-            "predicted": "UP",
+            "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.82,
-            "prob_up": 50.4,
-            "correct": false
+            "prob_up": 48.2,
+            "correct": true
           },
           {
             "symbol": "SHFA",
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -0.48,
-            "prob_up": 72.6,
+            "prob_up": 66.8,
             "correct": false
           },
           {
@@ -11440,7 +11440,7 @@
             "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.52,
-            "prob_up": 57.8,
+            "prob_up": 57.6,
             "correct": true
           },
           {
@@ -11448,7 +11448,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.35,
-            "prob_up": 43.4,
+            "prob_up": 44.7,
             "correct": true
           },
           {
@@ -11456,7 +11456,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -1.42,
-            "prob_up": 57.2,
+            "prob_up": 56.9,
             "correct": false
           },
           {
@@ -11464,7 +11464,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 4.21,
-            "prob_up": 27.4,
+            "prob_up": 32.3,
             "correct": false
           },
           {
@@ -11472,7 +11472,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.02,
-            "prob_up": 45.9,
+            "prob_up": 42.4,
             "correct": true
           },
           {
@@ -11480,23 +11480,23 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": 0.0,
-            "prob_up": 60.8,
+            "prob_up": 58.7,
             "correct": false
           },
           {
             "symbol": "THALL",
-            "predicted": "DOWN",
+            "predicted": "UP",
             "actual": "UP",
             "actual_return_pct": 0.45,
-            "prob_up": 49.9,
-            "correct": false
+            "prob_up": 50.0,
+            "correct": true
           },
           {
             "symbol": "THCCL",
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.35,
-            "prob_up": 42.8,
+            "prob_up": 41.4,
             "correct": true
           },
           {
@@ -11504,7 +11504,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -1.22,
-            "prob_up": 49.6,
+            "prob_up": 47.7,
             "correct": true
           },
           {
@@ -11512,7 +11512,7 @@
             "predicted": "UP",
             "actual": "DOWN",
             "actual_return_pct": -4.55,
-            "prob_up": 77.7,
+            "prob_up": 63.9,
             "correct": false
           },
           {
@@ -11520,7 +11520,7 @@
             "predicted": "DOWN",
             "actual": "DOWN",
             "actual_return_pct": -0.03,
-            "prob_up": 43.6,
+            "prob_up": 45.4,
             "correct": true
           },
           {
@@ -11528,7 +11528,7 @@
             "predicted": "DOWN",
             "actual": "UP",
             "actual_return_pct": 0.72,
-            "prob_up": 36.8,
+            "prob_up": 32.7,
             "correct": false
           }
         ]
@@ -11536,8 +11536,8 @@
     ],
     "summary": {
       "total": 658,
-      "hits": 347,
-      "accuracy_pct": 52.7
+      "hits": 346,
+      "accuracy_pct": 52.6
     }
   }
 }
