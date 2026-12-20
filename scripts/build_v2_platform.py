@@ -577,8 +577,8 @@ def _score_history_probs(art: dict, feat_df: pd.DataFrame, target_set: set) -> t
     return meta, probs
 
 
-def build_last_7_days_history(panel: pd.DataFrame) -> dict:
-    """Return last 7 trading days of out-of-sample 1-Day (GRU x3 + LSTM x3 Blend) predictions vs actuals for ALL 94 KSE-100 stocks."""
+def build_last_7_days_history(panel: pd.DataFrame, n_days: int = 14) -> dict:
+    """Return last n_days (default 14) trading days of out-of-sample 1-Day (GRU x3 + LSTM x3 Blend) predictions vs actuals for ALL 94 KSE-100 stocks."""
     bundle = torch.load(ROOT / "models" / "v3_h1_winner.pt", weights_only=False)
     lstm_path = ROOT / "models" / "v3_h1_lstm.pt"
 
@@ -593,11 +593,11 @@ def build_last_7_days_history(panel: pd.DataFrame) -> dict:
     matured = feat_df.dropna(subset=["target_return", "target_date"]).copy()
     counts = matured.groupby("target_date")["symbol"].nunique()
     valid_targets = sorted(counts[counts >= 20].index)
-    last_7_targets = valid_targets[-7:]
-    if not last_7_targets:
+    last_n_targets = valid_targets[-n_days:]
+    if not last_n_targets:
         return {"days": [], "summary": {"total": 0, "hits": 0, "accuracy_pct": None}}
 
-    target_set = set(last_7_targets)
+    target_set = set(last_n_targets)
     meta, probs = _score_history_probs(bundle["dir_artifact"], feat_df, target_set)
     if not meta:
         return {"days": [], "summary": {"total": 0, "hits": 0, "accuracy_pct": None}}

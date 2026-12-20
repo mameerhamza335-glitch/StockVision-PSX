@@ -549,7 +549,7 @@ function renderHistoryDrawer() {
   const totAll = filteredDays.reduce((s, d) => s + d.total, 0);
   const hitsAll = filteredDays.reduce((s, d) => s + d.hits, 0);
   const accAll = totAll ? (hitsAll / totAll * 100).toFixed(1) : null;
-  const label = HIST_CONF_FILTER === "top50" ? "7-Day Top 50% High-Conf. Hit Rate" : "7-Day Hit Rate";
+  const label = HIST_CONF_FILTER === "top50" ? "14-Day Top 50% High-Conf. Hit Rate" : "14-Day Hit Rate";
 
   sumBox.innerHTML = totAll
     ? `<div class="sig-box"><strong>${label}:</strong> <span class="num">${hitsAll}/${totAll}</span> (<strong class="num">${accAll}%</strong>) across last ${filteredDays.length} trading days.</div>`
