@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T23:47:04.543446",
+  "updated_at": "2026-12-21T21:55:23.340879",
   "latest_market_date": "2026-12-18",
-  "new_sessions_processed": 1,
+  "new_sessions_processed": 0,
   "total_graded_predictions": 144,
   "overall_hit_rate": 0.5347,
   "by_horizon": {
