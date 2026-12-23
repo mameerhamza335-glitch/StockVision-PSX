@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:08:14.509619",
+  "generated_at": "2026-12-23T19:46:23.572126",
   "project": {
     "name": "StockVision PSX",
     "subtitle": "Dual-Horizon Direction & Uncertainty-Gated Decision Support for Pakistan Stock Exchange",
@@ -18,8 +18,8 @@
       "UBL"
     ],
     "universe_count": 12,
-    "data_range": "2008-01-01 to 2026-12-21",
-    "total_rows": 55536,
+    "data_range": "2008-01-01 to 2026-12-22",
+    "total_rows": 55548,
     "test_period": "2023-03-21 to 2026-11-20",
     "problem_statement": "Retail investors and analysts in emerging markets like the Pakistan Stock Exchange (PSX) face high volatility, regime shifts, and noisy daily price movements, while existing ML forecasting tools often rely on overfitted backtests, report point predictions without uncertainty bounds, and suffer from data leakage. This project builds a strictly causal, leakage-free, walk-forward forecasting and decision-support system for PSX equities that combines technical, index (KSE-100), and market-breadth signals with probability calibration and an Evidence Gate to suppress low-confidence forecasts."
   },
@@ -112,39 +112,39 @@
     "h40": {
       "horizon_days": 40,
       "conf_cutoff_top50": 0.2391,
-      "train_rows": 5653,
-      "train_window": "2024-12-23 to 2026-10-23"
+      "train_rows": 5665,
+      "train_window": "2024-12-23 to 2026-10-26"
     },
     "h60": {
       "horizon_days": 60,
       "conf_cutoff_top50": 0.2881,
-      "train_rows": 5413,
-      "train_window": "2024-12-23 to 2026-09-25"
+      "train_rows": 5425,
+      "train_window": "2024-12-23 to 2026-09-28"
     }
   },
   "symbols": [
     {
       "symbol": "EFERT",
       "sector": "Fertilizer",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 222.44,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 222.56,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 222.44,
-        "prob_up": 0.6391,
-        "certainty": 0.6391,
-        "confidence_margin": 0.1391,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 222.56,
+        "prob_up": 0.6309,
+        "certainty": 0.6309,
+        "confidence_margin": 0.1309,
         "direction": "UP",
         "gate_status": "CAUTIOUS_WATCH",
         "gate_tier": "CAUTIOUS",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          164.76,
-          279.93
+          164.82,
+          280.08
         ],
         "test_perf": {
           "symbol": "EFERT",
@@ -159,8 +159,8 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 222.44,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 222.56,
         "prob_up": 0.5837,
         "certainty": 0.5837,
         "confidence_margin": 0.0837,
@@ -169,12 +169,12 @@
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          164.07,
-          289.64
+          164.1,
+          289.8
         ],
         "test_perf": {
           "symbol": "EFERT",
@@ -191,15 +191,15 @@
       "h1_risk": {
         "predicted_return": 0.00014,
         "predicted_price_pkr": 220.51,
-        "direction": "DOWN",
-        "prob_up": 0.4592,
+        "direction": "UP",
+        "prob_up": 0.5078,
         "interval_90_return": [
           -0.02381,
           0.02911
         ],
         "interval_90_pkr": [
-          217.21,
-          229.01
+          217.32,
+          229.13
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.01136
@@ -208,25 +208,25 @@
     {
       "symbol": "FFC",
       "sector": "Fertilizer",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 576.54,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 576.63,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 576.54,
-        "prob_up": 0.6395,
-        "certainty": 0.6395,
-        "confidence_margin": 0.1395,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 576.63,
+        "prob_up": 0.6397,
+        "certainty": 0.6397,
+        "confidence_margin": 0.1397,
         "direction": "UP",
         "gate_status": "CAUTIOUS_WATCH",
         "gate_tier": "CAUTIOUS",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          427.04,
-          725.55
+          427.02,
+          725.66
         ],
         "test_perf": {
           "symbol": "FFC",
@@ -241,22 +241,22 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 576.54,
-        "prob_up": 0.6143,
-        "certainty": 0.6143,
-        "confidence_margin": 0.1143,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 576.63,
+        "prob_up": 0.6183,
+        "certainty": 0.6183,
+        "confidence_margin": 0.1183,
         "direction": "UP",
         "gate_status": "CAUTIOUS_WATCH",
         "gate_tier": "CAUTIOUS",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          425.25,
-          750.73
+          425.18,
+          750.84
         ],
         "test_perf": {
           "symbol": "FFC",
@@ -273,15 +273,15 @@
       "h1_risk": {
         "predicted_return": 0.00018,
         "predicted_price_pkr": 571.4,
-        "direction": "DOWN",
-        "prob_up": 0.4629,
+        "direction": "UP",
+        "prob_up": 0.5189,
         "interval_90_return": [
           -0.02377,
           0.02916
         ],
         "interval_90_pkr": [
-          563.0,
-          593.6
+          563.09,
+          593.69
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.01128
@@ -290,25 +290,25 @@
     {
       "symbol": "HBL",
       "sector": "Banking",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 285.12,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 287.41,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 285.12,
-        "prob_up": 0.5557,
-        "certainty": 0.5557,
-        "confidence_margin": 0.0557,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 287.41,
+        "prob_up": 0.5431,
+        "certainty": 0.5431,
+        "confidence_margin": 0.0431,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          211.19,
-          358.81
+          212.84,
+          361.69
         ],
         "test_perf": {
           "symbol": "HBL",
@@ -323,22 +323,22 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 285.12,
-        "prob_up": 0.5654,
-        "certainty": 0.5654,
-        "confidence_margin": 0.0654,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 287.41,
+        "prob_up": 0.5538,
+        "certainty": 0.5538,
+        "confidence_margin": 0.0538,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          210.3,
-          371.26
+          211.92,
+          374.24
         ],
         "test_perf": {
           "symbol": "HBL",
@@ -356,14 +356,14 @@
         "predicted_return": 0.00016,
         "predicted_price_pkr": 303.52,
         "direction": "DOWN",
-        "prob_up": 0.4586,
+        "prob_up": 0.4955,
         "interval_90_return": [
           -0.02379,
           0.02914
         ],
         "interval_90_pkr": [
-          278.42,
-          293.55
+          280.65,
+          295.91
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.014
@@ -372,25 +372,25 @@
     {
       "symbol": "LUCK",
       "sector": "Cement",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 405.62,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 405.51,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 405.62,
-        "prob_up": 0.5594,
-        "certainty": 0.5594,
-        "confidence_margin": 0.0594,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 405.51,
+        "prob_up": 0.5572,
+        "certainty": 0.5572,
+        "confidence_margin": 0.0572,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          300.44,
-          510.45
+          300.3,
+          510.31
         ],
         "test_perf": {
           "symbol": "LUCK",
@@ -405,22 +405,22 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 405.62,
-        "prob_up": 0.5628,
-        "certainty": 0.5628,
-        "confidence_margin": 0.0628,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 405.51,
+        "prob_up": 0.5477,
+        "certainty": 0.5477,
+        "confidence_margin": 0.0477,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          299.18,
-          528.17
+          299.0,
+          528.03
         ],
         "test_perf": {
           "symbol": "LUCK",
@@ -437,15 +437,15 @@
       "h1_risk": {
         "predicted_return": 0.00021,
         "predicted_price_pkr": 429.09,
-        "direction": "DOWN",
-        "prob_up": 0.4565,
+        "direction": "UP",
+        "prob_up": 0.5098,
         "interval_90_return": [
           -0.02374,
           0.02919
         ],
         "interval_90_pkr": [
-          396.1,
-          417.63
+          396.0,
+          417.52
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.01914
@@ -454,25 +454,25 @@
     {
       "symbol": "MARI",
       "sector": "Oil & Gas Exploration",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 669.18,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 674.0,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 669.18,
-        "prob_up": 0.5498,
-        "certainty": 0.5498,
-        "confidence_margin": 0.0498,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 674.0,
+        "prob_up": 0.5373,
+        "certainty": 0.5373,
+        "confidence_margin": 0.0373,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          495.66,
-          842.13
+          499.13,
+          848.19
         ],
         "test_perf": {
           "symbol": "MARI",
@@ -487,22 +487,22 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 669.18,
-        "prob_up": 0.5265,
-        "certainty": 0.5265,
-        "confidence_margin": 0.0265,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 674.0,
+        "prob_up": 0.5224,
+        "certainty": 0.5224,
+        "confidence_margin": 0.0224,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          493.58,
-          871.36
+          496.97,
+          877.63
         ],
         "test_perf": {
           "symbol": "MARI",
@@ -519,15 +519,15 @@
       "h1_risk": {
         "predicted_return": 0.00012,
         "predicted_price_pkr": 718.59,
-        "direction": "DOWN",
-        "prob_up": 0.4514,
+        "direction": "UP",
+        "prob_up": 0.5082,
         "interval_90_return": [
           -0.02383,
           0.02909
         ],
         "interval_90_pkr": [
-          653.42,
-          688.93
+          658.13,
+          693.89
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.016
@@ -536,25 +536,25 @@
     {
       "symbol": "MCB",
       "sector": "Banking",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 382.95,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 383.69,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 382.95,
-        "prob_up": 0.7027,
-        "certainty": 0.7027,
-        "confidence_margin": 0.2027,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 383.69,
+        "prob_up": 0.6984,
+        "certainty": 0.6984,
+        "confidence_margin": 0.1984,
         "direction": "UP",
         "gate_status": "CAUTIOUS_WATCH",
         "gate_tier": "CAUTIOUS",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          283.65,
-          481.92
+          284.14,
+          482.85
         ],
         "test_perf": {
           "symbol": "MCB",
@@ -569,22 +569,22 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 382.95,
-        "prob_up": 0.6714,
-        "certainty": 0.6714,
-        "confidence_margin": 0.1714,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 383.69,
+        "prob_up": 0.6695,
+        "certainty": 0.6695,
+        "confidence_margin": 0.1695,
         "direction": "UP",
         "gate_status": "CAUTIOUS_WATCH",
         "gate_tier": "CAUTIOUS",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          282.46,
-          498.65
+          282.91,
+          499.61
         ],
         "test_perf": {
           "symbol": "MCB",
@@ -602,14 +602,14 @@
         "predicted_return": 0.00011,
         "predicted_price_pkr": 404.35,
         "direction": "DOWN",
-        "prob_up": 0.4479,
+        "prob_up": 0.4991,
         "interval_90_return": [
           -0.02384,
           0.02909
         ],
         "interval_90_pkr": [
-          373.93,
-          394.25
+          374.65,
+          395.02
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.0112
@@ -618,25 +618,25 @@
     {
       "symbol": "OGDC",
       "sector": "Oil & Gas Exploration",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 275.75,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 276.23,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 275.75,
-        "prob_up": 0.7184,
-        "certainty": 0.7184,
-        "confidence_margin": 0.2184,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 276.23,
+        "prob_up": 0.7123,
+        "certainty": 0.7123,
+        "confidence_margin": 0.2123,
         "direction": "UP",
         "gate_status": "CAUTIOUS_WATCH",
         "gate_tier": "CAUTIOUS",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          204.25,
-          347.02
+          204.56,
+          347.62
         ],
         "test_perf": {
           "symbol": "OGDC",
@@ -651,22 +651,22 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 275.75,
-        "prob_up": 0.6811,
-        "certainty": 0.6811,
-        "confidence_margin": 0.1811,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 276.23,
+        "prob_up": 0.6679,
+        "certainty": 0.6679,
+        "confidence_margin": 0.1679,
         "direction": "UP",
         "gate_status": "CAUTIOUS_WATCH",
         "gate_tier": "CAUTIOUS",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          203.39,
-          359.06
+          203.68,
+          359.69
         ],
         "test_perf": {
           "symbol": "OGDC",
@@ -683,15 +683,15 @@
       "h1_risk": {
         "predicted_return": 0.00014,
         "predicted_price_pkr": 312.6,
-        "direction": "DOWN",
-        "prob_up": 0.4739,
+        "direction": "UP",
+        "prob_up": 0.5145,
         "interval_90_return": [
           -0.02381,
           0.02912
         ],
         "interval_90_pkr": [
-          269.26,
-          283.9
+          269.73,
+          284.39
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.01515
@@ -700,25 +700,25 @@
     {
       "symbol": "PPL",
       "sector": "Oil & Gas Exploration",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 195.99,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 197.63,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 195.99,
-        "prob_up": 0.5509,
-        "certainty": 0.5509,
-        "confidence_margin": 0.0509,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 197.63,
+        "prob_up": 0.5404,
+        "certainty": 0.5404,
+        "confidence_margin": 0.0404,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          145.17,
-          246.64
+          146.36,
+          248.71
         ],
         "test_perf": {
           "symbol": "PPL",
@@ -733,22 +733,22 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 195.99,
-        "prob_up": 0.5683,
-        "certainty": 0.5683,
-        "confidence_margin": 0.0683,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 197.63,
+        "prob_up": 0.5484,
+        "certainty": 0.5484,
+        "confidence_margin": 0.0484,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          144.56,
-          255.2
+          145.72,
+          257.34
         ],
         "test_perf": {
           "symbol": "PPL",
@@ -765,15 +765,15 @@
       "h1_risk": {
         "predicted_return": 0.00018,
         "predicted_price_pkr": 223.39,
-        "direction": "DOWN",
-        "prob_up": 0.4829,
+        "direction": "UP",
+        "prob_up": 0.5079,
         "interval_90_return": [
           -0.02377,
           0.02915
         ],
         "interval_90_pkr": [
-          191.39,
-          201.79
+          192.99,
+          203.48
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.01715
@@ -782,25 +782,25 @@
     {
       "symbol": "PSO",
       "sector": "Oil Marketing",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 343.14,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 344.48,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 343.14,
-        "prob_up": 0.6793,
-        "certainty": 0.6793,
-        "confidence_margin": 0.1793,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 344.48,
+        "prob_up": 0.6826,
+        "certainty": 0.6826,
+        "confidence_margin": 0.1826,
         "direction": "UP",
         "gate_status": "CAUTIOUS_WATCH",
         "gate_tier": "CAUTIOUS",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          254.16,
-          431.82
+          255.11,
+          433.51
         ],
         "test_perf": {
           "symbol": "PSO",
@@ -815,22 +815,22 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 343.14,
-        "prob_up": 0.6783,
-        "certainty": 0.6783,
-        "confidence_margin": 0.1783,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 344.48,
+        "prob_up": 0.6734,
+        "certainty": 0.6734,
+        "confidence_margin": 0.1734,
         "direction": "UP",
         "gate_status": "CAUTIOUS_WATCH",
         "gate_tier": "CAUTIOUS",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          253.1,
-          446.81
+          254.0,
+          448.56
         ],
         "test_perf": {
           "symbol": "PSO",
@@ -847,15 +847,15 @@
       "h1_risk": {
         "predicted_return": 0.00015,
         "predicted_price_pkr": 358.86,
-        "direction": "DOWN",
-        "prob_up": 0.4615,
+        "direction": "UP",
+        "prob_up": 0.5107,
         "interval_90_return": [
           -0.0238,
           0.02913
         ],
         "interval_90_pkr": [
-          335.07,
-          353.28
+          336.38,
+          354.66
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.01582
@@ -864,25 +864,25 @@
     {
       "symbol": "SEARL",
       "sector": "Pharmaceutical",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 73.75,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 73.82,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 73.75,
-        "prob_up": 0.5645,
-        "certainty": 0.5645,
-        "confidence_margin": 0.0645,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 73.82,
+        "prob_up": 0.5554,
+        "certainty": 0.5554,
+        "confidence_margin": 0.0554,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          54.63,
-          92.81
+          54.67,
+          92.9
         ],
         "test_perf": {
           "symbol": "SEARL",
@@ -897,22 +897,22 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 73.75,
-        "prob_up": 0.5557,
-        "certainty": 0.5557,
-        "confidence_margin": 0.0557,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 73.82,
+        "prob_up": 0.5407,
+        "certainty": 0.5407,
+        "confidence_margin": 0.0407,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          54.4,
-          96.03
+          54.43,
+          96.12
         ],
         "test_perf": {
           "symbol": "SEARL",
@@ -929,15 +929,15 @@
       "h1_risk": {
         "predicted_return": 0.00031,
         "predicted_price_pkr": 79.71,
-        "direction": "DOWN",
-        "prob_up": 0.4486,
+        "direction": "UP",
+        "prob_up": 0.5136,
         "interval_90_return": [
           -0.02364,
           0.02928
         ],
         "interval_90_pkr": [
-          72.03,
-          75.94
+          72.1,
+          76.01
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.0193
@@ -946,25 +946,25 @@
     {
       "symbol": "SYS",
       "sector": "Technology",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 115.97,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 114.92,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 115.97,
-        "prob_up": 0.5374,
-        "certainty": 0.5374,
-        "confidence_margin": 0.0374,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 114.92,
+        "prob_up": 0.5301,
+        "certainty": 0.5301,
+        "confidence_margin": 0.0301,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          85.9,
-          145.94
+          85.1,
+          144.62
         ],
         "test_perf": {
           "symbol": "SYS",
@@ -979,22 +979,22 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 115.97,
-        "prob_up": 0.6107,
-        "certainty": 0.6107,
-        "confidence_margin": 0.1107,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 114.92,
+        "prob_up": 0.5906,
+        "certainty": 0.5906,
+        "confidence_margin": 0.0906,
         "direction": "UP",
-        "gate_status": "CAUTIOUS_WATCH",
-        "gate_tier": "CAUTIOUS",
+        "gate_status": "LOW_CONFIDENCE_ABSTAIN",
+        "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          85.54,
-          151.01
+          84.74,
+          149.64
         ],
         "test_perf": {
           "symbol": "SYS",
@@ -1011,15 +1011,15 @@
       "h1_risk": {
         "predicted_return": 5e-05,
         "predicted_price_pkr": 110.7,
-        "direction": "DOWN",
-        "prob_up": 0.4527,
+        "direction": "UP",
+        "prob_up": 0.5083,
         "interval_90_return": [
           -0.0239,
           0.02903
         ],
         "interval_90_pkr": [
-          113.23,
-          119.39
+          112.21,
+          118.31
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.01876
@@ -1028,25 +1028,25 @@
     {
       "symbol": "UBL",
       "sector": "Banking",
-      "as_of": "2026-12-21",
-      "last_close_pkr": 300.58,
+      "as_of": "2026-12-22",
+      "last_close_pkr": 300.18,
       "h40": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 300.58,
-        "prob_up": 0.6271,
-        "certainty": 0.6271,
-        "confidence_margin": 0.1271,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 300.18,
+        "prob_up": 0.6099,
+        "certainty": 0.6099,
+        "confidence_margin": 0.1099,
         "direction": "UP",
         "gate_status": "CAUTIOUS_WATCH",
         "gate_tier": "CAUTIOUS",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3002,
+          -0.3004,
           0.2299
         ],
         "hist_range_90_pkr": [
-          222.64,
-          378.26
+          222.3,
+          377.76
         ],
         "test_perf": {
           "symbol": "UBL",
@@ -1061,22 +1061,22 @@
         }
       },
       "h60": {
-        "as_of": "2026-12-21",
-        "last_close_pkr": 300.58,
-        "prob_up": 0.5915,
-        "certainty": 0.5915,
-        "confidence_margin": 0.0915,
+        "as_of": "2026-12-22",
+        "last_close_pkr": 300.18,
+        "prob_up": 0.5811,
+        "certainty": 0.5811,
+        "confidence_margin": 0.0811,
         "direction": "UP",
         "gate_status": "LOW_CONFIDENCE_ABSTAIN",
         "gate_tier": "ABSTAIN",
         "gate_passed": false,
         "hist_range_90_return": [
-          -0.3044,
+          -0.3047,
           0.264
         ],
         "hist_range_90_pkr": [
-          221.7,
-          391.39
+          221.34,
+          390.87
         ],
         "test_perf": {
           "symbol": "UBL",
@@ -1094,14 +1094,14 @@
         "predicted_return": 0.00044,
         "predicted_price_pkr": 431.63,
         "direction": "DOWN",
-        "prob_up": 0.4517,
+        "prob_up": 0.4912,
         "interval_90_return": [
           -0.02351,
           0.02942
         ],
         "interval_90_pkr": [
-          293.6,
-          309.55
+          293.21,
+          309.14
         ],
         "gate_status": "SUPPORTED",
         "test_mae_return": 0.01848
